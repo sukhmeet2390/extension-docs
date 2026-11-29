@@ -83,6 +83,16 @@ Avoid treating a browser lock as encryption. It is a visual and access-control l
 
 ![WhatsApp Web messages and media blurred while the Privacy Blur panel remains available for local controls](https://amrita-labs.com/assets/blog/whatsapp-blur/whatsapp-messages-blurred.png)
 
+## For screenshots after capture
+
+The four tools above work on the live WhatsApp Web page while you share your screen. If you need to hide details in a screenshot you have already taken, that is a different job, and a different tool fits it.
+
+**[Picrota](https://picrota.com/): best for hiding sensitive details in screenshots before sharing. Free, Chrome.**
+
+![Picrota's annotation toolbar showing crop, import, mask, highlighter, text, box, circle and arrow tools](https://amrita-labs.com/assets/blog/whatsapp-blur/picrota-toolbar.png)
+
+The distinction is simple. Privacy Blur protects live WhatsApp pages during screen sharing. Picrota protects screenshots that already exist.
+
 ## How to choose between them
 
 Start with the exact privacy problem:
