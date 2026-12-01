@@ -1,6 +1,6 @@
 ---
-title: "WhatsApp Web Privacy Checklist for Screen Sharing"
-description: "Use this WhatsApp Web privacy checklist before screen sharing in meetings, demos, support calls, and recorded tutorials."
+title: "Can You Screen Share on WhatsApp Web? A Privacy Checklist"
+description: "Yes, WhatsApp Web supports screen sharing in calls. Before you share, run this privacy checklist to hide chat names, previews, media and drafts on screen."
 date: "2026-11-16"
 tags: ["whatsapp", "whatsapp web", "screen sharing", "privacy checklist", "meetings"]
 image: "https://amrita-labs.com/assets/blog/whatsapp-blur/whatsapp-before.png"
@@ -8,6 +8,12 @@ relatedProducts: ['privacy-blur-whatsapp']
 ---
 
 Screen sharing is usually a last-minute action. Someone asks for a demo, you open the right browser window, and you click Share before thinking about everything else inside it. WhatsApp Web makes that risky because the visible page includes more than the message you meant to discuss.
+
+## Can you screen share on WhatsApp Web?
+
+Yes. WhatsApp announced web calling in its [official blog](https://blog.whatsapp.com/introducing-web-calling-on-whatsapp-plus-more-new-updates): you can make and receive audio and video calls, one-on-one and group, directly from WhatsApp Web, with access to features available on your other devices, including screen sharing. WhatsApp says web calls are end-to-end encrypted. Availability can vary by account and over time, so if you do not see call buttons yet, check WhatsApp's help pages.
+
+You can also share your WhatsApp Web page in a different meeting tool, such as Zoom, Google Meet or Microsoft Teams. In either case, what your audience sees is the WhatsApp Web page, including chat names and previews. That is what the checklist below is for.
 
 A good privacy check does not need to be complicated. You want a short routine that catches names, previews, profile photos, media, drafts, and the actual sharing target before another person can see them.
 
@@ -130,7 +136,8 @@ Before you click Share:
 
 It takes less time than explaining an accidental preview after the meeting.
 
+Notifications are the other way private content shows up mid-call. See [how to stop WhatsApp notifications showing during a screen share](/blog/hide-whatsapp-notifications-during-screen-share/) for the settings to change first.
+
 ## Try Privacy Blur for WhatsApp
 
 For a repeatable screen-sharing routine, [try Privacy Blur for WhatsApp](https://amrita-labs.com/privacy-blur-whatsapp/?utm_source=amrita-labs&utm_medium=owned-content&utm_campaign=whatsapp_blur_screen_sharing&utm_content=privacy-checklist). It gives you independent controls for messages, chats, names, previews, profile photos, media, and compose text, with a global toggle for the rushed moments.
-
