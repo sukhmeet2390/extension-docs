@@ -1568,7 +1568,9 @@ This review cannot tell you what Pinterest will do after publication. It can hel
 ### Sources
 
 - [Pinterest Help: Create a board](https://help.pinterest.com/en/article/create-a-board)
-- [Pinterest Business: How to make Pins](https://business.pinterest.com/en-ca/how-to-make-pins/)</content:encoded></item><item><title>Pinterest Image Quality Checklist: Size, Ratio, and Readability Before Posting</title><link>https://amrita-labs.com/blog/07-pinterest-image-quality-checklist/</link><guid isPermaLink="true">https://amrita-labs.com/blog/07-pinterest-image-quality-checklist/</guid><description>Review Pinterest image size, ratio, resolution, format, contrast, and mobile readability before posting a Pin.</description><pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate><content:encoded>A beautiful Pin can still be difficult to use if the crop is strange, the headline disappears at thumbnail size, or the source file is too soft to inspect.
+- [Pinterest Business: How to make Pins](https://business.pinterest.com/en-ca/how-to-make-pins/)</content:encoded></item><item><title>Pinterest Image Quality Checklist (2026): Size, Ratio &amp; Readability</title><link>https://amrita-labs.com/blog/07-pinterest-image-quality-checklist/</link><guid isPermaLink="true">https://amrita-labs.com/blog/07-pinterest-image-quality-checklist/</guid><description>Use this Pinterest image quality checklist to review Pin size, 2:3 ratio, resolution, contrast, crop, and mobile readability before posting.</description><pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate><content:encoded>**Start with a vertical 2:3 canvas, commonly 1000 × 1500 pixels, then review the exported image at feed size.** Confirm that the main subject is clear, important text survives the crop, the headline is readable on a phone, and the image matches the Pin&apos;s title and destination.
+
+A beautiful Pin can still be difficult to use if the crop is strange, the headline disappears at thumbnail size, or the source file is too soft to inspect.
 
 That’s why image quality belongs in the workflow before the title and description are finished. An Etsy seller needs the product to be visible. A blogger needs the graphic to explain the article during a quick scroll. A print-on-demand creator needs enough contrast that the design doesn’t turn into a fuzzy block of color.
 
@@ -1705,6 +1707,20 @@ That makes it most useful before publishing, when you can still replace the imag
 If you use an AI action for copy, it is user-triggered and copy-only. Pinello gives you text to review and copy; it does not type into Pinterest or publish for you.
 
 [Review your next Pin with Pinello before you publish](https://amrita-labs.com/pinello/?utm_source=blog&amp;utm_medium=organic&amp;utm_campaign=pinello_pre_publish).
+
+## Frequently asked questions
+
+### What is the best image size for a Pinterest Pin?
+
+A 2:3 vertical image is a practical starting point, and 1000 by 1500 pixels is a common canvas. The right source size also depends on the amount of detail and text in the design, so inspect the exported file at feed and close-up sizes.
+
+### Does a high-resolution image guarantee Pinterest performance?
+
+No. Resolution can prevent a Pin from looking soft, but relevance, topic clarity, timing, destination quality, audience fit, and other factors also affect performance.
+
+### How do I make Pinterest text overlays readable?
+
+Use one clear headline, strong contrast, a readable font, enough breathing room, and a small-screen test. Remove text that cannot be read at feed-card size.
 
 ### Sources
 
@@ -2382,9 +2398,9 @@ That boundary is important. A tool should make the next edit easier, not quietly
 ### Sources
 
 - [Pinterest Help: Review Pin specs](https://help.pinterest.com/en-gb/article/review-pin-specs)
-- [Pinterest Business: How to make Pins](https://business.pinterest.com/en-ca/how-to-make-pins/)</content:encoded></item><item><title>How to Blur WhatsApp Messages During a Screen Share</title><link>https://amrita-labs.com/blog/how-to-blur-whatsapp-messages-during-screen-share/</link><guid isPermaLink="true">https://amrita-labs.com/blog/how-to-blur-whatsapp-messages-during-screen-share/</guid><description>Learn how to blur WhatsApp messages, chats, names, and media before sharing your screen in a meeting, demo, support call, or recording.</description><pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate><content:encoded>Screen sharing makes small WhatsApp details suddenly important. A message preview can appear in the sidebar, a contact name can identify a private conversation, and a profile photo can tell people more than you intended.
+- [Pinterest Business: How to make Pins](https://business.pinterest.com/en-ca/how-to-make-pins/)</content:encoded></item><item><title>How to Blur WhatsApp Messages During a Screen Share</title><link>https://amrita-labs.com/blog/how-to-blur-whatsapp-messages-during-screen-share/</link><guid isPermaLink="true">https://amrita-labs.com/blog/how-to-blur-whatsapp-messages-during-screen-share/</guid><description>Blur WhatsApp Web messages, names, previews, profile photos, and media before a screen share or recording with this step-by-step setup.</description><pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate><content:encoded>**The safest fast setup is to blur WhatsApp Web&apos;s content first, then share only the intended tab or browser window.** Enable separate controls for messages, names, previews, profile photos, media, and the compose box based on what the meeting can show.
 
-The safest fix is not to rely on noticing every message before it appears. Prepare WhatsApp Web before you start sharing, choose the right browser surface, and keep sensitive parts of the page blurred while the call is running.
+Screen sharing makes small WhatsApp details suddenly important. A message preview can appear in the sidebar, a contact name can identify a private conversation, and a profile photo can tell people more than you intended. Prepare the page before the call instead of relying on noticing every sensitive element as it appears.
 
 **Privacy Blur for WhatsApp is a free Chrome extension that blurs chats, messages, names, and media on WhatsApp Web during screen sharing.** It runs on the WhatsApp Web page and gives you separate controls for the parts of the interface you want to hide.
 
@@ -2540,7 +2556,21 @@ Save this short routine for your next meeting:
 8. Keep the blur enabled while new messages and conversations load.
 9. Stop sharing before changing privacy settings or opening another private page.
 
-The routine takes less time after you have used it a few times. More importantly, it moves privacy preparation before the moment when other people are already watching.
+The routine takes less time after you have used it a few times. More importantly, it moves privacy preparation before the moment when other people are already watching. For a narrower setup, see how to [hide WhatsApp chat names and profiles](/blog/03-hide-whatsapp-chats-contact-names-meetings/) or [blur WhatsApp media and profile photos](/blog/05-blur-whatsapp-media-profile-photos/).
+
+## Frequently asked questions
+
+### How do I blur WhatsApp messages before screen sharing?
+
+Open WhatsApp Web before the call, enable blur for messages and surrounding identifiers, inspect the active chat and sidebar, and then share the specific WhatsApp tab or a controlled browser window.
+
+### Does WhatsApp have a built-in blur for screen sharing?
+
+No. WhatsApp Web does not provide a built-in presenter mode that blurs existing messages, names, previews, and media. A browser privacy layer can cover those elements visually, while tab or window sharing limits the rest of the desktop you expose.
+
+### Does message blur protect content outside WhatsApp Web?
+
+No. A WhatsApp Web blur controls the visible page only. It does not hide other tabs or apps, encrypt messages, or prevent access through browser developer tools.
 
 ## Try Privacy Blur for WhatsApp
 
@@ -4291,83 +4321,141 @@ If your screen-sharing risk is spread across lots of sites, **Page Blur** is the
 
 If you screen share Discord, Microsoft Teams, or WhatsApp Web often, install the matching sibling extension — [Discord](https://amrita-labs.com/privacy-blur-discord/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-discord_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy), [Teams](https://amrita-labs.com/privacy-blur-teams/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-teams_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy), or [WhatsApp](https://amrita-labs.com/privacy-blur-whatsapp/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-whatsapp_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy) — for the same platform-specific precision.
 
-Ready to make Slack safer before your next call? **[Get Privacy Blur for Slack](https://amrita-labs.com/privacy-blur-slack/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-slack_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy)** and keep sensitive Slack content hidden while you share.</content:encoded></item><item><title>7 Best Gmail Chrome Extensions for Productivity (2026)</title><link>https://amrita-labs.com/blog/best-gmail-chrome-extensions-productivity/</link><guid isPermaLink="true">https://amrita-labs.com/blog/best-gmail-chrome-extensions-productivity/</guid><description>The best Gmail Chrome extensions for productivity in 2026, compared for writing, scheduling, tracking, templates, CRM, and focus.</description><pubDate>Mon, 20 Jul 2026 00:00:00 GMT</pubDate><content:encoded>Gmail is powerful, but the default compose experience is still pretty basic. You can write, attach files, and hit send — but that does not solve the real problems most people deal with every day: weak subject lines, missed follow-ups, repetitive replies, cluttered inboxes, and no easy way to tell what happened after an email went out.
+Ready to make Slack safer before your next call? **[Get Privacy Blur for Slack](https://amrita-labs.com/privacy-blur-slack/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-slack_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy)** and keep sensitive Slack content hidden while you share.</content:encoded></item><item><title>7 Best Gmail Chrome Extensions for Productivity in 2026</title><link>https://amrita-labs.com/blog/best-gmail-chrome-extensions-productivity/</link><guid isPermaLink="true">https://amrita-labs.com/blog/best-gmail-chrome-extensions-productivity/</guid><description>Compare seven Gmail Chrome extensions for subject lines, scheduling, tracking, writing, templates, CRM, and inbox focus.</description><pubDate>Mon, 20 Jul 2026 00:00:00 GMT</pubDate><content:encoded>**The best Gmail Chrome extension is the one that removes your biggest repeated task.** For subject-line feedback, start with **EmailSubjectScore Pro**; for scheduling and follow-ups, use **Boomerang**; for CRM context, use **HubSpot**. The full list below also covers tracking, writing, templates, and inbox cleanup.
 
-That is why the right Chrome extension can make Gmail feel like a real productivity tool instead of just an inbox. For this list, I focused on extensions that help professionals, freelancers, sales reps, recruiters, and operators move faster without turning Gmail into a mess.
+Gmail&apos;s core workflow is intentionally simple. Extensions become useful when the same friction appears every day: deciding whether a subject line is clear, remembering a follow-up, pasting the same answer, or checking a CRM before replying.
 
-## What Makes a Great Gmail Extension?
+![EmailSubjectScore Pro shown in Gmail for live subject-line feedback](/assets/blog/emailsubjectscore-cws.png)
 
-- It works naturally inside Gmail or right alongside it
-- It removes steps instead of adding more tab switching
-- It has a free tier you can actually test in real work
-- It is useful without demanding a complex setup
-- It solves a recurring daily problem: writing, follow-up, tracking, templates, CRM, or focus
+## Quick choice by task
 
-## 2. Boomerang for Gmail
+| If you need to… | Start with |
+|---|---|
+| Improve a Gmail subject line before sending | EmailSubjectScore Pro |
+| Schedule a message or remember a follow-up | Boomerang |
+| Know whether an email was opened or clicked | Mailtrack |
+| Edit grammar, spelling, or tone | Grammarly |
+| Reuse answers, pitches, and signatures | Text Blaze |
+| Reply with CRM contact context | HubSpot Sales |
+| Reduce inbox visual clutter | Simplify Gmail |
 
-**What it does:** Boomerang helps you schedule emails, set follow-up reminders, and pause your inbox so you can work without constant interruptions. It is one of the most established Gmail productivity tools for a reason: it handles the practical parts of email that people usually try to manage from memory.
+## 1. EmailSubjectScore Pro — Subject-line feedback inside Gmail
 
-![Boomerang for Gmail on Chrome Web Store](/assets/blog/boomerang-cws.png)
+EmailSubjectScore Pro gives live subject-line feedback for spam risk, clarity, and urgency directly in Gmail&apos;s compose window. It also offers AI rewrite suggestions when the current line is weak.
 
-If you routinely draft client replies late at night, Boomerang lets you write now and send tomorrow morning. If you are waiting on a proposal, invoice, or intro, you can ask Boomerang to remind you when nobody replies. Inbox Pause is also genuinely useful for people who need focused work blocks instead of reacting to every new message all day.
+The free plan includes 10 AI scores per day, up to 50 per month, with no signup. Re-scoring a subject from the last 24 hours does not consume another score.
 
-**Best feature:** Send later and follow-up reminders in the same workflow.
+**Best feature:** Feedback and rewrites stay inside the compose flow.
 
-**Limitation:** It does not help with writing quality or subject line optimization. A perfectly timed email still underperforms if the subject line gets ignored. The free plan is also quite limited at 10 credits/month — most active emailers hit that cap within the first few days.
+**Best for:** people who write outreach, client updates, recruiting messages, or newsletters and want to improve the subject line before sending.
 
-**Price:** Free for 10 credits/month. Paid plans run about $4.98-$14.98/month.
+**Limit:** It improves the subject line; it does not replace good targeting, a relevant message, or a lawful email program.
 
-**Best for:** Scheduling, follow-up automation, and anyone who wants more control over when email gets sent and seen.
+[Get EmailSubjectScore Pro](https://amrita-labs.com/gmail-subject-score/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=gmail-subject-score_blog&amp;utm_content=best-gmail-chrome-extensions-productivity)
 
-## 4. Grammarly
+## 2. Boomerang for Gmail — Send later and follow up
 
-**What it does:** Grammarly gives you real-time spelling, grammar, and tone suggestions while you write. Even though it is not Gmail-specific, it is still one of the most useful Chrome extensions for anyone who spends a big part of the day in email. It catches the small mistakes that make fast replies feel sloppy and the tone issues that can make short emails sound harsher than intended.
+Boomerang handles time-based email tasks: schedule a message, pause part of the inbox, and receive a reminder when a conversation needs attention.
 
-![Grammarly on Chrome Web Store](/assets/blog/grammarly-cws.png)
+It is most useful when the job is operational rather than creative. Boomerang is still primarily a scheduling and follow-up tool, but it also includes writing-quality feedback through Respondable, so it can help with message polish as well as timing.
 
-For busy professionals, Grammarly is less about perfect grammar and more about shipping cleaner communication faster. If you write proposals, client updates, introductions, support replies, or cold outreach, it helps reduce the friction between &quot;good enough draft&quot; and &quot;ready to send.&quot; Because it works beyond Gmail, it also carries over into docs, LinkedIn, and web forms.
+**Best feature:** Scheduling and follow-up reminders share one workflow.
 
-**Best feature:** Real-time writing improvement everywhere, including Gmail.
+**Best for:** professionals who regularly send time-sensitive messages or manage open conversations.
 
-**Limitation:** It does not score subject lines specifically — it helps the body but ignores the most important line in the email. It is also not a workflow tool for scheduling, CRM, or templates. The premium tier at $12/month is steep for people who mostly need help with short email messages rather than long documents.
+![Boomerang for Gmail shown on the Chrome Web Store](/assets/blog/boomerang-cws.png)
 
-**Price:** Free basic plan. Premium starts around $12/month.
+## 3. Mailtrack — Email open and link tracking
 
-**Best for:** Overall writing quality and people who want cleaner emails without slowing down.
+Mailtrack adds read-status and link-click information to Gmail conversations. That can be useful when a sender needs a lightweight visibility signal after an email leaves the inbox.
 
-## 6. HubSpot Sales
+Treat tracking as context, not certainty. Privacy settings, email clients, and image-loading behavior can affect the signal. A lack of an open event is not proof that a person ignored the email.
 
-**What it does:** HubSpot Sales brings CRM features into Gmail, including email tracking, template support, contact records, and meeting scheduling. If your inbox is tightly connected to pipeline management, this kind of extension can save a lot of tab-switching.
+**Best feature:** Open and click signals without moving to a separate outreach platform.
 
-The value here is not just convenience. It is context. When you open an email, seeing the contact history, company details, or prior interactions can help you respond faster and more intelligently. For sales teams, account managers, and founders running outreach from a CRM-backed workflow, that matters. You spend less time hunting for context and more time moving the conversation forward.
+**Best for:** freelancers, recruiters, and salespeople who want basic follow-up context.
 
-**Best feature:** CRM context inside Gmail for sales and relationship management.
+## 4. Grammarly — Writing and tone help
 
-**Limitation:** It can feel like too much tool for solo freelancers or people who just want a lighter, faster Gmail setup. The setup is also heavier than simpler extensions — you&apos;re adding a full CRM layer on top of Gmail, which some people find slows down their workflow rather than speeding it up.
+Grammarly provides spelling, grammar, clarity, and tone suggestions as you write in Gmail and elsewhere. It is useful for catching errors in fast replies and smoothing language before a message leaves your outbox.
 
-**Price:** Free CRM and extension available. Paid plans typically start at $20+/month depending on features.
+It is broader than Gmail and is not a workflow tool for sending, tracking, or CRM management. For subject-specific feedback, use a dedicated subject-line tool alongside it.
 
-**Best for:** Sales teams and operators who already live in a CRM-driven workflow.
+**Best feature:** The same writing support works across Gmail and other browser-based tools.
 
-## Comparison Table
+**Best for:** people who write often and want a consistent proofreading layer.
 
-| Extension | Category | Price | Works in compose? |
-|---|---|---|---|
-| EmailSubjectScore Pro | Subject line scoring | Free (50 scores/month) | Yes |
-| Boomerang for Gmail | Scheduling and follow-ups | Free plan, paid from $4.98-$14.98/mo | Yes |
-| Mailtrack | Email tracking | Free, paid from $5+/mo | Yes |
-| Grammarly | Writing quality | Free, Premium from $12/mo | Yes |
-| Text Blaze | Templates and snippets | Free, Pro from $2.99/mo | Yes |
-| HubSpot Sales | CRM and sales workflow | Free CRM, paid from $20+/mo | Yes |
-| Simplify Gmail | Interface cleanup and focus | Free trial, then $3/mo or $36/yr | No |
+![Grammarly extension shown on the Chrome Web Store](/assets/blog/grammarly-cws.png)
 
-## The Best Gmail Productivity Extension for Most People
+## 5. Text Blaze — Reusable text and snippets
 
-If your goal is to spend less time in Gmail while getting better results from the emails you already send, the best place to start is the compose box itself. That is where subject lines get written, where weak first impressions happen, and where a small improvement can pay off every single day.
+Text Blaze turns frequently used responses, links, instructions, and signatures into reusable snippets. It saves time when the text is genuinely repetitive and can be reviewed without losing accuracy.
 
-Try **EmailSubjectScore Pro** if you want real-time feedback on spam risk, clarity, and urgency without leaving Gmail. The free plan gives you 50 scores per month, which is enough for most people to feel the difference quickly.
+The tradeoff is that a template can sound automated. Use snippets for stable facts and structure, then personalize the parts that depend on the recipient or situation.
 
-[Get EmailSubjectScore Pro](https://amrita-labs.com/gmail-subject-score/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=gmail-subject-score_blog&amp;utm_content=best-gmail-chrome-extensions-productivity)</content:encoded></item><item><title>How to Write Email Subject Lines That Get Replies</title><link>https://amrita-labs.com/blog/email-subject-line-tips-reply-rate/</link><guid isPermaLink="true">https://amrita-labs.com/blog/email-subject-line-tips-reply-rate/</guid><description>A practical, data-backed guide to writing better email subject lines for cold outreach, client pitches, follow-ups, and job search emails.</description><pubDate>Mon, 20 Jul 2026 00:00:00 GMT</pubDate><content:encoded>Your email lives or dies in about 2-3 seconds. Before anyone reads your pitch, proposal, follow-up, or intro, they scan the subject line and make a snap decision: open, ignore, or delete.
+**Best feature:** Repetitive copy can be inserted and updated quickly.
+
+**Best for:** support, recruiting, operations, and sales teams that send many structured replies.
+
+## 6. HubSpot Sales — CRM context in Gmail
+
+HubSpot Sales connects Gmail with contact records, email templates, meeting links, and pipeline context. It reduces the need to switch between a conversation and a CRM when the CRM is already part of the team&apos;s workflow.
+
+For a solo user who only needs a timer or spelling check, the setup may be unnecessary. The value rises when email activity needs to stay connected to shared customer records.
+
+**Best feature:** Contact and pipeline context appears alongside the inbox workflow.
+
+**Best for:** teams already using HubSpot for sales or customer relationships.
+
+## 7. Simplify Gmail — A quieter inbox
+
+Simplify Gmail changes the presentation of Gmail to reduce visual noise. It is useful for focus, but it does not schedule, track, or improve the content of an email.
+
+Use it when the problem is interface overload rather than a missing writing or follow-up feature.
+
+**Best feature:** A cleaner Gmail view with fewer visual distractions.
+
+**Best for:** people who want Gmail to feel less crowded.
+
+## Comparison table
+
+| Extension | Main job | Works while composing? | Best for |
+|---|---|:---:|---|
+| **EmailSubjectScore Pro** | Subject-line feedback | Yes | Outreach and recurring email |
+| **Boomerang** | Scheduling and follow-ups | Yes | Time-based email work |
+| **Mailtrack** | Open and click signals | Yes | Lightweight follow-up context |
+| **Grammarly** | Grammar and tone | Yes | Writing quality |
+| **Text Blaze** | Reusable text | Yes | Structured, repetitive replies |
+| **HubSpot Sales** | CRM workflow | Yes | Sales teams using HubSpot |
+| **Simplify Gmail** | Interface cleanup | No | Focus and inbox simplicity |
+
+## How to avoid installing too many extensions
+
+Choose one extension for a writing problem and one for a workflow problem. For example:
+
+- **Subject line + timing:** EmailSubjectScore Pro and Boomerang
+- **Writing + reusable answers:** Grammarly and Text Blaze
+- **Outreach + customer context:** EmailSubjectScore Pro and HubSpot Sales
+
+Avoid stacking tools that duplicate the same job. Review each extension&apos;s permissions and remove it when the time saved no longer justifies the extra interface or data access.
+
+## Frequently asked questions
+
+### What is the best Gmail Chrome extension for productivity?
+
+The best extension depends on the bottleneck. Use EmailSubjectScore Pro for subject-line feedback, Boomerang for scheduling and follow-ups, Mailtrack for tracking, Grammarly for writing help, Text Blaze for reusable text, HubSpot for CRM context, or Simplify Gmail for a cleaner interface.
+
+### Can I install several Gmail extensions at once?
+
+Yes, but start with one or two that solve different problems. Too many extensions can crowd the Gmail interface or request overlapping permissions, so remove tools that do not save time.
+
+### Do Gmail extensions guarantee better email results?
+
+No. Extensions can reduce repetitive work and improve specific parts of an email workflow, but they cannot guarantee opens, replies, delivery, or sales.
+
+## Start with the compose line
+
+If your Gmail problem begins before every send, improve the part of the email that makes the first impression. [Try EmailSubjectScore Pro](https://amrita-labs.com/gmail-subject-score/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=gmail-subject-score_blog&amp;utm_content=best-gmail-chrome-extensions-productivity) for live subject-line scoring and rewrite suggestions without leaving Gmail.</content:encoded></item><item><title>How to Write Email Subject Lines That Get Replies</title><link>https://amrita-labs.com/blog/email-subject-line-tips-reply-rate/</link><guid isPermaLink="true">https://amrita-labs.com/blog/email-subject-line-tips-reply-rate/</guid><description>A practical, data-backed guide to writing better email subject lines for cold outreach, client pitches, follow-ups, and job search emails.</description><pubDate>Mon, 20 Jul 2026 00:00:00 GMT</pubDate><content:encoded>Your email lives or dies in about 2-3 seconds. Before anyone reads your pitch, proposal, follow-up, or intro, they scan the subject line and make a snap decision: open, ignore, or delete.
 
 That tiny line carries more weight than most people realize. Cleanlist reports that 47% of recipients open an email based on the subject line alone, while 69% report emails as spam based on the subject line alone (Cleanlist 2026). And because average cold email reply rates sit around 3-5% across 53M+ emails analyzed, small subject-line improvements matter a lot more than they look on paper (Saleshandy 2026).
 
@@ -4567,15 +4655,13 @@ Start with a small set of clear variations for any meaningful outreach campaign.
 
 If your subject line is too long, too generic, too pushy, or too spammy, the rest of your email never gets a fair chance. A better subject line will not fix a weak offer, but it will help good emails earn more of the replies they deserve.
 
-If you want an easy way to check subject lines as you write them, install **[EmailSubjectScore Pro](https://amrita-labs.com/gmail-subject-score/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=gmail-subject-score_blog&amp;utm_content=email-subject-line-tips-reply-rate)**. It works directly inside Gmail, scores spam risk, clarity, and urgency in real time, includes AI rewrite suggestions, and gives you **50 free scores per month** before you ever need Pro.</content:encoded></item><item><title>How to Hide Slack Messages During Screen Sharing: 6 Practical Options (2026)</title><link>https://amrita-labs.com/blog/hide-slack-messages-screen-sharing/</link><guid isPermaLink="true">https://amrita-labs.com/blog/hide-slack-messages-screen-sharing/</guid><description>The fastest way to hide Slack messages during screen sharing is to install a screen-privacy Chrome extension. Here are 6 practical methods for Zoom, Google Meet, and Microsoft Teams — with a comparison table.</description><pubDate>Mon, 20 Jul 2026 00:00:00 GMT</pubDate><content:encoded>**The fastest way to hide Slack messages during screen sharing is to install a screen-privacy Chrome extension that blurs message previews, channel names, and DMs before you share.** Slack does not have a built-in privacy mode, so you need either an extension, a window-sharing strategy, or a mix of both.
+If you want an easy way to check subject lines as you write them, install **[EmailSubjectScore Pro](https://amrita-labs.com/gmail-subject-score/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=gmail-subject-score_blog&amp;utm_content=email-subject-line-tips-reply-rate)**. It works directly inside Gmail, scores spam risk, clarity, and urgency in real time, includes AI rewrite suggestions, and gives you **50 free scores per month** before you ever need Pro.</content:encoded></item><item><title>How to Hide Slack Messages While Screen Sharing (6 Ways)</title><link>https://amrita-labs.com/blog/hide-slack-messages-screen-sharing/</link><guid isPermaLink="true">https://amrita-labs.com/blog/hide-slack-messages-screen-sharing/</guid><description>Hide Slack messages, channel names, DMs, and previews during screen sharing with six practical options for Zoom, Meet, and Teams.</description><pubDate>Mon, 20 Jul 2026 00:00:00 GMT</pubDate><content:encoded>**The fastest way to hide Slack messages during screen sharing is to install a screen-privacy Chrome extension that blurs message previews, channel names, and DMs before you share.** Slack does not have a built-in privacy mode, so you need either an extension, a window-sharing strategy, or a mix of both.
 
 You&apos;ve probably had this moment: you&apos;re sharing your screen, talking through a project update, and then you notice Slack sitting there with a private message preview, a sensitive channel name, or a thread you definitely didn&apos;t mean to show the whole room.
 
 If you need a fix fast, **[Privacy Blur for Slack](https://amrita-labs.com/privacy-blur-slack/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-slack_blog&amp;utm_content=hide-slack-messages-screen-sharing)** is the most practical option because it lets you keep Slack open while hiding the parts you don&apos;t want coworkers or clients to see. But it&apos;s not the only way to reduce the risk.
 
-This guide walks through the best ways to hide Slack messages during screen sharing, ranked by how well they protect your privacy without slowing down your meeting. Some methods are perfect if Slack needs to stay visible. Others work better if you just want the safest possible setup before you click Share.
-
-Also using **Discord**, **Microsoft Teams**, or **WhatsApp Web**? Each has its own screen-privacy extension: [Privacy Blur for Discord](https://amrita-labs.com/privacy-blur-discord/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-discord_blog&amp;utm_content=hide-slack-messages-screen-sharing), [Privacy Blur for Teams](https://amrita-labs.com/privacy-blur-teams/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-teams_blog&amp;utm_content=hide-slack-messages-screen-sharing), and [Privacy Blur for WhatsApp](https://amrita-labs.com/privacy-blur-whatsapp/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-whatsapp_blog&amp;utm_content=hide-slack-messages-screen-sharing). Same idea, different platforms.
+This guide walks through six ways to hide Slack messages during screen sharing, ranked by how much flexibility they offer once the meeting starts. Some methods are best if Slack needs to stay visible; others reduce risk by keeping Slack off the shared surface entirely. For other apps, compare the broader [screen-sharing privacy options](/blog/best-chrome-extensions-screen-sharing-privacy/).
 
 ## Why Slack doesn&apos;t have a built-in solution
 
@@ -4700,6 +4786,10 @@ If Slack isn&apos;t essential during the meeting, sharing only a specific window
 
 ## FAQ
 
+### How can I hide Slack messages during screen sharing?
+
+If Slack must stay visible, blur its message and context zones and enable Do Not Disturb. If Slack is not part of the presentation, share a specific tab or window, move Slack to another virtual desktop, or close it.
+
 ### Does Privacy Blur for Slack work in the Slack desktop app?
 
 No. Privacy Blur for Slack works on **app.slack.com in Chrome**. If you mainly use the desktop app, you can switch to Slack Web before a meeting or use one of the non-extension methods in this guide.
@@ -4797,93 +4887,103 @@ That is fixable.
 
 Before you publish your next pin, run this checklist once — or make it even faster by using a live scoring tool inside Pinterest itself.
 
-**Install [Pinello](https://amrita-labs.com/pinello/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=pinello_blog&amp;utm_content=pinterest-pin-seo-checklist-before-publishing)** and check every pin for image quality, board fit, title SEO, description optimization, and keyword density before you hit publish.</content:encoded></item><item><title>5 Best Free Chrome Extensions for Pinterest Creators (2026)</title><link>https://amrita-labs.com/blog/free-pinterest-chrome-extensions-creators/</link><guid isPermaLink="true">https://amrita-labs.com/blog/free-pinterest-chrome-extensions-creators/</guid><description>Boost your Pinterest SEO and pin performance with these 5 free Chrome extensions. From real-time pin scoring to keyword research and analytics.</description><pubDate>Fri, 17 Jul 2026 00:00:00 GMT</pubDate><content:encoded>Pinterest rewards consistency, quality, and optimization. But manually checking image ratios, crafting keyword-rich descriptions, and analyzing which pins actually perform — across dozens of boards — eats hours every week.
+**Install [Pinello](https://amrita-labs.com/pinello/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=pinello_blog&amp;utm_content=pinterest-pin-seo-checklist-before-publishing)** and check every pin for image quality, board fit, title SEO, description optimization, and keyword density before you hit publish.</content:encoded></item><item><title>5 Free Pinterest Chrome Extensions for Creators (2026)</title><link>https://amrita-labs.com/blog/free-pinterest-chrome-extensions-creators/</link><guid isPermaLink="true">https://amrita-labs.com/blog/free-pinterest-chrome-extensions-creators/</guid><description>Compare five free Chrome extensions for Pinterest creators, from Pin review and saving to scheduling and keyword research.</description><pubDate>Fri, 17 Jul 2026 00:00:00 GMT</pubDate><content:encoded>**The best free Pinterest Chrome extension depends on the job:** use **Pinello** to review a draft Pin, **Save to Pinterest** to collect images from other websites, **Tailwind** to schedule, **PinRadar** for visible-Pin research, and **Keywords Everywhere** for keyword context.
 
-These 5 Chrome extensions handle the tedious parts so you can focus on creating content that drives traffic.
+The useful question is not which extension has the longest feature list. It is which step in your workflow currently takes too much time or remains easy to miss. A creator publishing a new Pin needs a different tool from someone building a visual reference board or researching keywords.
 
-Pinello is a free Chrome extension that scores Pinterest pins across 5 dimensions — image, board fit, title, description, and hashtags — in real time.
+![Five Pinterest Chrome extensions compared for pin review, saving, scheduling, analytics, and keyword research](/assets/blog/pinterest-chrome-extensions-hero.png)
 
-![5 Best Free Chrome Extensions for Pinterest Creators — comparison of Pinello, Tailwind, Save to Pinterest, PinRadar, and Keywords Everywhere](/assets/blog/pinterest-chrome-extensions-hero.png)
+## Quick comparison
 
-## 2. Tailwind — Pin Scheduling &amp; SmartSchedule
+| Extension | Best for | Free starting point | Main limitation |
+|---|---|---|---|
+| **Pinello** | Reviewing a Pin before publishing | Feed and detail scores, Pin Doctor, limited AI actions | It is a review aid, not a performance guarantee |
+| **Tailwind** | Scheduling a publishing queue | Limited free plan | Best value appears when scheduling is the core job |
+| **Save to Pinterest** | Saving images from any webpage | Free browser extension | It saves content; it does not review Pin quality |
+| **PinRadar** | Researching visible Pin engagement patterns | Free access | Research signals do not replace Pinterest analytics |
+| **Keywords Everywhere** | Finding related keyword ideas while browsing | Free extension; search-volume data uses credits | Not a Pinterest-only workflow tool |
 
-**What it does:** Schedule pins from any webpage with a click. Tailwind&apos;s SmartSchedule algorithm posts at optimal times based on when your audience is most active.
+## 1. Pinello — Pre-publish Pin review
 
-**Why creators love it:**
+Pinello is the most direct option for creators who want help catching problems before a Pin goes live. It surfaces a Feed Score while browsing and a Pin Doctor inside Pinterest&apos;s Create Pin flow. The checks cover image, title, description, topics, and board match.
 
-- Bulk image selection — schedule an entire blog post&apos;s images as pins in seconds
-- SmartSchedule picks the best posting times automatically
-- Tailwind Communities let you share content in niche groups for organic reach
-- AI Pin Designer generates pin templates from your content
-- Analytics dashboard shows which pins drive the most traffic
+The free plan includes 20 Pin Doctor checks per month, 5 copy or Board Match AI actions, Feed Score, Pin Detail Score, and the Pinterest ad-hiding control. Structural checks run locally; AI actions run only when the creator requests them.
 
-**Best for:** Creators who batch-create content and want hands-off scheduling. Tailwind handles the *when* and *where* — you handle the *what*.
+**Best for:** bloggers, Etsy sellers, and visual-content creators who want one last review of the image and copy before publishing.
 
-**Price:** Free plan includes 5 posts/month. Pro plan starts at $14.99/month (or $9.99/month billed annually) for 100+ posts.
+**Keep in mind:** Pinello reviews the draft information available to it. It does not guarantee future saves, clicks, reach, or ranking.
 
-🔗 [Install Tailwind on Chrome Web Store](https://chromewebstore.google.com/detail/tailwind-pinterest-market/gkbhgdhhefdphpikedbinecandoigdel)
+[Review your next Pin with Pinello](https://amrita-labs.com/pinello/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=pinello_blog&amp;utm_content=free-pinterest-chrome-extensions-creators)
 
-![Tailwind Pinterest scheduling extension](/assets/blog/tailwind-pinterest-scheduling.png)
+## 2. Tailwind — Scheduled Pinterest publishing
 
-## 4. PinRadar — Hidden Pin Analytics &amp; Viral Score
+Tailwind&apos;s main job is scheduling. It helps creators queue Pinterest content and group publishing work into planned sessions rather than manually posting throughout the week.
 
-**What it does:** Reveals engagement stats that Pinterest hides by default — saves, repins, reactions, and a calculated &quot;viral score&quot; badge on every pin in your feed.
+If your bottleneck is remembering when to publish, scheduling is more useful than another scoring tool. If your bottleneck is an unclear title, weak image crop, or poor board match, fix those issues before adding the Pin to a queue.
 
-**Why creators love it:**
+**Best for:** creators who batch-produce blog or product content and want a planned publishing workflow.
 
-- See saves, repins, and viral scores directly on pins as you scroll
-- Sort any board&apos;s pins by performance (saves, date, viral score)
-- Hover popups with deep analytics on any pin
-- CSV export for external analysis and content planning
-- Batch download pin images/videos in HD
-- Runs 100% locally — no data sent to external servers
-- Free license key at pinradar.io unlocks all features
+🔗 [View Tailwind on the Chrome Web Store](https://chromewebstore.google.com/detail/tailwind-pinterest-market/gkbhgdhhefdphpikedbinecandoigdel)
 
-**Best for:** Creators who want to reverse-engineer what&apos;s working. Find viral content in your niche, understand what competitors&apos; top-performing pins have in common, then replicate that formula.
+![Tailwind Pinterest scheduling extension showing its browser workflow](/assets/blog/tailwind-pinterest-scheduling.png)
 
-**Price:** Free (sign up at pinradar.io for a free license key that unlocks all features).
+## 3. Save to Pinterest — Quick saving from any webpage
 
-🔗 [Install PinRadar on Chrome Web Store](https://chromewebstore.google.com/detail/pinradario-viral-pins-h/ncoiefcflgojejmljlcnomjgecbnocok)
+Save to Pinterest is useful when you are browsing a site and want to turn an image into a Pin without leaving the page. It removes the manual step of downloading an image, opening Pinterest, and uploading it again.
 
-![PinRadar Pinterest analytics and viral score extension](/assets/blog/pinradar-pinterest-analytics.png)
+It is a capture tool rather than an optimization tool. For a strong final draft, still review the image, title, description, destination, and board before publishing.
 
-## Quick Comparison Table
+**Best for:** curating content or product references from websites you already visit.
 
-| Extension | Pin scoring | Scheduling | SEO keywords | Works on pinterest.com | Price |
-|-----------|:-----------:|:----------:|:------------:|:---------------------:|-------|
-| **Pinello** | ✅ 5 dimensions | ❌ | ✅ Built-in | ✅ | Free (50 AI/month) |
-| **Tailwind** | ❌ | ✅ SmartSchedule | ❌ | Partial (saves from anywhere) | Free plan + $14.99/mo |
-| **Save to Pinterest** | ❌ | ❌ | ❌ | ❌ (saves TO Pinterest) | Free |
-| **PinRadar** | ❌ (analytics, not scoring) | ❌ | ❌ | ✅ | Free |
-| **Keywords Everywhere** | ❌ | ❌ | ✅ | ✅ | Free + $2/mo for volume |
+## 4. PinRadar — Research visible Pin patterns
 
-## Frequently Asked Questions
+PinRadar focuses on research inside Pinterest. It exposes visible engagement-related information and provides ways to inspect and compare Pins while browsing a niche.
 
-**Do these extensions slow down Pinterest?**
+That can help you form questions about a competitor&apos;s design, topic, and presentation. It should not be treated as a prediction engine: Pinterest account analytics remain the place to evaluate your own published results.
 
-No. All 5 are lightweight. Pinello and PinRadar run analytics locally in your browser — no external requests while you browse. Save to Pinterest is built by Pinterest themselves and weighs almost nothing.
+**Best for:** creators who spend time researching visual and engagement patterns before planning a content batch.
 
-**Can I use multiple Pinterest extensions at once?**
+🔗 [View PinRadar on the Chrome Web Store](https://chromewebstore.google.com/detail/pinradario-viral-pins-h/ncoiefcflgojejmljlcnomjgecbnocok)
 
-Yes. They don&apos;t conflict. A common setup is Pinello + PinRadar + Keywords Everywhere running simultaneously — each serves a different purpose.
+![PinRadar Pinterest analytics and research extension](/assets/blog/pinradar-pinterest-analytics.png)
 
-**Do any of these read my Pinterest password?**
+## 5. Keywords Everywhere — Keyword discovery across the browser
 
-None of these extensions require your Pinterest login credentials. They work by reading the publicly visible page content (pin text, images, stats).
+Keywords Everywhere is a general browser keyword tool rather than a Pinterest-only assistant. Its value is bringing keyword ideas and related search context into pages while you research a topic.
 
-**What about Pin Inspector ($67)?**
+Use those signals to understand language people may recognize, then write naturally for the Pin and destination. A keyword tool cannot tell you which phrase is the right fit for every board or audience.
 
-Pin Inspector is a solid keyword research tool, but it&apos;s a one-time $67 purchase and primarily a desktop app. If you only need keyword suggestions while browsing Pinterest, Keywords Everywhere (free) covers most of the same ground. Pin Inspector is worth it if you do deep competitive research or need batch keyword exports.
+**Best for:** creators who already research search terms across Google, YouTube, and other sites and want to reuse that process for Pinterest planning.
 
----
+## Which combination should you choose?
 
-## Start With Scoring
+- **Drafting a Pin:** Start with Pinello for the pre-publish review.
+- **Saving references:** Use Save to Pinterest or the pin-collection tool you already trust.
+- **Batch publishing:** Add a scheduler such as Tailwind.
+- **Studying your niche:** Use PinRadar for visible-Pin research and Pinterest analytics for your own published results.
+- **Researching search language:** Use Keywords Everywhere alongside the source that matters to your audience.
 
-The highest-ROI optimization for Pinterest is pre-publish scoring. A single pin that scores green across all 5 dimensions — good image, relevant board, keyword-rich title, optimized description, proper hashtags — outperforms 10 pins posted without any optimization.
+Tools solve different steps. Installing all five at once is not automatically better than choosing the one that removes your biggest bottleneck.
 
-Most creators spend hours on design but seconds on the title and description. That&apos;s backwards. Pinterest&apos;s search algorithm weights text just as heavily as the image.
+## Frequently asked questions
 
-Score your next pin before you publish → [Get Pinello (Free)](https://amrita-labs.com/pinello/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=pinello_blog&amp;utm_content=free-pinterest-chrome-extensions-creators)</content:encoded></item><item><title>How to Add Google Consent Mode v2 to Shopify (2026 Guide)</title><link>https://amrita-labs.com/blog/consent-mode-v2-shopify-guide/</link><guid isPermaLink="true">https://amrita-labs.com/blog/consent-mode-v2-shopify-guide/</guid><description>Google Consent Mode v2 lets your Shopify store keep advertising and analytics measurement when EU visitors reject cookies. This step-by-step guide covers manual setup with GTM plus the free app option.</description><pubDate>Tue, 14 Jul 2026 00:00:00 GMT</pubDate><content:encoded>**The fastest way to add Google Consent Mode v2 to Shopify is to install a consent app that already sends all four consent signals to Google.** If you prefer manual control, you can wire it up through Google Tag Manager. Both paths are covered below.
+### What is the best free Pinterest Chrome extension for creators?
+
+It depends on the job. Pinello is the best fit for reviewing a Pin before publishing, Save to Pinterest is useful for saving content from other pages, Tailwind supports scheduling, PinRadar focuses on Pin research, and Keywords Everywhere supports keyword discovery.
+
+### Can I use more than one Pinterest extension?
+
+Yes. Extensions that serve different jobs, such as Pin review, saving, and keyword research, can be used together. Keep permissions narrow and remove tools you no longer need.
+
+### Do Pinterest extensions guarantee more traffic or sales?
+
+No. They can reduce repetitive work and help you review content before publishing, but they cannot guarantee impressions, saves, clicks, ranking, or revenue.
+
+## Start with the part of the workflow you can control
+
+Before looking for another extension, identify whether your problem is image quality, copy, board fit, scheduling, saving, or research. Pinello is a useful starting point when the goal is to review a Pinterest draft before it leaves the editor.
+
+[Get Pinello on Chrome](https://amrita-labs.com/pinello/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=pinello_blog&amp;utm_content=free-pinterest-chrome-extensions-creators)</content:encoded></item><item><title>How to Add Google Consent Mode v2 to Shopify (2026 Guide)</title><link>https://amrita-labs.com/blog/consent-mode-v2-shopify-guide/</link><guid isPermaLink="true">https://amrita-labs.com/blog/consent-mode-v2-shopify-guide/</guid><description>Google Consent Mode v2 lets your Shopify store keep advertising and analytics measurement when EU visitors reject cookies. This step-by-step guide covers manual setup with GTM plus the free app option.</description><pubDate>Tue, 14 Jul 2026 00:00:00 GMT</pubDate><content:encoded>**The fastest way to add Google Consent Mode v2 to Shopify is to install a consent app that already sends all four consent signals to Google.** If you prefer manual control, you can wire it up through Google Tag Manager. Both paths are covered below.
 
 *Consent requirements vary by business and jurisdiction. This guide provides technical information, not legal advice, and no consent app by itself guarantees compliance.*
 
