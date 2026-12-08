@@ -1,18 +1,27 @@
 ---
 title: "How to Blur WhatsApp Messages During a Screen Share"
-description: "Learn how to blur WhatsApp messages, chats, names, and media before sharing your screen in a meeting, demo, support call, or recording."
+description: "Blur WhatsApp Web messages, names, previews, profile photos, and media before a screen share or recording with this step-by-step setup."
 date: "2026-11-16"
+updated: "2026-12-08"
 tags: ["whatsapp", "whatsapp web", "screen sharing", "privacy", "meetings"]
 image: "https://amrita-labs.com/assets/blog/whatsapp-blur/whatsapp-before.png"
 youtube:
   videoId: "jSbM7q5BBQE"
   title: "How to blur WhatsApp messages during a screen share"
 relatedProducts: ['privacy-blur-whatsapp']
+relatedPosts: ['03-hide-whatsapp-chats-contact-names-meetings', '05-blur-whatsapp-media-profile-photos', 'best-chrome-extensions-blur-whatsapp-screen-sharing']
+faq:
+  - question: "How do I blur WhatsApp messages before screen sharing?"
+    answer: "Open WhatsApp Web before the call, enable blur for messages and surrounding identifiers, inspect the active chat and sidebar, and then share the specific WhatsApp tab or a controlled browser window."
+  - question: "Does WhatsApp have a built-in blur for screen sharing?"
+    answer: "No. WhatsApp Web does not provide a built-in presenter mode that blurs existing messages, names, previews, and media. A browser privacy layer can cover those elements visually, while tab or window sharing limits the rest of the desktop you expose."
+  - question: "Does message blur protect content outside WhatsApp Web?"
+    answer: "No. A WhatsApp Web blur controls the visible page only. It does not hide other tabs or apps, encrypt messages, or prevent access through browser developer tools."
 ---
 
-Screen sharing makes small WhatsApp details suddenly important. A message preview can appear in the sidebar, a contact name can identify a private conversation, and a profile photo can tell people more than you intended.
+**The safest fast setup is to blur WhatsApp Web's content first, then share only the intended tab or browser window.** Enable separate controls for messages, names, previews, profile photos, media, and the compose box based on what the meeting can show.
 
-The safest fix is not to rely on noticing every message before it appears. Prepare WhatsApp Web before you start sharing, choose the right browser surface, and keep sensitive parts of the page blurred while the call is running.
+Screen sharing makes small WhatsApp details suddenly important. A message preview can appear in the sidebar, a contact name can identify a private conversation, and a profile photo can tell people more than you intended. Prepare the page before the call instead of relying on noticing every sensitive element as it appears.
 
 **Privacy Blur for WhatsApp is a free Chrome extension that blurs chats, messages, names, and media on WhatsApp Web during screen sharing.** It runs on the WhatsApp Web page and gives you separate controls for the parts of the interface you want to hide.
 
@@ -168,7 +177,21 @@ Save this short routine for your next meeting:
 8. Keep the blur enabled while new messages and conversations load.
 9. Stop sharing before changing privacy settings or opening another private page.
 
-The routine takes less time after you have used it a few times. More importantly, it moves privacy preparation before the moment when other people are already watching.
+The routine takes less time after you have used it a few times. More importantly, it moves privacy preparation before the moment when other people are already watching. For a narrower setup, see how to [hide WhatsApp chat names and profiles](/blog/03-hide-whatsapp-chats-contact-names-meetings/) or [blur WhatsApp media and profile photos](/blog/05-blur-whatsapp-media-profile-photos/).
+
+## Frequently asked questions
+
+### How do I blur WhatsApp messages before screen sharing?
+
+Open WhatsApp Web before the call, enable blur for messages and surrounding identifiers, inspect the active chat and sidebar, and then share the specific WhatsApp tab or a controlled browser window.
+
+### Does WhatsApp have a built-in blur for screen sharing?
+
+No. WhatsApp Web does not provide a built-in presenter mode that blurs existing messages, names, previews, and media. A browser privacy layer can cover those elements visually, while tab or window sharing limits the rest of the desktop you expose.
+
+### Does message blur protect content outside WhatsApp Web?
+
+No. A WhatsApp Web blur controls the visible page only. It does not hide other tabs or apps, encrypt messages, or prevent access through browser developer tools.
 
 ## Try Privacy Blur for WhatsApp
 
