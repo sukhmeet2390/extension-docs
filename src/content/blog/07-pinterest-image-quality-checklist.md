@@ -1,11 +1,22 @@
 ---
-title: "Pinterest Image Quality Checklist: Size, Ratio, and Readability Before Posting"
-description: "Review Pinterest image size, ratio, resolution, format, contrast, and mobile readability before posting a Pin."
+title: "Pinterest Image Quality Checklist (2026): Size, Ratio & Readability"
+description: "Use this Pinterest image quality checklist to review Pin size, 2:3 ratio, resolution, contrast, crop, and mobile readability before posting."
 date: "2026-11-16"
+updated: "2026-12-08"
 tags: ["pinterest", "pinterest-image-size", "pin-design", "pinterest-seo", "content-creation"]
 image: "https://amrita-labs.com/assets/blog/pinello/pin-doctor/etsy-pin-doctor.png"
 relatedProducts: ['pinello']
+relatedPosts: ['10-pinterest-pin-scoring-vs-analytics', '05-choose-right-pinterest-board', '13-improve-weak-pinterest-pin']
+faq:
+  - question: "What is the best image size for a Pinterest Pin?"
+    answer: "A 2:3 vertical image is a practical starting point, and 1000 by 1500 pixels is a common canvas. The right source size also depends on the amount of detail and text in the design, so inspect the exported file at feed and close-up sizes."
+  - question: "Does a high-resolution image guarantee Pinterest performance?"
+    answer: "No. Resolution can prevent a Pin from looking soft, but relevance, topic clarity, timing, destination quality, audience fit, and other factors also affect performance."
+  - question: "How do I make Pinterest text overlays readable?"
+    answer: "Use one clear headline, strong contrast, a readable font, enough breathing room, and a small-screen test. Remove text that cannot be read at feed-card size."
 ---
+
+**Start with a vertical 2:3 canvas, commonly 1000 × 1500 pixels, then review the exported image at feed size.** Confirm that the main subject is clear, important text survives the crop, the headline is readable on a phone, and the image matches the Pin's title and destination.
 
 A beautiful Pin can still be difficult to use if the crop is strange, the headline disappears at thumbnail size, or the source file is too soft to inspect.
 
@@ -144,6 +155,20 @@ That makes it most useful before publishing, when you can still replace the imag
 If you use an AI action for copy, it is user-triggered and copy-only. Pinello gives you text to review and copy; it does not type into Pinterest or publish for you.
 
 [Review your next Pin with Pinello before you publish](https://amrita-labs.com/pinello/?utm_source=blog&utm_medium=organic&utm_campaign=pinello_pre_publish).
+
+## Frequently asked questions
+
+### What is the best image size for a Pinterest Pin?
+
+A 2:3 vertical image is a practical starting point, and 1000 by 1500 pixels is a common canvas. The right source size also depends on the amount of detail and text in the design, so inspect the exported file at feed and close-up sizes.
+
+### Does a high-resolution image guarantee Pinterest performance?
+
+No. Resolution can prevent a Pin from looking soft, but relevance, topic clarity, timing, destination quality, audience fit, and other factors also affect performance.
+
+### How do I make Pinterest text overlays readable?
+
+Use one clear headline, strong contrast, a readable font, enough breathing room, and a small-screen test. Remove text that cannot be read at feed-card size.
 
 ### Sources
 
