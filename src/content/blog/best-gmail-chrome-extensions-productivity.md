@@ -52,7 +52,7 @@ The free plan includes 10 AI scores per day, up to 50 per month, with no signup.
 
 Boomerang handles time-based email tasks: schedule a message, pause part of the inbox, and receive a reminder when a conversation needs attention.
 
-It is most useful when the job is operational rather than creative. Boomerang can help you send at a chosen time, but it does not judge the quality of the subject line or body.
+It is most useful when the job is operational rather than creative. Boomerang is still primarily a scheduling and follow-up tool, but it also includes writing-quality feedback through Respondable, so it can help with message polish as well as timing.
 
 **Best feature:** Scheduling and follow-up reminders share one workflow.
 

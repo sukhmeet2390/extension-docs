@@ -34,7 +34,7 @@ The useful question is not which extension has the longest feature list. It is w
 
 ## 1. Pinello — Pre-publish Pin review
 
-Pinello is the most direct option for creators who want help catching problems before a Pin goes live. It surfaces a Feed Score while browsing and a Pin Doctor inside Pinterest's Create Pin flow. The checks cover image, board fit, title, description, and hashtags.
+Pinello is the most direct option for creators who want help catching problems before a Pin goes live. It surfaces a Feed Score while browsing and a Pin Doctor inside Pinterest's Create Pin flow. The checks cover image, title, description, topics, and board match.
 
 The free plan includes 20 Pin Doctor checks per month, 5 copy or Board Match AI actions, Feed Score, Pin Detail Score, and the Pinterest ad-hiding control. Structural checks run locally; AI actions run only when the creator requests them.
 
