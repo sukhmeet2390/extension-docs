@@ -1,0 +1,46 @@
+---
+import Base from '../../../layouts/Base.astro';
+---
+
+<Base
+  title="Privacy Policy — G1 Practice"
+  description="Privacy policy for G1 Practice, including local study data, external links, and diagnostics."
+  canonical="https://amrita-labs.com/g1/privacy/"
+>
+  <article class="max-w-3xl mx-auto px-6 py-24 prose prose-invert prose-sm">
+    <h1 class="text-3xl font-bold text-white">Privacy Policy — G1 Practice</h1>
+    <p class="text-sm text-gray-400"><strong>Effective Date</strong>: 2026-12-16</p>
+    <p class="text-gray-300">This policy describes the current G1 Practice implementation.</p>
+
+    <h2 class="text-xl font-semibold text-white mt-10">1. Who We Are</h2>
+    <p class="text-gray-300">G1 Practice is an independent, offline Ontario G1 study app by Amrita Labs. It is not affiliated with the Government of Ontario, the Ministry of Transportation, ServiceOntario, or DriveTest. The app does not require an account, use an app backend, serve ads, or include social features.</p>
+
+    <h2 class="text-xl font-semibold text-white mt-10">2. Information Stored on Your Device</h2>
+    <p class="text-gray-300">The app stores information locally to provide the study experience, including:</p>
+    <ul class="text-gray-300">
+      <li>Study attempts, including question and choice identifiers, correctness, duration, timestamp, session identifier, study mode, and content version.</li>
+      <li>Study sessions, Rules and Signs results, and derived question statistics.</li>
+      <li>The current mock-test draw and choice order, so an interrupted test can resume.</li>
+      <li>Preferences, including onboarding acknowledgement, display theme, an optional exam date, and the diagnostics and usage setting.</li>
+    </ul>
+
+    <h2 class="text-xl font-semibold text-white mt-10">3. Diagnostics and Usage</h2>
+    <p class="text-gray-300">The current implementation does not activate Firebase Analytics or Crashlytics, transmit usage events or crash diagnostics, or send app-private study data to an Amrita Labs server. Settings saves a combined diagnostics and usage choice for a possible future version.</p>
+    <p class="text-gray-300">An explicitly enabled development debug build may write usage events to local developer logs. This local logging does not transmit events to an analytics service.</p>
+
+    <h2 class="text-xl font-semibold text-white mt-10">4. External Apps and Support</h2>
+    <p class="text-gray-300">Opening the handbook, privacy policy, or another external link asks Android to open a browser. Reporting a question or contacting support asks Android to open an email app. A question or sign report draft identifies the item, content version, and app version; it does not add personal study-progress data.</p>
+    <p class="text-gray-300">If you send an email, Amrita Labs may receive your email address, message, and any text you add. External browser and email services have their own privacy policies.</p>
+
+    <h2 class="text-xl font-semibold text-white mt-10">5. Backup and Deletion</h2>
+    <p class="text-gray-300">Android may back up app data depending on your device and account settings. The app does not itself upload progress.</p>
+    <p class="text-gray-300"><strong>Settings &gt; Reset progress</strong> deletes study attempts, sessions, derived statistics, active mock state, and stored mock verdicts while keeping preferences. Uninstalling removes app-private data from the device. Resetting progress or uninstalling does not necessarily remove existing Android backups.</p>
+
+    <h2 class="text-xl font-semibold text-white mt-10">6. Intended Audience</h2>
+    <p class="text-gray-300">G1 Practice is intended for learners aged 16 or older, the Ontario G1 minimum age.</p>
+
+    <h2 class="text-xl font-semibold text-white mt-10">7. Changes and Contact</h2>
+    <p class="text-gray-300">We will update this policy if the app's handling of data changes.</p>
+    <p class="text-gray-300">For privacy questions, contact <a href="mailto:hello@amrita-labs.com" class="text-brand-400 hover:underline">hello@amrita-labs.com</a>.</p>
+  </article>
+</Base>
