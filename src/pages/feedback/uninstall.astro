@@ -8,7 +8,7 @@ const description = "Help us improve with your feedback.";
 <Base title={title} description={description} theme="light" noindex={true}>
   <main class="feedback-page">
     <div class="feedback-card">
-      <div class="icon">💬</div>
+      <div id="feedback-icon" class="icon">💬</div>
       <h1 id="heading">We're sorry to see you go</h1>
       <p id="subheading" class="sub">Your feedback helps us improve. Takes 30 seconds.</p>
 
@@ -62,6 +62,11 @@ const description = "Help us improve with your feedback.";
         <a id="contact-link" class="contact-link hidden" href="mailto:hello@amrita-labs.com">hello@amrita-labs.com</a>
       </form>
       <a id="reinstall-link" class="reinstall-link hidden" target="_blank" rel="noopener noreferrer">Reinstall from the Chrome Web Store →</a>
+      <div id="thank-you" class="thank-you hidden" aria-live="polite">
+        <div class="thank-you-icon" aria-hidden="true">♥</div>
+        <h2 id="thank-you-heading" tabindex="-1">Thank you!</h2>
+        <p id="thank-you-note">We appreciate your time.</p>
+      </div>
     </div>
   </main>
 </Base>
@@ -157,6 +162,15 @@ const description = "Help us improve with your feedback.";
   .contact-link.hidden { display: none; }
   .reinstall-link { display: block; margin-top: 1.25rem; color: #4e50a0; font-size: 0.85rem; text-decoration: underline; }
   .reinstall-link.hidden { display: none; }
+  .thank-you { padding: 2rem 0; }
+  .thank-you-icon {
+    display: flex; align-items: center; justify-content: center;
+    width: 4rem; height: 4rem; margin: 0 auto 1.5rem;
+    border-radius: 50%; background: #f0eefb; color: #6264a7; font-size: 1.7rem;
+  }
+  .thank-you h2 { color: #1a1a2e; font-size: 1.6rem; font-weight: 800; margin-bottom: 0.6rem; }
+  .thank-you h2:focus-visible { outline: 2px solid #6264a7; outline-offset: 4px; }
+  .thank-you p { color: #555; font-size: 1rem; }
   @media (max-width: 480px) {
     .feedback-page { padding: 1rem; }
     .feedback-card { padding: 2rem 1.25rem; }
@@ -195,29 +209,29 @@ const description = "Help us improve with your feedback.";
   };
 
   // The order is shared across locales so all new controls have localized labels.
-  const extraKeys = ['featureLabel', 'outcomeLabel', 'skip', 'blur', 'reveal', 'subject', 'rewrite', 'pinScore', 'pinIdeas', 'genericFeature', 'nothing', 'unexpected', 'help', 'required', 'unverified', 'failed', 'sending', 'feedbackLabel'];
+  const extraKeys = ['featureLabel', 'outcomeLabel', 'skip', 'blur', 'reveal', 'subject', 'rewrite', 'pinScore', 'pinIdeas', 'genericFeature', 'nothing', 'unexpected', 'help', 'required', 'thankYouNote', 'failed', 'sending', 'feedbackLabel'];
   const extraTranslations = {
-    en: ["Which feature? (optional)", "What happened? (optional)", "Prefer not to say", "Blur zones", "Hover to reveal", "Subject line scoring", "Rewrite suggestions", "Pin scoring", "Pin suggestions", "A feature", "Nothing happened", "The result was unexpected", "Product help and common questions →", "Choose a reason to continue.", "Your browser could not confirm receipt. Your feedback may have been received; contact us if you need help.", "The request could not be completed. Your feedback may not have been received. Try again or contact us; retrying could send it twice.", "Sending…", "Tell us more (optional)"],
-    es: ["¿Qué función? (opcional)", "¿Qué ocurrió? (opcional)", "Prefiero no decirlo", "Áreas difuminadas", "Mostrar al pasar el cursor", "Puntuación del asunto", "Sugerencias de redacción", "Puntuación de Pines", "Sugerencias para Pines", "Una función", "No ocurrió nada", "El resultado fue inesperado", "Ayuda y preguntas frecuentes →", "Elige un motivo para continuar.", "Tu navegador no pudo confirmar la recepción. Es posible que hayamos recibido tu opinión; contáctanos si necesitas ayuda.", "No se pudo completar la solicitud. Es posible que no hayamos recibido tu opinión. Inténtalo de nuevo o contáctanos; podrías enviarla dos veces.", "Enviando…", "Cuéntanos más (opcional)"],
-    fr: ["Quelle fonctionnalité ? (facultatif)", "Que s’est-il passé ? (facultatif)", "Je préfère ne pas répondre", "Zones floutées", "Révéler au survol", "Score de l’objet", "Suggestions de reformulation", "Score des Pins", "Suggestions pour les Pins", "Une fonctionnalité", "Rien ne s’est passé", "Le résultat était inattendu", "Aide et questions fréquentes →", "Choisissez une raison pour continuer.", "Votre navigateur n’a pas pu confirmer la réception. Votre avis a peut-être été reçu ; contactez-nous si besoin.", "La demande n’a pas abouti. Votre avis n’a peut-être pas été reçu. Réessayez ou contactez-nous ; un nouvel envoi pourrait créer un doublon.", "Envoi…", "Dites-nous-en plus (facultatif)"],
-    de: ["Welche Funktion? (optional)", "Was ist passiert? (optional)", "Keine Angabe", "Unschärfebereiche", "Beim Darüberfahren anzeigen", "Betreffbewertung", "Umformulierungsvorschläge", "Pin-Bewertung", "Pin-Vorschläge", "Eine Funktion", "Es ist nichts passiert", "Das Ergebnis war unerwartet", "Produkthilfe und häufige Fragen →", "Wählen Sie einen Grund aus.", "Ihr Browser konnte den Empfang nicht bestätigen. Ihr Feedback wurde möglicherweise empfangen; kontaktieren Sie uns bei Bedarf.", "Die Anfrage konnte nicht abgeschlossen werden. Ihr Feedback wurde möglicherweise nicht empfangen. Versuchen Sie es erneut oder kontaktieren Sie uns; ein erneuter Versuch kann es doppelt senden.", "Wird gesendet…", "Weitere Angaben (optional)"],
-    ja: ["どの機能ですか？（任意）", "何が起きましたか？（任意）", "回答しない", "ぼかし領域", "ホバーして表示", "件名のスコア", "書き換えの提案", "ピンのスコア", "ピンの提案", "機能", "何も起きなかった", "予期しない結果になった", "製品ヘルプとよくある質問 →", "理由を選択してください。", "ブラウザで受信を確認できませんでした。届いている可能性があります。必要な場合はお問い合わせください。", "リクエストを完了できませんでした。届いていない可能性があります。再送するかお問い合わせください。再送すると重複する場合があります。", "送信中…", "詳しく教えてください（任意）"],
-    ko: ["어떤 기능인가요? (선택)", "어떤 일이 있었나요? (선택)", "답변하지 않음", "흐림 영역", "마우스를 올려 표시", "제목 점수", "문구 수정 제안", "핀 점수", "핀 제안", "기능", "아무 일도 일어나지 않음", "예상과 다른 결과", "제품 도움말 및 자주 묻는 질문 →", "계속하려면 이유를 선택하세요.", "브라우저에서 수신 여부를 확인하지 못했습니다. 피드백이 수신되었을 수 있습니다. 도움이 필요하면 문의해 주세요.", "요청을 완료하지 못했습니다. 피드백이 수신되지 않았을 수 있습니다. 다시 시도하거나 문의해 주세요. 재시도하면 중복 전송될 수 있습니다.", "전송 중…", "자세히 알려주세요 (선택)"],
-    zh_CN: ["哪个功能？（可选）", "发生了什么？（可选）", "不愿回答", "模糊区域", "悬停显示", "邮件主题评分", "改写建议", "Pin 评分", "Pin 建议", "某项功能", "没有任何反应", "结果与预期不同", "产品帮助和常见问题 →", "请选择一个原因。", "浏览器无法确认是否收到。您的反馈可能已收到；如需帮助，请联系我们。", "无法完成请求。您的反馈可能未收到。请重试或联系我们；重试可能导致重复发送。", "正在发送…", "告诉我们更多（可选）"],
-    zh_TW: ["哪個功能？（選填）", "發生了什麼事？（選填）", "不願回答", "模糊區域", "滑鼠懸停顯示", "郵件主旨評分", "改寫建議", "Pin 評分", "Pin 建議", "某項功能", "沒有任何反應", "結果與預期不同", "產品說明與常見問題 →", "請選擇一個原因。", "瀏覽器無法確認是否收到。您的回饋可能已收到；如需協助，請聯絡我們。", "無法完成請求。您的回饋可能未收到。請重試或聯絡我們；重試可能導致重複傳送。", "傳送中…", "告訴我們更多（選填）"],
-    pt_BR: ["Qual recurso? (opcional)", "O que aconteceu? (opcional)", "Prefiro não informar", "Áreas desfocadas", "Revelar ao passar o mouse", "Pontuação do assunto", "Sugestões de reescrita", "Pontuação do Pin", "Sugestões para Pins", "Um recurso", "Nada aconteceu", "O resultado foi inesperado", "Ajuda e perguntas frequentes →", "Escolha um motivo para continuar.", "Seu navegador não conseguiu confirmar o recebimento. Seu feedback pode ter sido recebido; entre em contato se precisar de ajuda.", "Não foi possível concluir a solicitação. Seu feedback pode não ter sido recebido. Tente novamente ou entre em contato; tentar novamente pode enviá-lo duas vezes.", "Enviando…", "Conte-nos mais (opcional)"],
-    it: ["Quale funzione? (facoltativo)", "Cosa è successo? (facoltativo)", "Preferisco non rispondere", "Zone sfocate", "Mostra al passaggio del mouse", "Punteggio dell’oggetto", "Suggerimenti di riscrittura", "Punteggio dei Pin", "Suggerimenti per i Pin", "Una funzione", "Non è successo nulla", "Il risultato era inatteso", "Guida e domande frequenti →", "Scegli un motivo per continuare.", "Il browser non ha potuto confermare la ricezione. Il feedback potrebbe essere arrivato; contattaci se hai bisogno.", "Impossibile completare la richiesta. Il feedback potrebbe non essere arrivato. Riprova o contattaci; riprovare potrebbe inviarlo due volte.", "Invio…", "Dicci di più (facoltativo)"],
-    ru: ["Какая функция? (необязательно)", "Что произошло? (необязательно)", "Не указывать", "Зоны размытия", "Показ при наведении", "Оценка темы письма", "Варианты переформулировки", "Оценка пина", "Рекомендации для пина", "Функция", "Ничего не произошло", "Результат оказался неожиданным", "Помощь и частые вопросы →", "Выберите причину.", "Браузер не смог подтвердить получение. Возможно, отзыв получен; обратитесь к нам, если нужна помощь.", "Не удалось завершить запрос. Возможно, отзыв не получен. Повторите попытку или свяжитесь с нами; повторная отправка может создать дубликат.", "Отправка…", "Расскажите подробнее (необязательно)"],
-    ar: ["ما الميزة؟ (اختياري)", "ماذا حدث؟ (اختياري)", "أفضل عدم الإجابة", "مناطق التمويه", "الإظهار عند التمرير", "تقييم عنوان الرسالة", "اقتراحات إعادة الصياغة", "تقييم الدبوس", "اقتراحات الدبوس", "ميزة", "لم يحدث شيء", "كانت النتيجة غير متوقعة", "مساعدة المنتج والأسئلة الشائعة ←", "اختر سببًا للمتابعة.", "تعذر على المتصفح تأكيد الاستلام. ربما وصلتنا ملاحظاتك؛ تواصل معنا إذا احتجت إلى مساعدة.", "تعذر إكمال الطلب. ربما لم تصلنا ملاحظاتك. حاول مجددًا أو تواصل معنا؛ قد تؤدي إعادة المحاولة إلى إرسالها مرتين.", "جارٍ الإرسال…", "أخبرنا بالمزيد (اختياري)"],
-    hi: ["कौन-सी सुविधा? (वैकल्पिक)", "क्या हुआ? (वैकल्पिक)", "नहीं बताना चाहते", "ब्लर क्षेत्र", "होवर पर दिखाना", "विषय पंक्ति स्कोर", "फिर से लिखने के सुझाव", "पिन स्कोर", "पिन सुझाव", "एक सुविधा", "कुछ नहीं हुआ", "परिणाम अप्रत्याशित था", "उत्पाद सहायता और आम सवाल →", "आगे बढ़ने के लिए कारण चुनें।", "आपका ब्राउज़र प्राप्ति की पुष्टि नहीं कर सका। प्रतिक्रिया मिल गई हो सकती है; मदद के लिए संपर्क करें।", "अनुरोध पूरा नहीं हो सका। प्रतिक्रिया शायद नहीं मिली। फिर कोशिश करें या संपर्क करें; दोबारा कोशिश से यह दो बार भेजी जा सकती है।", "भेजा जा रहा है…", "और बताएं (वैकल्पिक)"],
-    nl: ["Welke functie? (optioneel)", "Wat gebeurde er? (optioneel)", "Zeg ik liever niet", "Vervagingsgebieden", "Tonen bij aanwijzen", "Onderwerpscore", "Herschrijfsuggesties", "Pin-score", "Pin-suggesties", "Een functie", "Er gebeurde niets", "Het resultaat was onverwacht", "Producthulp en veelgestelde vragen →", "Kies een reden om door te gaan.", "Je browser kon de ontvangst niet bevestigen. Je feedback is mogelijk ontvangen; neem contact op als je hulp nodig hebt.", "Het verzoek kon niet worden voltooid. Je feedback is mogelijk niet ontvangen. Probeer opnieuw of neem contact op; opnieuw proberen kan dubbel verzenden.", "Verzenden…", "Vertel ons meer (optioneel)"],
-    pl: ["Która funkcja? (opcjonalnie)", "Co się stało? (opcjonalnie)", "Wolę nie odpowiadać", "Obszary rozmycia", "Odkrywanie po najechaniu", "Ocena tematu wiadomości", "Propozycje przeredagowania", "Ocena Pina", "Sugestie dla Pina", "Funkcja", "Nic się nie stało", "Wynik był nieoczekiwany", "Pomoc i częste pytania →", "Wybierz powód, aby kontynuować.", "Przeglądarka nie mogła potwierdzić odbioru. Opinia mogła zostać odebrana; skontaktuj się z nami, jeśli potrzebujesz pomocy.", "Nie udało się ukończyć żądania. Opinia mogła nie dotrzeć. Spróbuj ponownie lub skontaktuj się z nami; ponowienie może wysłać ją dwa razy.", "Wysyłanie…", "Powiedz nam więcej (opcjonalnie)"],
-    tr: ["Hangi özellik? (isteğe bağlı)", "Ne oldu? (isteğe bağlı)", "Belirtmek istemiyorum", "Bulanıklaştırma alanları", "Üzerine gelince göster", "Konu satırı puanı", "Yeniden yazma önerileri", "Pin puanı", "Pin önerileri", "Bir özellik", "Hiçbir şey olmadı", "Sonuç beklenmedikti", "Ürün yardımı ve sık sorulan sorular →", "Devam etmek için bir neden seçin.", "Tarayıcınız alındığını doğrulayamadı. Geri bildiriminiz alınmış olabilir; yardıma ihtiyacınız varsa bize ulaşın.", "İstek tamamlanamadı. Geri bildiriminiz alınmamış olabilir. Tekrar deneyin veya bize ulaşın; tekrar denemek iki kez gönderebilir.", "Gönderiliyor…", "Daha fazla bilgi verin (isteğe bağlı)"],
-    vi: ["Tính năng nào? (tùy chọn)", "Điều gì đã xảy ra? (tùy chọn)", "Không muốn trả lời", "Vùng làm mờ", "Di chuột để hiện", "Chấm điểm tiêu đề email", "Gợi ý viết lại", "Chấm điểm Pin", "Gợi ý cho Pin", "Một tính năng", "Không có gì xảy ra", "Kết quả không như mong đợi", "Trợ giúp và câu hỏi thường gặp →", "Chọn một lý do để tiếp tục.", "Trình duyệt không thể xác nhận đã nhận. Phản hồi có thể đã được nhận; hãy liên hệ nếu bạn cần trợ giúp.", "Không thể hoàn tất yêu cầu. Phản hồi có thể chưa được nhận. Hãy thử lại hoặc liên hệ; thử lại có thể gửi hai lần.", "Đang gửi…", "Cho chúng tôi biết thêm (tùy chọn)"],
-    th: ["ฟีเจอร์ใด (ไม่บังคับ)", "เกิดอะไรขึ้น (ไม่บังคับ)", "ไม่ประสงค์จะตอบ", "พื้นที่เบลอ", "แสดงเมื่อวางเมาส์", "คะแนนหัวเรื่องอีเมล", "คำแนะนำการเขียนใหม่", "คะแนนพิน", "คำแนะนำสำหรับพิน", "ฟีเจอร์หนึ่ง", "ไม่มีอะไรเกิดขึ้น", "ผลลัพธ์ไม่เป็นไปตามคาด", "ความช่วยเหลือและคำถามที่พบบ่อย →", "เลือกเหตุผลเพื่อดำเนินการต่อ", "เบราว์เซอร์ยืนยันการรับไม่ได้ เราอาจได้รับความคิดเห็นแล้ว โปรดติดต่อหากต้องการความช่วยเหลือ", "ดำเนินการตามคำขอไม่สำเร็จ เราอาจไม่ได้รับความคิดเห็น ลองอีกครั้งหรือติดต่อเรา การลองอีกครั้งอาจส่งซ้ำ", "กำลังส่ง…", "บอกเราเพิ่มเติม (ไม่บังคับ)"],
-    id: ["Fitur apa? (opsional)", "Apa yang terjadi? (opsional)", "Tidak ingin menjawab", "Area buram", "Tampilkan saat diarahkan", "Skor subjek email", "Saran penulisan ulang", "Skor Pin", "Saran Pin", "Sebuah fitur", "Tidak terjadi apa-apa", "Hasilnya tidak sesuai harapan", "Bantuan produk dan pertanyaan umum →", "Pilih alasan untuk melanjutkan.", "Browser tidak dapat memastikan penerimaan. Masukan Anda mungkin sudah diterima; hubungi kami jika perlu bantuan.", "Permintaan tidak dapat diselesaikan. Masukan Anda mungkin belum diterima. Coba lagi atau hubungi kami; mencoba lagi dapat mengirim dua kali.", "Mengirim…", "Ceritakan lebih lanjut (opsional)"],
-    ms: ["Ciri yang mana? (pilihan)", "Apa yang berlaku? (pilihan)", "Tidak mahu menjawab", "Kawasan kabur", "Tunjuk apabila dituding", "Skor subjek e-mel", "Cadangan penulisan semula", "Skor Pin", "Cadangan Pin", "Satu ciri", "Tiada apa berlaku", "Hasilnya tidak dijangka", "Bantuan produk dan soalan lazim →", "Pilih sebab untuk meneruskan.", "Pelayar tidak dapat mengesahkan penerimaan. Maklum balas anda mungkin telah diterima; hubungi kami jika perlukan bantuan.", "Permintaan tidak dapat diselesaikan. Maklum balas anda mungkin tidak diterima. Cuba lagi atau hubungi kami; cubaan semula mungkin menghantarnya dua kali.", "Menghantar…", "Beritahu kami lebih lanjut (pilihan)"],
-    uk: ["Яка функція? (необов’язково)", "Що сталося? (необов’язково)", "Не вказувати", "Зони розмиття", "Показ при наведенні", "Оцінка теми листа", "Пропозиції перефразування", "Оцінка піна", "Поради для піна", "Функція", "Нічого не сталося", "Результат був неочікуваним", "Допомога та поширені запитання →", "Виберіть причину, щоб продовжити.", "Браузер не зміг підтвердити отримання. Можливо, відгук отримано; зверніться до нас, якщо потрібна допомога.", "Не вдалося завершити запит. Можливо, відгук не отримано. Спробуйте ще раз або зв’яжіться з нами; повторна спроба може надіслати його двічі.", "Надсилання…", "Розкажіть більше (необов’язково)"],
+    en: ["Which feature? (optional)", "What happened? (optional)", "Prefer not to say", "Blur zones", "Hover to reveal", "Subject line scoring", "Rewrite suggestions", "Pin scoring", "Pin suggestions", "A feature", "Nothing happened", "The result was unexpected", "Product help and common questions →", "Choose a reason to continue.", "We appreciate your time.", "The request could not be completed. We can't tell whether your feedback arrived. Contact us if you need help.", "Sending…", "Tell us more (optional)"],
+    es: ["¿Qué función? (opcional)", "¿Qué ocurrió? (opcional)", "Prefiero no decirlo", "Áreas difuminadas", "Mostrar al pasar el cursor", "Puntuación del asunto", "Sugerencias de redacción", "Puntuación de Pines", "Sugerencias para Pines", "Una función", "No ocurrió nada", "El resultado fue inesperado", "Ayuda y preguntas frecuentes →", "Elige un motivo para continuar.", "Agradecemos tu tiempo.", "No se pudo completar la solicitud. No sabemos si tu opinión llegó. Contáctanos si necesitas ayuda.", "Enviando…", "Cuéntanos más (opcional)"],
+    fr: ["Quelle fonctionnalité ? (facultatif)", "Que s’est-il passé ? (facultatif)", "Je préfère ne pas répondre", "Zones floutées", "Révéler au survol", "Score de l’objet", "Suggestions de reformulation", "Score des Pins", "Suggestions pour les Pins", "Une fonctionnalité", "Rien ne s’est passé", "Le résultat était inattendu", "Aide et questions fréquentes →", "Choisissez une raison pour continuer.", "Merci pour votre temps.", "La demande n’a pas abouti. Nous ne savons pas si votre avis est arrivé. Contactez-nous si besoin.", "Envoi…", "Dites-nous-en plus (facultatif)"],
+    de: ["Welche Funktion? (optional)", "Was ist passiert? (optional)", "Keine Angabe", "Unschärfebereiche", "Beim Darüberfahren anzeigen", "Betreffbewertung", "Umformulierungsvorschläge", "Pin-Bewertung", "Pin-Vorschläge", "Eine Funktion", "Es ist nichts passiert", "Das Ergebnis war unerwartet", "Produkthilfe und häufige Fragen →", "Wählen Sie einen Grund aus.", "Vielen Dank für Ihre Zeit.", "Die Anfrage konnte nicht abgeschlossen werden. Wir wissen nicht, ob Ihr Feedback angekommen ist. Kontaktieren Sie uns bei Bedarf.", "Wird gesendet…", "Weitere Angaben (optional)"],
+    ja: ["どの機能ですか？（任意）", "何が起きましたか？（任意）", "回答しない", "ぼかし領域", "ホバーして表示", "件名のスコア", "書き換えの提案", "ピンのスコア", "ピンの提案", "機能", "何も起きなかった", "予期しない結果になった", "製品ヘルプとよくある質問 →", "理由を選択してください。", "お時間をいただきありがとうございます。", "リクエストを完了できませんでした。フィードバックが届いたかどうかは確認できません。必要な場合はお問い合わせください。", "送信中…", "詳しく教えてください（任意）"],
+    ko: ["어떤 기능인가요? (선택)", "어떤 일이 있었나요? (선택)", "답변하지 않음", "흐림 영역", "마우스를 올려 표시", "제목 점수", "문구 수정 제안", "핀 점수", "핀 제안", "기능", "아무 일도 일어나지 않음", "예상과 다른 결과", "제품 도움말 및 자주 묻는 질문 →", "계속하려면 이유를 선택하세요.", "시간을 내주셔서 감사합니다.", "요청을 완료하지 못했습니다. 피드백이 도착했는지 확인할 수 없습니다. 도움이 필요하면 문의해 주세요.", "전송 중…", "자세히 알려주세요 (선택)"],
+    zh_CN: ["哪个功能？（可选）", "发生了什么？（可选）", "不愿回答", "模糊区域", "悬停显示", "邮件主题评分", "改写建议", "Pin 评分", "Pin 建议", "某项功能", "没有任何反应", "结果与预期不同", "产品帮助和常见问题 →", "请选择一个原因。", "感谢您花时间参与。", "无法完成请求。我们无法确认是否收到您的反馈。如需帮助，请联系我们。", "正在发送…", "告诉我们更多（可选）"],
+    zh_TW: ["哪個功能？（選填）", "發生了什麼事？（選填）", "不願回答", "模糊區域", "滑鼠懸停顯示", "郵件主旨評分", "改寫建議", "Pin 評分", "Pin 建議", "某項功能", "沒有任何反應", "結果與預期不同", "產品說明與常見問題 →", "請選擇一個原因。", "感謝您撥空參與。", "無法完成請求。我們無法確認是否收到您的回饋。如需協助，請聯絡我們。", "傳送中…", "告訴我們更多（選填）"],
+    pt_BR: ["Qual recurso? (opcional)", "O que aconteceu? (opcional)", "Prefiro não informar", "Áreas desfocadas", "Revelar ao passar o mouse", "Pontuação do assunto", "Sugestões de reescrita", "Pontuação do Pin", "Sugestões para Pins", "Um recurso", "Nada aconteceu", "O resultado foi inesperado", "Ajuda e perguntas frequentes →", "Escolha um motivo para continuar.", "Agradecemos seu tempo.", "Não foi possível concluir a solicitação. Não sabemos se seu feedback chegou. Entre em contato se precisar de ajuda.", "Enviando…", "Conte-nos mais (opcional)"],
+    it: ["Quale funzione? (facoltativo)", "Cosa è successo? (facoltativo)", "Preferisco non rispondere", "Zone sfocate", "Mostra al passaggio del mouse", "Punteggio dell’oggetto", "Suggerimenti di riscrittura", "Punteggio dei Pin", "Suggerimenti per i Pin", "Una funzione", "Non è successo nulla", "Il risultato era inatteso", "Guida e domande frequenti →", "Scegli un motivo per continuare.", "Ti ringraziamo per il tuo tempo.", "Impossibile completare la richiesta. Non sappiamo se il feedback è arrivato. Contattaci se hai bisogno.", "Invio…", "Dicci di più (facoltativo)"],
+    ru: ["Какая функция? (необязательно)", "Что произошло? (необязательно)", "Не указывать", "Зоны размытия", "Показ при наведении", "Оценка темы письма", "Варианты переформулировки", "Оценка пина", "Рекомендации для пина", "Функция", "Ничего не произошло", "Результат оказался неожиданным", "Помощь и частые вопросы →", "Выберите причину.", "Спасибо, что уделили время.", "Не удалось завершить запрос. Мы не знаем, дошёл ли ваш отзыв. Обратитесь к нам, если нужна помощь.", "Отправка…", "Расскажите подробнее (необязательно)"],
+    ar: ["ما الميزة؟ (اختياري)", "ماذا حدث؟ (اختياري)", "أفضل عدم الإجابة", "مناطق التمويه", "الإظهار عند التمرير", "تقييم عنوان الرسالة", "اقتراحات إعادة الصياغة", "تقييم الدبوس", "اقتراحات الدبوس", "ميزة", "لم يحدث شيء", "كانت النتيجة غير متوقعة", "مساعدة المنتج والأسئلة الشائعة ←", "اختر سببًا للمتابعة.", "نقدّر وقتك.", "تعذر إكمال الطلب. لا يمكننا معرفة ما إذا كانت ملاحظاتك قد وصلت. تواصل معنا إذا احتجت إلى مساعدة.", "جارٍ الإرسال…", "أخبرنا بالمزيد (اختياري)"],
+    hi: ["कौन-सी सुविधा? (वैकल्पिक)", "क्या हुआ? (वैकल्पिक)", "नहीं बताना चाहते", "ब्लर क्षेत्र", "होवर पर दिखाना", "विषय पंक्ति स्कोर", "फिर से लिखने के सुझाव", "पिन स्कोर", "पिन सुझाव", "एक सुविधा", "कुछ नहीं हुआ", "परिणाम अप्रत्याशित था", "उत्पाद सहायता और आम सवाल →", "आगे बढ़ने के लिए कारण चुनें।", "समय देने के लिए धन्यवाद।", "अनुरोध पूरा नहीं हो सका। हमें नहीं पता कि आपकी प्रतिक्रिया पहुँची या नहीं। मदद के लिए हमसे संपर्क करें।", "भेजा जा रहा है…", "और बताएं (वैकल्पिक)"],
+    nl: ["Welke functie? (optioneel)", "Wat gebeurde er? (optioneel)", "Zeg ik liever niet", "Vervagingsgebieden", "Tonen bij aanwijzen", "Onderwerpscore", "Herschrijfsuggesties", "Pin-score", "Pin-suggesties", "Een functie", "Er gebeurde niets", "Het resultaat was onverwacht", "Producthulp en veelgestelde vragen →", "Kies een reden om door te gaan.", "Bedankt voor je tijd.", "Het verzoek kon niet worden voltooid. We weten niet of je feedback is aangekomen. Neem contact op als je hulp nodig hebt.", "Verzenden…", "Vertel ons meer (optioneel)"],
+    pl: ["Która funkcja? (opcjonalnie)", "Co się stało? (opcjonalnie)", "Wolę nie odpowiadać", "Obszary rozmycia", "Odkrywanie po najechaniu", "Ocena tematu wiadomości", "Propozycje przeredagowania", "Ocena Pina", "Sugestie dla Pina", "Funkcja", "Nic się nie stało", "Wynik był nieoczekiwany", "Pomoc i częste pytania →", "Wybierz powód, aby kontynuować.", "Dziękujemy za poświęcony czas.", "Nie udało się ukończyć żądania. Nie wiemy, czy Twoja opinia dotarła. Skontaktuj się z nami, jeśli potrzebujesz pomocy.", "Wysyłanie…", "Powiedz nam więcej (opcjonalnie)"],
+    tr: ["Hangi özellik? (isteğe bağlı)", "Ne oldu? (isteğe bağlı)", "Belirtmek istemiyorum", "Bulanıklaştırma alanları", "Üzerine gelince göster", "Konu satırı puanı", "Yeniden yazma önerileri", "Pin puanı", "Pin önerileri", "Bir özellik", "Hiçbir şey olmadı", "Sonuç beklenmedikti", "Ürün yardımı ve sık sorulan sorular →", "Devam etmek için bir neden seçin.", "Zaman ayırdığınız için teşekkür ederiz.", "İstek tamamlanamadı. Geri bildiriminizin ulaşıp ulaşmadığını bilmiyoruz. Yardıma ihtiyacınız varsa bize ulaşın.", "Gönderiliyor…", "Daha fazla bilgi verin (isteğe bağlı)"],
+    vi: ["Tính năng nào? (tùy chọn)", "Điều gì đã xảy ra? (tùy chọn)", "Không muốn trả lời", "Vùng làm mờ", "Di chuột để hiện", "Chấm điểm tiêu đề email", "Gợi ý viết lại", "Chấm điểm Pin", "Gợi ý cho Pin", "Một tính năng", "Không có gì xảy ra", "Kết quả không như mong đợi", "Trợ giúp và câu hỏi thường gặp →", "Chọn một lý do để tiếp tục.", "Cảm ơn bạn đã dành thời gian.", "Không thể hoàn tất yêu cầu. Chúng tôi không biết phản hồi đã đến hay chưa. Hãy liên hệ nếu bạn cần trợ giúp.", "Đang gửi…", "Cho chúng tôi biết thêm (tùy chọn)"],
+    th: ["ฟีเจอร์ใด (ไม่บังคับ)", "เกิดอะไรขึ้น (ไม่บังคับ)", "ไม่ประสงค์จะตอบ", "พื้นที่เบลอ", "แสดงเมื่อวางเมาส์", "คะแนนหัวเรื่องอีเมล", "คำแนะนำการเขียนใหม่", "คะแนนพิน", "คำแนะนำสำหรับพิน", "ฟีเจอร์หนึ่ง", "ไม่มีอะไรเกิดขึ้น", "ผลลัพธ์ไม่เป็นไปตามคาด", "ความช่วยเหลือและคำถามที่พบบ่อย →", "เลือกเหตุผลเพื่อดำเนินการต่อ", "ขอบคุณที่สละเวลา", "ดำเนินการตามคำขอไม่สำเร็จ เราไม่ทราบว่าได้รับความคิดเห็นของคุณหรือไม่ โปรดติดต่อหากต้องการความช่วยเหลือ", "กำลังส่ง…", "บอกเราเพิ่มเติม (ไม่บังคับ)"],
+    id: ["Fitur apa? (opsional)", "Apa yang terjadi? (opsional)", "Tidak ingin menjawab", "Area buram", "Tampilkan saat diarahkan", "Skor subjek email", "Saran penulisan ulang", "Skor Pin", "Saran Pin", "Sebuah fitur", "Tidak terjadi apa-apa", "Hasilnya tidak sesuai harapan", "Bantuan produk dan pertanyaan umum →", "Pilih alasan untuk melanjutkan.", "Terima kasih atas waktu Anda.", "Permintaan tidak dapat diselesaikan. Kami tidak tahu apakah masukan Anda telah sampai. Hubungi kami jika perlu bantuan.", "Mengirim…", "Ceritakan lebih lanjut (opsional)"],
+    ms: ["Ciri yang mana? (pilihan)", "Apa yang berlaku? (pilihan)", "Tidak mahu menjawab", "Kawasan kabur", "Tunjuk apabila dituding", "Skor subjek e-mel", "Cadangan penulisan semula", "Skor Pin", "Cadangan Pin", "Satu ciri", "Tiada apa berlaku", "Hasilnya tidak dijangka", "Bantuan produk dan soalan lazim →", "Pilih sebab untuk meneruskan.", "Terima kasih atas masa anda.", "Permintaan tidak dapat diselesaikan. Kami tidak tahu sama ada maklum balas anda telah sampai. Hubungi kami jika perlukan bantuan.", "Menghantar…", "Beritahu kami lebih lanjut (pilihan)"],
+    uk: ["Яка функція? (необов’язково)", "Що сталося? (необов’язково)", "Не вказувати", "Зони розмиття", "Показ при наведенні", "Оцінка теми листа", "Пропозиції перефразування", "Оцінка піна", "Поради для піна", "Функція", "Нічого не сталося", "Результат був неочікуваним", "Допомога та поширені запитання →", "Виберіть причину, щоб продовжити.", "Дякуємо за ваш час.", "Не вдалося завершити запит. Ми не знаємо, чи надійшов ваш відгук. Зверніться до нас, якщо потрібна допомога.", "Надсилання…", "Розкажіть більше (необов’язково)"],
   };
   const outcomeTranslations = {
     en: ["Content stayed visible", "The wrong content was hidden", "The score was missing", "The score seemed incorrect"],
@@ -335,6 +349,8 @@ const description = "Help us improve with your feedback.";
   document.getElementById('reinstall-link').textContent = tipAndReinstall[locale][1];
   document.getElementById('label-email').textContent = t['label-email'];
   document.getElementById('btn-submit').textContent = t.submit;
+  document.getElementById('thank-you-heading').textContent = t['ty-heading'];
+  document.getElementById('thank-you-note').textContent = extra.thankYouNote;
 
   // Show extension name in subheading if available
   if (knownExt) {
@@ -385,6 +401,7 @@ const description = "Help us improve with your feedback.";
   const condHelp = document.getElementById('conditional-help');
   const status = document.getElementById('submit-status');
   const contactLink = document.getElementById('contact-link');
+  let requestAttempted = false;
 
   document.querySelectorAll('input[name="reason"]').forEach(radio => {
     radio.addEventListener('change', (e) => {
@@ -393,8 +410,10 @@ const description = "Help us improve with your feedback.";
       condDetails.classList.toggle('hidden', val !== 'not-working');
       condHelp.classList.toggle('hidden', !knownExt || !['not-working', 'slow-laggy', 'bug', 'confusing'].includes(val));
       textareaSection.classList.remove('hidden');
-      status.classList.add('hidden');
-      contactLink.classList.add('hidden');
+      if (!requestAttempted) {
+        status.classList.add('hidden');
+        contactLink.classList.add('hidden');
+      }
     });
   });
 
@@ -404,6 +423,7 @@ const description = "Help us improve with your feedback.";
   // Form submission
   document.getElementById('feedback-form').addEventListener('submit', async (e) => {
     e.preventDefault();
+    if (requestAttempted) return;
     const form = e.target;
     const reason = form.querySelector('input[name="reason"]:checked')?.value || '';
     const feedback = document.getElementById('feedback-text').value;
@@ -417,6 +437,7 @@ const description = "Help us improve with your feedback.";
     }
 
     const btn = document.getElementById('btn-submit');
+    requestAttempted = true;
     btn.disabled = true;
     btn.textContent = extra.sending;
     status.classList.add('hidden');
@@ -446,15 +467,21 @@ const description = "Help us improve with your feedback.";
         mode: 'no-cors',
         signal: controller.signal,
       });
-      status.textContent = extra.unverified;
     } catch {
       status.textContent = extra.failed;
-    } finally {
-      clearTimeout(timeout);
-      btn.disabled = false;
-      btn.textContent = t.submit;
       status.classList.remove('hidden');
       contactLink.classList.remove('hidden');
+      btn.classList.add('hidden');
+      return;
+    } finally {
+      clearTimeout(timeout);
     }
+    form.classList.add('hidden');
+    document.getElementById('feedback-icon').classList.add('hidden');
+    document.getElementById('heading').classList.add('hidden');
+    document.getElementById('subheading').classList.add('hidden');
+    document.getElementById('reinstall-link').classList.add('hidden');
+    document.getElementById('thank-you').classList.remove('hidden');
+    document.getElementById('thank-you-heading').focus();
   });
 </script>
