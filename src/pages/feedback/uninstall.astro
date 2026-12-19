@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 
 const title = "We're sorry to see you go";
-const description = "Help us improve Privacy Blur with your feedback.";
+const description = "Help us improve with your feedback.";
 ---
 
 <Base title={title} description={description} theme="light" noindex={true}>
@@ -35,14 +35,21 @@ const description = "Help us improve Privacy Blur with your feedback.";
             <a id="privacy-link" href="#" target="_blank" data-i18n="cond-privacy-link">Read our privacy policy →</a>
           </div>
 
-          <div id="conditional-reinstall" class="conditional hidden">
-            <p class="cond-msg" data-i18n="cond-reinstall">Want to give it another try?</p>
-            <a id="reinstall-link" href="#" target="_blank" class="cond-btn" data-i18n="cond-reinstall-btn">Reinstall from Chrome Web Store →</a>
+          <div id="conditional-details" class="conditional hidden">
+            <label for="feature" data-extra="featureLabel">Which feature? (optional)</label>
+            <select id="feature" name="feature"></select>
+            <label for="outcome" data-extra="outcomeLabel">What happened? (optional)</label>
+            <select id="outcome" name="outcome"></select>
+          </div>
+
+          <div id="conditional-help" class="help hidden">
+            <a id="help-link" data-extra="help">Product help and common questions →</a>
           </div>
 
           <div class="textarea-wrap hidden" id="textarea-section">
             <label for="feedback-text" id="label-feedback" data-i18n="label-feedback">Tell us more (optional)</label>
-            <textarea id="feedback-text" name="feedback" rows="3" placeholder=""></textarea>
+            <p id="feedback-tip" class="feedback-tip">We read your feedback to help us improve.</p>
+            <textarea id="feedback-text" name="feedback" rows="3" placeholder="" aria-describedby="feedback-tip"></textarea>
           </div>
 
         <div class="email-wrap">
@@ -51,13 +58,10 @@ const description = "Help us improve Privacy Blur with your feedback.";
         </div>
 
         <button type="submit" id="btn-submit">Send Feedback</button>
+        <p id="submit-status" class="submit-status hidden" role="status" aria-live="polite"></p>
+        <a id="contact-link" class="contact-link hidden" href="mailto:hello@amrita-labs.com">hello@amrita-labs.com</a>
       </form>
-
-      <div id="thank-you" class="thank-you hidden">
-        <div class="check">✓</div>
-        <h2 id="ty-heading">Thank you!</h2>
-        <p id="ty-sub">Your feedback helps us build a better product.</p>
-      </div>
+      <a id="reinstall-link" class="reinstall-link hidden" target="_blank" rel="noopener noreferrer">Reinstall from the Chrome Web Store →</a>
     </div>
   </main>
 </Base>
@@ -85,7 +89,7 @@ const description = "Help us improve Privacy Blur with your feedback.";
   h1 { font-size: 1.6rem; font-weight: 800; color: #1a1a2e; margin-bottom: 0.5rem; }
   .sub { color: #666; font-size: 0.95rem; margin-bottom: 2rem; }
   fieldset {
-    border: none; text-align: left; margin-bottom: 1.5rem;
+    border: none; text-align: start; margin-bottom: 1.5rem;
   }
   legend {
     font-size: 0.9rem; font-weight: 700; color: #333;
@@ -102,30 +106,31 @@ const description = "Help us improve Privacy Blur with your feedback.";
   fieldset input[type="radio"] {
     width: 16px; height: 16px; accent-color: #6264A7;
   }
-  .textarea-wrap { text-align: left; margin-bottom: 1.5rem; }
+  .textarea-wrap { text-align: start; margin-bottom: 1.5rem; }
   .textarea-wrap label {
     display: block; font-size: 0.85rem; font-weight: 600;
     color: #555; margin-bottom: 0.4rem;
   }
-  .email-wrap { text-align: left; margin-bottom: 1.5rem; }
+  .feedback-tip { color: #555; font-size: 0.85rem; margin-bottom: 0.5rem; }
+  .email-wrap { text-align: start; margin-bottom: 1.5rem; }
   .email-wrap label {
     display: block; font-size: 0.85rem; font-weight: 600;
     color: #555; margin-bottom: 0.4rem;
   }
-  .email-wrap input[type="email"] {
+  .email-wrap input[type="email"], select {
     width: 100%; border: 1px solid #e0e0e0; border-radius: 10px;
     padding: 0.75rem; font-size: 0.9rem;
     font-family: inherit; transition: border-color 0.2s;
     color: #333 !important; background-color: #fff !important;
   }
-  .email-wrap input[type="email"]:focus { outline: none; border-color: #6264A7; }
+  .email-wrap input[type="email"]:focus, select:focus { outline: 2px solid #6264A7; outline-offset: 2px; }
   textarea {
     width: 100%; border: 1px solid #e0e0e0; border-radius: 10px;
     padding: 0.75rem; font-size: 0.9rem; resize: vertical;
     font-family: inherit; transition: border-color 0.2s;
     color: #333 !important; background-color: #fff !important;
   }
-  textarea:focus { outline: none; border-color: #6264A7; }
+  textarea:focus { outline: 2px solid #6264A7; outline-offset: 2px; }
   button[type="submit"] {
     width: 100%; padding: 0.85rem; border: none;
     border-radius: 12px; font-size: 1rem; font-weight: 700;
@@ -135,31 +140,32 @@ const description = "Help us improve Privacy Blur with your feedback.";
   }
   button[type="submit"]:hover { transform: translateY(-1px); box-shadow: 0 6px 20px rgba(98,100,167,0.4); }
   button[type="submit"]:active { transform: translateY(0); }
-  .thank-you { padding: 2rem 0; }
-  .thank-you .check {
-    width: 56px; height: 56px; margin: 0 auto 1rem;
-    border-radius: 50%; background: #e8f5e9;
-    display: flex; align-items: center; justify-content: center;
-    font-size: 24px; color: #2e7d32;
-  }
-  .thank-you h2 { font-size: 1.4rem; color: #1a1a2e; margin-bottom: 0.5rem; }
-  .thank-you p { color: #666; font-size: 0.9rem; }
+  button[type="submit"]:disabled { opacity: 0.65; cursor: wait; transform: none; }
   .hidden { display: none; }
   .conditional {
-    text-align: left; margin-bottom: 1.5rem;
+    text-align: start; margin-bottom: 1.5rem;
     padding: 1rem; border-radius: 10px; background: #f5f3ff;
   }
   .cond-msg { font-size: 0.85rem; color: #555; margin-bottom: 0.5rem; }
+  .conditional label { display: block; font-size: 0.85rem; font-weight: 600; color: #444; margin-bottom: 0.4rem; }
+  .conditional select + label { margin-top: 1rem; }
+  select { min-width: 0; }
+  .help { text-align: start; margin: -0.5rem 0 1.5rem; }
+  .help a, .contact-link { color: #4e50a0; font-size: 0.9rem; font-weight: 600; text-decoration: underline; }
+  .submit-status { text-align: start; margin-top: 1rem; color: #713e18; font-size: 0.9rem; }
+  .contact-link { display: block; text-align: start; margin-top: 0.4rem; overflow-wrap: anywhere; }
+  .contact-link.hidden { display: none; }
+  .reinstall-link { display: block; margin-top: 1.25rem; color: #4e50a0; font-size: 0.85rem; text-decoration: underline; }
+  .reinstall-link.hidden { display: none; }
+  @media (max-width: 480px) {
+    .feedback-page { padding: 1rem; }
+    .feedback-card { padding: 2rem 1.25rem; }
+    .email-wrap input[type="email"], select, textarea { font-size: 1rem; }
+  }
   .conditional a {
     font-size: 0.85rem; color: #6264A7; font-weight: 600; text-decoration: none;
   }
   .conditional a:hover { text-decoration: underline; }
-  .cond-btn {
-    display: inline-block; margin-top: 0.5rem; padding: 0.5rem 1rem;
-    background: #6264A7; color: #fff !important; border-radius: 8px;
-    font-size: 0.85rem;
-  }
-  .cond-btn:hover { background: #4e50a0; text-decoration: none !important; }
 </style>
 
 <script>
@@ -188,6 +194,78 @@ const description = "Help us improve Privacy Blur with your feedback.";
     uk: { heading: "Шкода, що ви йдете", subheading: "Ваш відгук допоможе нам стати кращими. Займе 30 секунд.", legend: "Чому видалили?", "reason-not-working": "Не працювало в моїй версії", "reason-too-expensive": "Занадто дорого", "reason-confusing": "Складно розібратися", "reason-found-alternative": "Знайшов кращу альтернативу", "reason-just-testing": "Просто тестував", "reason-other": "Інше", "label-feedback": "Що б вас повернуло? (необов'язково)", "label-email": "Email для зв'язку (необов'язково)", submit: "Надіслати", "ty-heading": "Дякуємо!", "ty-sub": "Ваш відгук допомагає нам створювати кращий продукт." },
   };
 
+  // The order is shared across locales so all new controls have localized labels.
+  const extraKeys = ['featureLabel', 'outcomeLabel', 'skip', 'blur', 'reveal', 'subject', 'rewrite', 'pinScore', 'pinIdeas', 'genericFeature', 'nothing', 'unexpected', 'help', 'required', 'unverified', 'failed', 'sending', 'feedbackLabel'];
+  const extraTranslations = {
+    en: ["Which feature? (optional)", "What happened? (optional)", "Prefer not to say", "Blur zones", "Hover to reveal", "Subject line scoring", "Rewrite suggestions", "Pin scoring", "Pin suggestions", "A feature", "Nothing happened", "The result was unexpected", "Product help and common questions →", "Choose a reason to continue.", "Your browser could not confirm receipt. Your feedback may have been received; contact us if you need help.", "The request could not be completed. Your feedback may not have been received. Try again or contact us; retrying could send it twice.", "Sending…", "Tell us more (optional)"],
+    es: ["¿Qué función? (opcional)", "¿Qué ocurrió? (opcional)", "Prefiero no decirlo", "Áreas difuminadas", "Mostrar al pasar el cursor", "Puntuación del asunto", "Sugerencias de redacción", "Puntuación de Pines", "Sugerencias para Pines", "Una función", "No ocurrió nada", "El resultado fue inesperado", "Ayuda y preguntas frecuentes →", "Elige un motivo para continuar.", "Tu navegador no pudo confirmar la recepción. Es posible que hayamos recibido tu opinión; contáctanos si necesitas ayuda.", "No se pudo completar la solicitud. Es posible que no hayamos recibido tu opinión. Inténtalo de nuevo o contáctanos; podrías enviarla dos veces.", "Enviando…", "Cuéntanos más (opcional)"],
+    fr: ["Quelle fonctionnalité ? (facultatif)", "Que s’est-il passé ? (facultatif)", "Je préfère ne pas répondre", "Zones floutées", "Révéler au survol", "Score de l’objet", "Suggestions de reformulation", "Score des Pins", "Suggestions pour les Pins", "Une fonctionnalité", "Rien ne s’est passé", "Le résultat était inattendu", "Aide et questions fréquentes →", "Choisissez une raison pour continuer.", "Votre navigateur n’a pas pu confirmer la réception. Votre avis a peut-être été reçu ; contactez-nous si besoin.", "La demande n’a pas abouti. Votre avis n’a peut-être pas été reçu. Réessayez ou contactez-nous ; un nouvel envoi pourrait créer un doublon.", "Envoi…", "Dites-nous-en plus (facultatif)"],
+    de: ["Welche Funktion? (optional)", "Was ist passiert? (optional)", "Keine Angabe", "Unschärfebereiche", "Beim Darüberfahren anzeigen", "Betreffbewertung", "Umformulierungsvorschläge", "Pin-Bewertung", "Pin-Vorschläge", "Eine Funktion", "Es ist nichts passiert", "Das Ergebnis war unerwartet", "Produkthilfe und häufige Fragen →", "Wählen Sie einen Grund aus.", "Ihr Browser konnte den Empfang nicht bestätigen. Ihr Feedback wurde möglicherweise empfangen; kontaktieren Sie uns bei Bedarf.", "Die Anfrage konnte nicht abgeschlossen werden. Ihr Feedback wurde möglicherweise nicht empfangen. Versuchen Sie es erneut oder kontaktieren Sie uns; ein erneuter Versuch kann es doppelt senden.", "Wird gesendet…", "Weitere Angaben (optional)"],
+    ja: ["どの機能ですか？（任意）", "何が起きましたか？（任意）", "回答しない", "ぼかし領域", "ホバーして表示", "件名のスコア", "書き換えの提案", "ピンのスコア", "ピンの提案", "機能", "何も起きなかった", "予期しない結果になった", "製品ヘルプとよくある質問 →", "理由を選択してください。", "ブラウザで受信を確認できませんでした。届いている可能性があります。必要な場合はお問い合わせください。", "リクエストを完了できませんでした。届いていない可能性があります。再送するかお問い合わせください。再送すると重複する場合があります。", "送信中…", "詳しく教えてください（任意）"],
+    ko: ["어떤 기능인가요? (선택)", "어떤 일이 있었나요? (선택)", "답변하지 않음", "흐림 영역", "마우스를 올려 표시", "제목 점수", "문구 수정 제안", "핀 점수", "핀 제안", "기능", "아무 일도 일어나지 않음", "예상과 다른 결과", "제품 도움말 및 자주 묻는 질문 →", "계속하려면 이유를 선택하세요.", "브라우저에서 수신 여부를 확인하지 못했습니다. 피드백이 수신되었을 수 있습니다. 도움이 필요하면 문의해 주세요.", "요청을 완료하지 못했습니다. 피드백이 수신되지 않았을 수 있습니다. 다시 시도하거나 문의해 주세요. 재시도하면 중복 전송될 수 있습니다.", "전송 중…", "자세히 알려주세요 (선택)"],
+    zh_CN: ["哪个功能？（可选）", "发生了什么？（可选）", "不愿回答", "模糊区域", "悬停显示", "邮件主题评分", "改写建议", "Pin 评分", "Pin 建议", "某项功能", "没有任何反应", "结果与预期不同", "产品帮助和常见问题 →", "请选择一个原因。", "浏览器无法确认是否收到。您的反馈可能已收到；如需帮助，请联系我们。", "无法完成请求。您的反馈可能未收到。请重试或联系我们；重试可能导致重复发送。", "正在发送…", "告诉我们更多（可选）"],
+    zh_TW: ["哪個功能？（選填）", "發生了什麼事？（選填）", "不願回答", "模糊區域", "滑鼠懸停顯示", "郵件主旨評分", "改寫建議", "Pin 評分", "Pin 建議", "某項功能", "沒有任何反應", "結果與預期不同", "產品說明與常見問題 →", "請選擇一個原因。", "瀏覽器無法確認是否收到。您的回饋可能已收到；如需協助，請聯絡我們。", "無法完成請求。您的回饋可能未收到。請重試或聯絡我們；重試可能導致重複傳送。", "傳送中…", "告訴我們更多（選填）"],
+    pt_BR: ["Qual recurso? (opcional)", "O que aconteceu? (opcional)", "Prefiro não informar", "Áreas desfocadas", "Revelar ao passar o mouse", "Pontuação do assunto", "Sugestões de reescrita", "Pontuação do Pin", "Sugestões para Pins", "Um recurso", "Nada aconteceu", "O resultado foi inesperado", "Ajuda e perguntas frequentes →", "Escolha um motivo para continuar.", "Seu navegador não conseguiu confirmar o recebimento. Seu feedback pode ter sido recebido; entre em contato se precisar de ajuda.", "Não foi possível concluir a solicitação. Seu feedback pode não ter sido recebido. Tente novamente ou entre em contato; tentar novamente pode enviá-lo duas vezes.", "Enviando…", "Conte-nos mais (opcional)"],
+    it: ["Quale funzione? (facoltativo)", "Cosa è successo? (facoltativo)", "Preferisco non rispondere", "Zone sfocate", "Mostra al passaggio del mouse", "Punteggio dell’oggetto", "Suggerimenti di riscrittura", "Punteggio dei Pin", "Suggerimenti per i Pin", "Una funzione", "Non è successo nulla", "Il risultato era inatteso", "Guida e domande frequenti →", "Scegli un motivo per continuare.", "Il browser non ha potuto confermare la ricezione. Il feedback potrebbe essere arrivato; contattaci se hai bisogno.", "Impossibile completare la richiesta. Il feedback potrebbe non essere arrivato. Riprova o contattaci; riprovare potrebbe inviarlo due volte.", "Invio…", "Dicci di più (facoltativo)"],
+    ru: ["Какая функция? (необязательно)", "Что произошло? (необязательно)", "Не указывать", "Зоны размытия", "Показ при наведении", "Оценка темы письма", "Варианты переформулировки", "Оценка пина", "Рекомендации для пина", "Функция", "Ничего не произошло", "Результат оказался неожиданным", "Помощь и частые вопросы →", "Выберите причину.", "Браузер не смог подтвердить получение. Возможно, отзыв получен; обратитесь к нам, если нужна помощь.", "Не удалось завершить запрос. Возможно, отзыв не получен. Повторите попытку или свяжитесь с нами; повторная отправка может создать дубликат.", "Отправка…", "Расскажите подробнее (необязательно)"],
+    ar: ["ما الميزة؟ (اختياري)", "ماذا حدث؟ (اختياري)", "أفضل عدم الإجابة", "مناطق التمويه", "الإظهار عند التمرير", "تقييم عنوان الرسالة", "اقتراحات إعادة الصياغة", "تقييم الدبوس", "اقتراحات الدبوس", "ميزة", "لم يحدث شيء", "كانت النتيجة غير متوقعة", "مساعدة المنتج والأسئلة الشائعة ←", "اختر سببًا للمتابعة.", "تعذر على المتصفح تأكيد الاستلام. ربما وصلتنا ملاحظاتك؛ تواصل معنا إذا احتجت إلى مساعدة.", "تعذر إكمال الطلب. ربما لم تصلنا ملاحظاتك. حاول مجددًا أو تواصل معنا؛ قد تؤدي إعادة المحاولة إلى إرسالها مرتين.", "جارٍ الإرسال…", "أخبرنا بالمزيد (اختياري)"],
+    hi: ["कौन-सी सुविधा? (वैकल्पिक)", "क्या हुआ? (वैकल्पिक)", "नहीं बताना चाहते", "ब्लर क्षेत्र", "होवर पर दिखाना", "विषय पंक्ति स्कोर", "फिर से लिखने के सुझाव", "पिन स्कोर", "पिन सुझाव", "एक सुविधा", "कुछ नहीं हुआ", "परिणाम अप्रत्याशित था", "उत्पाद सहायता और आम सवाल →", "आगे बढ़ने के लिए कारण चुनें।", "आपका ब्राउज़र प्राप्ति की पुष्टि नहीं कर सका। प्रतिक्रिया मिल गई हो सकती है; मदद के लिए संपर्क करें।", "अनुरोध पूरा नहीं हो सका। प्रतिक्रिया शायद नहीं मिली। फिर कोशिश करें या संपर्क करें; दोबारा कोशिश से यह दो बार भेजी जा सकती है।", "भेजा जा रहा है…", "और बताएं (वैकल्पिक)"],
+    nl: ["Welke functie? (optioneel)", "Wat gebeurde er? (optioneel)", "Zeg ik liever niet", "Vervagingsgebieden", "Tonen bij aanwijzen", "Onderwerpscore", "Herschrijfsuggesties", "Pin-score", "Pin-suggesties", "Een functie", "Er gebeurde niets", "Het resultaat was onverwacht", "Producthulp en veelgestelde vragen →", "Kies een reden om door te gaan.", "Je browser kon de ontvangst niet bevestigen. Je feedback is mogelijk ontvangen; neem contact op als je hulp nodig hebt.", "Het verzoek kon niet worden voltooid. Je feedback is mogelijk niet ontvangen. Probeer opnieuw of neem contact op; opnieuw proberen kan dubbel verzenden.", "Verzenden…", "Vertel ons meer (optioneel)"],
+    pl: ["Która funkcja? (opcjonalnie)", "Co się stało? (opcjonalnie)", "Wolę nie odpowiadać", "Obszary rozmycia", "Odkrywanie po najechaniu", "Ocena tematu wiadomości", "Propozycje przeredagowania", "Ocena Pina", "Sugestie dla Pina", "Funkcja", "Nic się nie stało", "Wynik był nieoczekiwany", "Pomoc i częste pytania →", "Wybierz powód, aby kontynuować.", "Przeglądarka nie mogła potwierdzić odbioru. Opinia mogła zostać odebrana; skontaktuj się z nami, jeśli potrzebujesz pomocy.", "Nie udało się ukończyć żądania. Opinia mogła nie dotrzeć. Spróbuj ponownie lub skontaktuj się z nami; ponowienie może wysłać ją dwa razy.", "Wysyłanie…", "Powiedz nam więcej (opcjonalnie)"],
+    tr: ["Hangi özellik? (isteğe bağlı)", "Ne oldu? (isteğe bağlı)", "Belirtmek istemiyorum", "Bulanıklaştırma alanları", "Üzerine gelince göster", "Konu satırı puanı", "Yeniden yazma önerileri", "Pin puanı", "Pin önerileri", "Bir özellik", "Hiçbir şey olmadı", "Sonuç beklenmedikti", "Ürün yardımı ve sık sorulan sorular →", "Devam etmek için bir neden seçin.", "Tarayıcınız alındığını doğrulayamadı. Geri bildiriminiz alınmış olabilir; yardıma ihtiyacınız varsa bize ulaşın.", "İstek tamamlanamadı. Geri bildiriminiz alınmamış olabilir. Tekrar deneyin veya bize ulaşın; tekrar denemek iki kez gönderebilir.", "Gönderiliyor…", "Daha fazla bilgi verin (isteğe bağlı)"],
+    vi: ["Tính năng nào? (tùy chọn)", "Điều gì đã xảy ra? (tùy chọn)", "Không muốn trả lời", "Vùng làm mờ", "Di chuột để hiện", "Chấm điểm tiêu đề email", "Gợi ý viết lại", "Chấm điểm Pin", "Gợi ý cho Pin", "Một tính năng", "Không có gì xảy ra", "Kết quả không như mong đợi", "Trợ giúp và câu hỏi thường gặp →", "Chọn một lý do để tiếp tục.", "Trình duyệt không thể xác nhận đã nhận. Phản hồi có thể đã được nhận; hãy liên hệ nếu bạn cần trợ giúp.", "Không thể hoàn tất yêu cầu. Phản hồi có thể chưa được nhận. Hãy thử lại hoặc liên hệ; thử lại có thể gửi hai lần.", "Đang gửi…", "Cho chúng tôi biết thêm (tùy chọn)"],
+    th: ["ฟีเจอร์ใด (ไม่บังคับ)", "เกิดอะไรขึ้น (ไม่บังคับ)", "ไม่ประสงค์จะตอบ", "พื้นที่เบลอ", "แสดงเมื่อวางเมาส์", "คะแนนหัวเรื่องอีเมล", "คำแนะนำการเขียนใหม่", "คะแนนพิน", "คำแนะนำสำหรับพิน", "ฟีเจอร์หนึ่ง", "ไม่มีอะไรเกิดขึ้น", "ผลลัพธ์ไม่เป็นไปตามคาด", "ความช่วยเหลือและคำถามที่พบบ่อย →", "เลือกเหตุผลเพื่อดำเนินการต่อ", "เบราว์เซอร์ยืนยันการรับไม่ได้ เราอาจได้รับความคิดเห็นแล้ว โปรดติดต่อหากต้องการความช่วยเหลือ", "ดำเนินการตามคำขอไม่สำเร็จ เราอาจไม่ได้รับความคิดเห็น ลองอีกครั้งหรือติดต่อเรา การลองอีกครั้งอาจส่งซ้ำ", "กำลังส่ง…", "บอกเราเพิ่มเติม (ไม่บังคับ)"],
+    id: ["Fitur apa? (opsional)", "Apa yang terjadi? (opsional)", "Tidak ingin menjawab", "Area buram", "Tampilkan saat diarahkan", "Skor subjek email", "Saran penulisan ulang", "Skor Pin", "Saran Pin", "Sebuah fitur", "Tidak terjadi apa-apa", "Hasilnya tidak sesuai harapan", "Bantuan produk dan pertanyaan umum →", "Pilih alasan untuk melanjutkan.", "Browser tidak dapat memastikan penerimaan. Masukan Anda mungkin sudah diterima; hubungi kami jika perlu bantuan.", "Permintaan tidak dapat diselesaikan. Masukan Anda mungkin belum diterima. Coba lagi atau hubungi kami; mencoba lagi dapat mengirim dua kali.", "Mengirim…", "Ceritakan lebih lanjut (opsional)"],
+    ms: ["Ciri yang mana? (pilihan)", "Apa yang berlaku? (pilihan)", "Tidak mahu menjawab", "Kawasan kabur", "Tunjuk apabila dituding", "Skor subjek e-mel", "Cadangan penulisan semula", "Skor Pin", "Cadangan Pin", "Satu ciri", "Tiada apa berlaku", "Hasilnya tidak dijangka", "Bantuan produk dan soalan lazim →", "Pilih sebab untuk meneruskan.", "Pelayar tidak dapat mengesahkan penerimaan. Maklum balas anda mungkin telah diterima; hubungi kami jika perlukan bantuan.", "Permintaan tidak dapat diselesaikan. Maklum balas anda mungkin tidak diterima. Cuba lagi atau hubungi kami; cubaan semula mungkin menghantarnya dua kali.", "Menghantar…", "Beritahu kami lebih lanjut (pilihan)"],
+    uk: ["Яка функція? (необов’язково)", "Що сталося? (необов’язково)", "Не вказувати", "Зони розмиття", "Показ при наведенні", "Оцінка теми листа", "Пропозиції перефразування", "Оцінка піна", "Поради для піна", "Функція", "Нічого не сталося", "Результат був неочікуваним", "Допомога та поширені запитання →", "Виберіть причину, щоб продовжити.", "Браузер не зміг підтвердити отримання. Можливо, відгук отримано; зверніться до нас, якщо потрібна допомога.", "Не вдалося завершити запит. Можливо, відгук не отримано. Спробуйте ще раз або зв’яжіться з нами; повторна спроба може надіслати його двічі.", "Надсилання…", "Розкажіть більше (необов’язково)"],
+  };
+  const outcomeTranslations = {
+    en: ["Content stayed visible", "The wrong content was hidden", "The score was missing", "The score seemed incorrect"],
+    es: ["El contenido siguió visible", "Se ocultó contenido equivocado", "No apareció la puntuación", "La puntuación parecía incorrecta"],
+    fr: ["Le contenu est resté visible", "Le mauvais contenu a été masqué", "Le score était absent", "Le score semblait incorrect"],
+    de: ["Inhalt blieb sichtbar", "Falscher Inhalt wurde ausgeblendet", "Die Bewertung fehlte", "Die Bewertung schien falsch"],
+    ja: ["内容が表示されたままだった", "意図しない内容が隠れた", "スコアが表示されなかった", "スコアが正しくないように見えた"],
+    ko: ["내용이 계속 보였음", "원하지 않는 내용이 숨겨짐", "점수가 표시되지 않음", "점수가 올바르지 않아 보임"],
+    zh_CN: ["内容仍然可见", "错误的内容被隐藏", "评分未显示", "评分似乎不正确"],
+    zh_TW: ["內容仍然可見", "錯誤的內容被隱藏", "評分未顯示", "評分似乎不正確"],
+    pt_BR: ["O conteúdo continuou visível", "O conteúdo errado foi ocultado", "A pontuação não apareceu", "A pontuação parecia incorreta"],
+    it: ["Il contenuto è rimasto visibile", "È stato nascosto il contenuto sbagliato", "Il punteggio non era presente", "Il punteggio sembrava errato"],
+    ru: ["Содержимое осталось видимым", "Было скрыто не то содержимое", "Оценка не появилась", "Оценка показалась неверной"],
+    ar: ["ظل المحتوى ظاهرًا", "تم إخفاء محتوى غير المقصود", "لم تظهر النتيجة", "بدت النتيجة غير صحيحة"],
+    hi: ["सामग्री दिखाई देती रही", "गलत सामग्री छिप गई", "स्कोर नहीं दिखा", "स्कोर गलत लगा"],
+    nl: ["Inhoud bleef zichtbaar", "De verkeerde inhoud werd verborgen", "De score ontbrak", "De score leek onjuist"],
+    pl: ["Treść pozostała widoczna", "Ukryto niewłaściwą treść", "Wynik się nie pojawił", "Wynik wydawał się nieprawidłowy"],
+    tr: ["İçerik görünür kaldı", "Yanlış içerik gizlendi", "Puan görünmedi", "Puan yanlış görünüyordu"],
+    vi: ["Nội dung vẫn hiển thị", "Nội dung không mong muốn bị ẩn", "Không thấy điểm", "Điểm có vẻ không đúng"],
+    th: ["เนื้อหายังคงมองเห็นได้", "เนื้อหาที่ไม่ต้องการถูกซ่อน", "คะแนนไม่ปรากฏ", "คะแนนดูเหมือนไม่ถูกต้อง"],
+    id: ["Konten tetap terlihat", "Konten yang salah disembunyikan", "Skor tidak muncul", "Skor tampak tidak tepat"],
+    ms: ["Kandungan masih kelihatan", "Kandungan yang salah disembunyikan", "Skor tidak muncul", "Skor kelihatan tidak tepat"],
+    uk: ["Вміст залишився видимим", "Було приховано не той вміст", "Оцінка не з’явилася", "Оцінка здавалася неправильною"],
+  };
+  const tipAndReinstall = {
+    en: ["We read your feedback to help us improve.", "Reinstall from the Chrome Web Store →"],
+    es: ["Leemos tu opinión para ayudarnos a mejorar.", "Volver a instalar desde Chrome Web Store →"],
+    fr: ["Nous lisons vos avis pour nous aider à nous améliorer.", "Réinstaller depuis le Chrome Web Store →"],
+    de: ["Wir lesen Ihr Feedback, um uns zu verbessern.", "Über den Chrome Web Store neu installieren →"],
+    ja: ["改善のためにフィードバックを読んでいます。", "Chrome ウェブストアから再インストール →"],
+    ko: ["더 나은 제품을 만들기 위해 피드백을 읽고 있습니다.", "Chrome 웹 스토어에서 다시 설치 →"],
+    zh_CN: ["我们会阅读您的反馈，帮助我们改进。", "从 Chrome 网上应用店重新安装 →"],
+    zh_TW: ["我們會閱讀您的回饋，幫助我們改進。", "從 Chrome 線上應用程式商店重新安裝 →"],
+    pt_BR: ["Lemos seu feedback para nos ajudar a melhorar.", "Reinstalar pela Chrome Web Store →"],
+    it: ["Leggiamo i tuoi commenti per aiutarci a migliorare.", "Reinstalla dal Chrome Web Store →"],
+    ru: ["Мы читаем ваши отзывы, чтобы становиться лучше.", "Переустановить из Интернет-магазина Chrome →"],
+    ar: ["نقرأ ملاحظاتك لمساعدتنا على التحسن.", "إعادة التثبيت من سوق Chrome الإلكتروني ←"],
+    hi: ["हम बेहतर बनाने के लिए आपकी प्रतिक्रिया पढ़ते हैं।", "Chrome वेब स्टोर से फिर से इंस्टॉल करें →"],
+    nl: ["We lezen je feedback om ons te helpen verbeteren.", "Opnieuw installeren via de Chrome Web Store →"],
+    pl: ["Czytamy Twoją opinię, aby się doskonalić.", "Zainstaluj ponownie z Chrome Web Store →"],
+    tr: ["Gelişmemize yardımcı olması için geri bildiriminizi okuyoruz.", "Chrome Web Mağazası’ndan yeniden yükle →"],
+    vi: ["Chúng tôi đọc phản hồi của bạn để cải thiện.", "Cài đặt lại từ Cửa hàng Chrome trực tuyến →"],
+    th: ["เราอ่านความคิดเห็นของคุณเพื่อช่วยปรับปรุง", "ติดตั้งอีกครั้งจาก Chrome เว็บสโตร์ →"],
+    id: ["Kami membaca masukan Anda untuk membantu kami berkembang.", "Instal ulang dari Chrome Web Store →"],
+    ms: ["Kami membaca maklum balas anda untuk membantu kami bertambah baik.", "Pasang semula dari Kedai Web Chrome →"],
+    uk: ["Ми читаємо ваші відгуки, щоб ставати кращими.", "Перевстановити з Інтернет-магазину Chrome →"],
+  };
+
   // Extension display names
   const extNames = {
     'privacy-blur-slack': 'Privacy Blur for Slack',
@@ -198,7 +276,6 @@ const description = "Help us improve Privacy Blur with your feedback.";
     'pinello': 'Pinello — Pinterest Pin Scorer',
   };
 
-  // CWS URLs for reinstall links
   const cwsUrls = {
     'privacy-blur-slack': 'https://chromewebstore.google.com/detail/privacy-blur-for-slack/cejmffebfhdnhbjkhiobaecdohheimkj',
     'privacy-blur-whatsapp': 'https://chromewebstore.google.com/detail/privacy-blur-for-whatsapp/ljenfgnidmhmjimiihhfobncapegfbal',
@@ -221,6 +298,7 @@ const description = "Help us improve Privacy Blur with your feedback.";
   // Read URL params
   const params = new URLSearchParams(window.location.search);
   const ext = params.get('ext') || '';
+  const knownExt = Object.hasOwn(extNames, ext);
   const lang = (params.get('lang') || 'en').replace('-', '_');
   const version = params.get('v') || '';
 
@@ -230,7 +308,16 @@ const description = "Help us improve Privacy Blur with your feedback.";
   document.getElementById('field-version').value = version;
 
   // Find best locale match
-  const t = i18n[lang] || i18n[lang.split('_')[0]] || i18n.en;
+  const locale = Object.keys(i18n).find(key => key.toLowerCase() === lang.toLowerCase())
+    || Object.keys(i18n).find(key => key.toLowerCase() === lang.split('_')[0].toLowerCase())
+    || 'en';
+  const t = i18n[locale];
+  const extra = Object.fromEntries(extraKeys.map((key, index) => [key, extraTranslations[locale][index]]));
+  ['stillVisible', 'wrongHidden', 'scoreMissing', 'scoreUnexpected'].forEach((key, index) => {
+    extra[key] = outcomeTranslations[locale][index];
+  });
+  document.documentElement.lang = locale.replace('_', '-');
+  document.documentElement.dir = locale === 'ar' ? 'rtl' : 'ltr';
 
   // Apply translations
   document.getElementById('heading').textContent = t.heading;
@@ -240,49 +327,74 @@ const description = "Help us improve Privacy Blur with your feedback.";
     const key = el.getAttribute('data-i18n');
     if (t[key]) el.textContent = t[key];
   });
-  document.getElementById('label-feedback').textContent = t['label-feedback'];
+  document.querySelectorAll('[data-extra]').forEach(el => {
+    el.textContent = extra[el.getAttribute('data-extra')];
+  });
+  document.getElementById('label-feedback').textContent = extra.feedbackLabel;
+  document.getElementById('feedback-tip').textContent = tipAndReinstall[locale][0];
+  document.getElementById('reinstall-link').textContent = tipAndReinstall[locale][1];
   document.getElementById('label-email').textContent = t['label-email'];
   document.getElementById('btn-submit').textContent = t.submit;
-  document.getElementById('ty-heading').textContent = t['ty-heading'];
-  document.getElementById('ty-sub').textContent = t['ty-sub'];
 
   // Show extension name in subheading if available
-  if (ext && extNames[ext]) {
+  if (knownExt) {
     document.getElementById('subheading').textContent =
       extNames[ext] + ' — ' + t.subheading;
   }
 
-  // Set up privacy and reinstall links
-  if (ext && privacyUrls[ext]) {
+  // Only link to known product pages.
+  if (knownExt) {
     document.getElementById('privacy-link').href = privacyUrls[ext];
+  } else {
+    document.getElementById('privacy-link').classList.add('hidden');
   }
-  if (ext && cwsUrls[ext]) {
+  if (knownExt) {
+    document.getElementById('help-link').href = `/${ext}/`;
     document.getElementById('reinstall-link').href = cwsUrls[ext];
+    document.getElementById('reinstall-link').classList.remove('hidden');
   }
+
+  const featureOptions = {
+    'privacy-blur-slack': ['blur', 'reveal'],
+    'privacy-blur-whatsapp': ['blur', 'reveal'],
+    'privacy-blur-discord': ['blur', 'reveal'],
+    'privacy-blur-teams': ['blur', 'reveal'],
+    'gmail-subject-score': ['subject', 'rewrite'],
+    'pinello': ['pinScore', 'pinIdeas'],
+  };
+  const addOptions = (select, keys) => {
+    [['', extra.skip], ...keys.map(key => [key, key === 'other' ? t['reason-other'] : extra[key]])].forEach(([value, label]) => {
+      const option = document.createElement('option');
+      option.value = value;
+      option.textContent = label;
+      select.appendChild(option);
+    });
+  };
+  const feature = document.getElementById('feature');
+  const outcome = document.getElementById('outcome');
+  addOptions(feature, [...(knownExt ? featureOptions[ext] : ['genericFeature']), 'other']);
+  const productOutcomes = !knownExt ? [] : ext.startsWith('privacy-blur-')
+    ? ['stillVisible', 'wrongHidden']
+    : ['scoreMissing', 'scoreUnexpected'];
+  addOptions(outcome, [...productOutcomes, 'nothing', 'unexpected', 'other']);
 
   // Conditional UI per radio selection
   const textareaSection = document.getElementById('textarea-section');
   const condPrivacy = document.getElementById('conditional-privacy');
-  const condReinstall = document.getElementById('conditional-reinstall');
-
-  // Reasons that show textarea
-  const textareaReasons = ['not-working', 'slow-laggy', 'bug', 'confusing', 'found-alternative', 'other'];
+  const condDetails = document.getElementById('conditional-details');
+  const condHelp = document.getElementById('conditional-help');
+  const status = document.getElementById('submit-status');
+  const contactLink = document.getElementById('contact-link');
 
   document.querySelectorAll('input[name="reason"]').forEach(radio => {
     radio.addEventListener('change', (e) => {
       const val = e.target.value;
-      // Hide all conditionals
-      condPrivacy.classList.add('hidden');
-      condReinstall.classList.add('hidden');
-      textareaSection.classList.add('hidden');
-
-      // Show relevant conditional
-      if (val === 'privacy') condPrivacy.classList.remove('hidden');
-      if (val === 'just-testing') condReinstall.classList.remove('hidden');
-      if (textareaReasons.includes(val)) textareaSection.classList.remove('hidden');
-
-      // Reset legend color
-      document.querySelector('legend').style.color = '';
+      condPrivacy.classList.toggle('hidden', val !== 'privacy');
+      condDetails.classList.toggle('hidden', val !== 'not-working');
+      condHelp.classList.toggle('hidden', !knownExt || !['not-working', 'slow-laggy', 'bug', 'confusing'].includes(val));
+      textareaSection.classList.remove('hidden');
+      status.classList.add('hidden');
+      contactLink.classList.add('hidden');
     });
   });
 
@@ -298,13 +410,25 @@ const description = "Help us improve Privacy Blur with your feedback.";
     const email = document.getElementById('feedback-email').value;
 
     if (!reason) {
-      form.querySelector('legend').style.color = '#d32f2f';
+      status.textContent = extra.required;
+      status.classList.remove('hidden');
+      contactLink.classList.add('hidden');
       return;
     }
 
     const btn = document.getElementById('btn-submit');
     btn.disabled = true;
-    btn.textContent = '...';
+    btn.textContent = extra.sending;
+    status.classList.add('hidden');
+    contactLink.classList.add('hidden');
+
+    // Keep structured answers in the existing feedback field understood by the endpoint.
+    const details = reason === 'not-working'
+      ? [feature.value && `feature: ${feature.value}`, outcome.value && `outcome: ${outcome.value}`].filter(Boolean)
+      : [];
+    const feedbackWithDetails = [feedback, details.length && `[${details.join('; ')}]`].filter(Boolean).join('\n\n');
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 15000);
 
     try {
       await fetch(SCRIPT_URL, {
@@ -315,18 +439,22 @@ const description = "Help us improve Privacy Blur with your feedback.";
           lang,
           version,
           reason,
-          feedback,
+          feedback: feedbackWithDetails,
           email,
           timestamp: new Date().toISOString(),
         }),
         mode: 'no-cors',
+        signal: controller.signal,
       });
-    } catch { /* fire-and-forget */ }
-
-    form.classList.add('hidden');
-    document.querySelector('.icon').classList.add('hidden');
-    document.getElementById('heading').classList.add('hidden');
-    document.getElementById('subheading').classList.add('hidden');
-    document.getElementById('thank-you').classList.remove('hidden');
+      status.textContent = extra.unverified;
+    } catch {
+      status.textContent = extra.failed;
+    } finally {
+      clearTimeout(timeout);
+      btn.disabled = false;
+      btn.textContent = t.submit;
+      status.classList.remove('hidden');
+      contactLink.classList.remove('hidden');
+    }
   });
 </script>
