@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import { runInNewContext } from 'node:vm';
+import { parse } from 'parse5';
 
 const origin = 'https://amrita-labs.com';
 
@@ -30,9 +31,27 @@ function builtPage(path) {
   return readFileSync(`dist/${path}/index.html`, 'utf8');
 }
 
+function elements(html, tagName) {
+  const document = parse(html, { sourceCodeLocationInfo: true });
+  const found = [];
+  function visit(node) {
+    if (node.tagName === tagName) found.push(node);
+    for (const child of node.childNodes ?? []) visit(child);
+  }
+  visit(document);
+  return found;
+}
+
+function textContent(node) {
+  if (node.nodeName === '#text') return node.value;
+  return (node.childNodes ?? []).map(textContent).join(' ');
+}
+
 function links(html, base) {
-  return [...html.matchAll(/<a\b[^>]*\shref=(["'])(.*?)\1/gi)]
-    .map(match => new URL(match[2].replaceAll('&amp;', '&'), base).href);
+  return elements(html, 'a')
+    .map(anchor => anchor.attrs.find(attribute => attribute.name === 'href')?.value)
+    .filter(Boolean)
+    .map(href => new URL(href, base).href);
 }
 
 test('store links with an existing source retain their original attribution', () => {
@@ -43,15 +62,17 @@ test('store links with an existing source retain their original attribution', ()
 });
 
 function parseAnchors(landingHtml, landingUrl) {
-  return [...landingHtml.matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a>/gi)]
-    .map(match => {
-      const href = match[1].match(/\shref=(["'])(.*?)\1/i);
+  return elements(landingHtml, 'a')
+    .map(anchor => {
+      const { startOffset, endOffset } = anchor.sourceCodeLocation;
+      const raw = landingHtml.slice(startOffset, endOffset);
+      const rawHref = raw.match(/\shref=(["'])(.*?)\1/i)?.[2];
       return {
-        href: href ? new URL(href[2].replaceAll('&amp;', '&'), landingUrl).href : null,
-        rawHref: href?.[2],
-        raw: match[0],
-        label: match[2].replace(/<[^>]*>/g, ' '),
-        index: match.index,
+        href: rawHref ? new URL(rawHref.replaceAll('&amp;', '&'), landingUrl).href : null,
+        rawHref,
+        raw,
+        label: textContent(anchor),
+        index: startOffset,
       };
     });
 }
@@ -63,19 +84,25 @@ function isStoreAnchor(anchor) {
 }
 
 function attributionScripts(landingHtml) {
-  return [...landingHtml.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)]
-    .filter(match => match[2].includes('chromewebstore.google.com/detail/') && match[2].includes('utm_content'));
-}
-
-function attributeNames(attributes) {
-  return [...attributes.matchAll(/(?:^|[\s/])([^\s=/>]+)(?:\s*=\s*(?:"[^"]*"|'[^']*'|[^\s>]+))?/g)]
-    .map(match => match[1].toLowerCase());
+  return elements(landingHtml, 'script')
+    .map(script => ({
+      attrs: script.attrs.map(attribute => attribute.name.toLowerCase()),
+      body: textContent(script),
+      index: script.sourceCodeLocation.startOffset,
+      raw: landingHtml.slice(
+        script.sourceCodeLocation.startOffset,
+        script.sourceCodeLocation.endOffset,
+      ),
+    }))
+    .filter(script =>
+      script.body.includes('chromewebstore.google.com/detail/')
+      && script.body.includes('utm_content'));
 }
 
 function forward(landingHtml, landingUrl, expectedStoreCtaCount) {
   const scripts = attributionScripts(landingHtml);
   assert.equal(scripts.length, 1, 'expected one attribution script on the built landing page');
-  assert.equal(attributeNames(scripts[0][1]).some(name => name === 'src' || name === 'type'), false,
+  assert.equal(scripts[0].attrs.some(name => name === 'src' || name === 'type'), false,
     'attribution must be a plain inline script');
   const anchors = parseAnchors(landingHtml, landingUrl);
   const storeAnchors = anchors.filter(isStoreAnchor);
@@ -96,17 +123,32 @@ function forward(landingHtml, landingUrl, expectedStoreCtaCount) {
       return selected;
     },
   };
-  runInNewContext(scripts[0][2], { document, window: { location }, URL, URLSearchParams });
-  return storeAnchors.map(anchor => new URL(anchor.href));
+  runInNewContext(scripts[0].body, { document, window: { location }, URL, URLSearchParams });
+  return storeAnchors.map(anchor => {
+    const url = new URL(anchor.href);
+    assert.equal(url.origin, 'https://chromewebstore.google.com');
+    assert.ok(url.pathname.startsWith('/detail/'), 'rewritten URL lost the store listing destination');
+    return url;
+  });
 }
+
+test('ignores attribution markup in comments and templates', () => {
+  const html = builtPage('pinello');
+  const script = attributionScripts(html)[0];
+  const extraStore = 'https://chromewebstore.google.com/detail/ignored/example';
+  const inactiveMarkup = `<!--${script.raw}--><template>${script.raw}<a href="${extraStore}">Ignored</a></template>`;
+  const changedHtml = html.replace('</body>', `${inactiveMarkup}</body>`);
+  assert.equal(forward(changedHtml, `${origin}/pinello/`, cases[0].storeCtaCount).length,
+    cases[0].storeCtaCount);
+});
 
 test('rejects an attribution data block that the browser would not execute', () => {
   const html = builtPage('pinello');
   const script = attributionScripts(html)[0];
   assert.ok(script, 'expected the attribution script');
   for (const openingTag of ['<script type = "application/json">', '<script/type = "application/json">']) {
-    const dataBlock = script[0].replace('<script>', openingTag);
-    const changedHtml = html.replace(script[0], dataBlock);
+    const dataBlock = script.raw.replace('<script>', openingTag);
+    const changedHtml = html.replace(script.raw, dataBlock);
     assert.throws(
       () => forward(changedHtml, `${origin}/pinello/`, cases[0].storeCtaCount),
       /plain inline script/,
@@ -119,8 +161,8 @@ test('rejects an external attribution script without a value', () => {
   const script = attributionScripts(html)[0];
   assert.ok(script, 'expected the attribution script');
   for (const openingTag of ['<script src>', '<script src/>', '<script/src>']) {
-    const externalScript = script[0].replace('<script>', openingTag);
-    const changedHtml = html.replace(script[0], externalScript);
+    const externalScript = script.raw.replace('<script>', openingTag);
+    const changedHtml = html.replace(script.raw, externalScript);
     assert.throws(
       () => forward(changedHtml, `${origin}/pinello/`, cases[0].storeCtaCount),
       /plain inline script/,
@@ -161,10 +203,59 @@ test('rejects an attribution script placed before the store CTAs', () => {
   const html = builtPage('pinello');
   const script = attributionScripts(html)[0];
   assert.ok(script, 'expected the attribution script');
-  const moved = html.replace(script[0], '').replace('</head>', `${script[0]}</head>`);
+  const moved = html.replace(script.raw, '').replace('</head>', `${script.raw}</head>`);
   assert.throws(
     () => forward(moved, `${origin}/pinello/`, cases[0].storeCtaCount),
     /after the attribution script/,
+  );
+});
+
+test('rejects a rewrite that drops the Chrome Web Store detail route', () => {
+  const html = builtPage('pinello');
+  const script = attributionScripts(html)[0];
+  const badRewrite = `
+document.querySelectorAll('a[href*="chromewebstore.google.com/detail/"]').forEach(link => {
+  const url = new URL(link.href);
+  url.pathname = '/' + url.pathname.split('/').at(-1);
+  link.href = url.href;
+});
+`;
+  const changedScript = script.raw.replace('</script>', `${badRewrite}</script>`);
+  const changedHtml = html.replace(script.raw, changedScript);
+  assert.throws(
+    () => forward(changedHtml, `${origin}/pinello/`, cases[0].storeCtaCount),
+    /store listing destination/,
+  );
+});
+
+function distinctContentLinks(relevantLinks) {
+  return [...new Map(relevantLinks.map(href => [
+    new URL(href).searchParams.get('utm_content'),
+    href,
+  ])).values()];
+}
+
+function assertArticleAttributions(relevantLinks, example) {
+  for (const href of relevantLinks) {
+    const landing = new URL(href);
+    assert.equal(landing.searchParams.get('utm_source'), 'amrita-labs');
+    assert.equal(landing.searchParams.get('utm_medium'), 'owned-content');
+    assert.equal(landing.searchParams.get('utm_campaign'), example.campaign);
+  }
+}
+
+test('deduplicates equivalent article tags regardless of query parameter order', () => {
+  const first = `${origin}/pinello/?utm_source=amrita-labs&utm_campaign=pinello_blog&utm_content=article`;
+  const reordered = `${origin}/pinello/?utm_content=article&utm_campaign=pinello_blog&utm_source=amrita-labs`;
+  assert.deepEqual(distinctContentLinks([first, reordered]), [reordered]);
+});
+
+test('rejects malformed attribution on a duplicate article link', () => {
+  const first = `${origin}/pinello/?utm_source=amrita-labs&utm_medium=owned-content&utm_campaign=pinello_blog&utm_content=article`;
+  const malformed = `${origin}/pinello/?utm_source=amrita-labs&utm_medium=referral&utm_campaign=pinello_blog&utm_content=article`;
+  assert.throws(
+    () => assertArticleAttributions([first, malformed], cases[0]),
+    /owned-content/,
   );
 });
 
@@ -195,7 +286,8 @@ for (const example of cases) {
       example.contentOccurrences,
       'expected every tagged article-to-product occurrence',
     );
-    const distinctLinks = [...new Map(relevantLinks.map(href => [href, href])).values()];
+    const distinctLinks = distinctContentLinks(relevantLinks);
+    assertArticleAttributions(relevantLinks, example);
     assert.deepEqual(
       distinctLinks.map(href => new URL(href).searchParams.get('utm_content')).sort(),
       expectedContents.toSorted(),
@@ -204,9 +296,6 @@ for (const example of cases) {
 
     for (const landingUrl of distinctLinks) {
       const landing = new URL(landingUrl);
-      assert.equal(landing.searchParams.get('utm_source'), 'amrita-labs');
-      assert.equal(landing.searchParams.get('utm_medium'), 'owned-content');
-      assert.equal(landing.searchParams.get('utm_campaign'), example.campaign);
       for (const url of forward(builtPage(example.product), landingUrl, example.storeCtaCount)) {
         assert.equal(url.origin, 'https://chromewebstore.google.com');
         assert.equal(url.pathname.split('/').pop(), example.storeId);
