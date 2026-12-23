@@ -148,7 +148,7 @@ WhatsApp Web changes as new messages arrive and as you move between conversation
 
 Keep the global blur state enabled while sharing. If you need to open a different conversation, check the header and sidebar again after the page updates. If someone sends a new message, let the blur remain active before you read it.
 
-For recurring workflows, Privacy Blur Pro adds persistence, keyboard shortcuts, keyword rules, and sender rules. Keyword rules can help when certain phrases should always be hidden, while sender rules can help keep specific conversations blurred. These controls are still visual privacy features; they do not encrypt WhatsApp or protect content from browser developer tools.
+For recurring workflows, version 1.0.14 and later saves core blur selections across page reloads for free. Version 1.0.13 does not save those selections. Privacy Blur Pro adds keyboard shortcuts, keyword rules, and sender rules. Keyword rules can help when certain phrases should always be hidden, while sender rules can help keep specific conversations blurred. These controls are still visual privacy features; they do not encrypt WhatsApp or protect content from browser developer tools.
 
 ## What WhatsApp message blur does not protect
 

@@ -16,8 +16,8 @@ const schema = {
       "applicationCategory": "BrowserExtension",
       "operatingSystem": "Chrome",
       "offers": [
-        { "@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free tier with core blur zones and hover-to-reveal" },
-        { "@type": "Offer", "price": "5", "priceCurrency": "USD", "description": "Pro lifetime after a 7-day trial — persistence, shortcuts, keyword rules, and sender rules" }
+        { "@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free tier with core blur zones and hover-to-reveal; saved core blur selections in version 1.0.14+" },
+        { "@type": "Offer", "price": "5", "priceCurrency": "USD", "description": "Pro lifetime after a 7-day trial — shortcuts, keyword rules, and sender rules" }
       ],
       "url": "https://amrita-labs.com/privacy-blur-whatsapp/",
       "installUrl": cwsLink,
@@ -26,7 +26,7 @@ const schema = {
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "Is Privacy Blur for WhatsApp free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Core blur zones and hover-to-reveal are free forever. Pro adds persistence, keyboard shortcuts, keyword rules, and sender rules for $5 one-time (lifetime)." }},
+        { "@type": "Question", "name": "Is Privacy Blur for WhatsApp free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Core blur zones and hover-to-reveal are free forever. In version 1.0.14 and later, free users can save core blur selections across page reloads; version 1.0.13 does not save them. Pro adds keyboard shortcuts, keyword rules, and sender rules for $5 one-time (lifetime)." }},
         { "@type": "Question", "name": "Does it send my chats to a server?", "acceptedAnswer": { "@type": "Answer", "text": "No WhatsApp chat content, contact names, or media are sent to Amrita Labs. Blur logic runs locally in your browser. Anonymous product analytics and billing events are covered in the privacy policy." }},
         { "@type": "Question", "name": "Does it work in group chats and DMs?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It works on WhatsApp Web across direct messages, group chats, the chat sidebar, previews, and shared media." }},
         { "@type": "Question", "name": "Can I blur the chat list before I start sharing?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. You can independently blur chat list names, preview text, profile photos, the active conversation, compose box, media, and status text." }},
@@ -123,13 +123,13 @@ const schema = {
     <h2 class="text-xs font-semibold text-gray-400 uppercase tracking-widest mb-8">Pro Features</h2>
     <div class="max-w-2xl">
       <ul class="space-y-4 text-gray-300">
-        <li class="flex gap-3"><span class="text-[#25D366]">✓</span> Persist blur settings across page reloads</li>
         <li class="flex gap-3"><span class="text-[#25D366]">✓</span> Alt+Shift+B global toggle and Alt+Shift+1 through 8 per-zone shortcuts</li>
         <li class="flex gap-3"><span class="text-[#25D366]">✓</span> Custom keyword rules — auto-blur terms like "salary", "offer", or "confidential"</li>
         <li class="flex gap-3"><span class="text-[#25D366]">✓</span> Sender rules — automatically blur every message from specific people</li>
         <li class="flex gap-3"><span class="text-[#25D366]">✓</span> One payment, lifetime access — no recurring fees</li>
         <li class="flex gap-3"><span class="text-[#25D366]">✓</span> Priority email support</li>
       </ul>
+      <p class="text-sm text-gray-400 mt-6">In version 1.0.14 and later, free users can save core blur selections across page reloads. Version 1.0.13 does not save those selections. Keyword and sender rules remain Pro.</p>
       <p class="text-sm text-gray-500 mt-6">7-day free trial · $5 one-time (lifetime) · Cancel anytime</p>
     </div>
   </section>
@@ -138,7 +138,7 @@ const schema = {
     <div class="max-w-6xl mx-auto px-6 py-20">
       <h2 class="text-xs font-semibold text-gray-400 uppercase tracking-widest mb-8">Frequently asked questions</h2>
       <div class="max-w-2xl">
-        <details class="group border-b border-white/5 last:border-0"><summary class="flex items-center justify-between py-4 cursor-pointer text-white font-medium hover:text-[#25D366] transition-colors"><span>Is Privacy Blur for WhatsApp free?</span><svg class="w-5 h-5 text-gray-500 group-open:rotate-180 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg></summary><div class="pb-4 text-gray-400 leading-relaxed text-sm">Yes. Core blur zones and hover-to-reveal are free forever. Pro adds persistence, keyboard shortcuts, keyword rules, and sender rules for $5 one-time (lifetime).</div></details>
+        <details class="group border-b border-white/5 last:border-0"><summary class="flex items-center justify-between py-4 cursor-pointer text-white font-medium hover:text-[#25D366] transition-colors"><span>Is Privacy Blur for WhatsApp free?</span><svg class="w-5 h-5 text-gray-500 group-open:rotate-180 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg></summary><div class="pb-4 text-gray-400 leading-relaxed text-sm">Yes. Core blur zones and hover-to-reveal are free forever. In version 1.0.14 and later, free users can save core blur selections across page reloads; version 1.0.13 does not save them. Pro adds keyboard shortcuts, keyword rules, and sender rules for $5 one-time (lifetime).</div></details>
         <details class="group border-b border-white/5 last:border-0"><summary class="flex items-center justify-between py-4 cursor-pointer text-white font-medium hover:text-[#25D366] transition-colors"><span>Does it send my chats to a server?</span><svg class="w-5 h-5 text-gray-500 group-open:rotate-180 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg></summary><div class="pb-4 text-gray-400 leading-relaxed text-sm">No WhatsApp chat content, contact names, or media are sent to Amrita Labs. Blur logic runs locally in your browser. Anonymous product analytics and billing events are covered in the privacy policy.</div></details>
         <details class="group border-b border-white/5 last:border-0"><summary class="flex items-center justify-between py-4 cursor-pointer text-white font-medium hover:text-[#25D366] transition-colors"><span>Does it work in group chats and DMs?</span><svg class="w-5 h-5 text-gray-500 group-open:rotate-180 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg></summary><div class="pb-4 text-gray-400 leading-relaxed text-sm">Yes. It works on WhatsApp Web across direct messages, group chats, the chat sidebar, previews, and shared media.</div></details>
         <details class="group border-b border-white/5 last:border-0"><summary class="flex items-center justify-between py-4 cursor-pointer text-white font-medium hover:text-[#25D366] transition-colors"><span>Can I blur the chat list before I start sharing?</span><svg class="w-5 h-5 text-gray-500 group-open:rotate-180 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg></summary><div class="pb-4 text-gray-400 leading-relaxed text-sm">Yes. You can independently blur chat list names, preview text, profile photos, the active conversation, compose box, media, and status text.</div></details>
