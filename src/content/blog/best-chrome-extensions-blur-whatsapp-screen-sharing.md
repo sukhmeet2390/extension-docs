@@ -51,7 +51,7 @@ That matters when your screen-sharing situation changes. Before a team meeting, 
 
 The global toggle provides a fast way to switch the whole privacy layer on or off. Hover reveal lets you inspect a blurred item locally while the rest of the page stays protected. New WhatsApp content can continue to appear while the blur controller watches the changing page.
 
-The free version covers the core blur zones and hover reveal. In version 1.0.14 and later, free users can save core blur selections across page reloads; version 1.0.13 does not save them. Pro adds keyboard shortcuts, keyword rules, and sender rules. A seven-day trial is available, followed by a one-time $5 lifetime upgrade. The product page explains that WhatsApp chat content, contact names, and media are not sent to Amrita Labs; blur logic runs locally in the browser. Anonymous product analytics and billing events are separate from message content.
+The free version covers the core blur zones and hover reveal. In version 1.0.13, saving core blur selections requires Pro. In version 1.0.14 and later, free users can save them across page reloads. Pro adds keyboard shortcuts, keyword rules, and sender rules. A seven-day trial is available, followed by a one-time $5 lifetime upgrade. The product page explains that WhatsApp chat content, contact names, and media are not sent to Amrita Labs; blur logic runs locally in the browser. Anonymous product analytics and billing events are separate from message content.
 
 Choose this option if your main problem is not only “blur WhatsApp,” but “blur the right parts of WhatsApp for this particular call.”
 
