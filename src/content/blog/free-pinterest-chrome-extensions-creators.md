@@ -35,9 +35,9 @@ The useful question is not which extension has the longest feature list. It is w
 | Extension | Best for | Current access | Main limitation |
 |---|---|---|---|
 | **Pinello** | Reviewing a draft before publishing | Free tier; Pro adds feed controls, more AI actions, and export | A pre-publish review aid, not a performance forecast |
-| **Tailwind** | Creating and scheduling Pins from other websites | Check current Tailwind plan terms | Scheduling is its main job, not Pin quality review |
+| **Tailwind** | Creating and scheduling Pins from other websites | One-time free trial with 10 scheduled Pins and limited SmartPin, Ghostwriter, keyword, and Turbo actions; paid plans continue | Scheduling is its main job, not Pin quality review |
 | **Save to Pinterest** | Saving and organizing ideas from the web | Official free browser extension with a Pinterest account | Captures content; it does not review a draft |
-| **PinRadar** | Inspecting visible Pin stats and, with Pro, exporting research | Free stats overlay; Pro unlocks CSV export and advanced research features | Visible research data is not your own Pinterest Analytics |
+| **PinRadar** | Inspecting visible Pin stats and, with Pro, exporting research | Free stats overlay and local vault; the Store listing and plan page conflict on the vault cap, so check current terms; Pro unlocks CSV export | Visible research data is not your own Pinterest Analytics |
 | **Keywords Everywhere** | Viewing keyword context across supported sites | Extension and several metrics are free; search-volume, CPC, and competition data require paid access | A general keyword tool, not a Pinterest analytics tool |
 
 ![Five Pinterest Chrome extensions compared for Pin review, saving, scheduling, analytics, and keyword research](/assets/blog/pinterest-chrome-extensions-hero.png)
@@ -57,6 +57,8 @@ The current free tier includes Feed Score, Pin Detail Score and stats, 20 Pin Do
 ## 2. Tailwind — Scheduled Pinterest publishing
 
 Tailwind's extension lets you create and schedule Pins from other websites without first downloading an image and rebuilding the draft in another tab. That makes it useful when your main bottleneck is turning references from the web into a planned Pinterest queue.
+
+Tailwind's current free trial is one-time per Pinterest account: 10 scheduled Pins, 5 SmartPin generations, 5 Ghostwriter generations, 5 keyword searches, and 3 Turbo boosts. Continued use requires a paid plan or additional credits. [Check Tailwind's current plans and free-trial limits](https://support.tailwindapp.com/en/articles/17232111-tailwind-plans-and-pricing-what-do-the-current-plans-cost).
 
 If your bottleneck is an unclear title, weak image crop, or poor board match, fix those issues before adding the Pin to a queue. Scheduling solves a workflow problem; it does not tell you which draft deserves attention.
 
@@ -79,6 +81,8 @@ It is a capture tool rather than a pre-publish quality check. For a draft you pl
 ## 4. PinRadar — Research visible Pin patterns
 
 PinRadar is designed around research inside Pinterest. Its free stats overlay shows visible Pin-level data, while Pro adds CSV export and advanced research features.
+
+The current Chrome Web Store listing says the free local vault holds 10 Pins, while PinRadar's [current plan page](https://pinradar.io/extension-pro) lists 50 free vault slots. Because those first-party sources disagree, check the live terms before relying on the limit; CSV export is a Pro feature on both.
 
 That can help you inspect examples and form questions about a Pin's design, topic, and presentation. Treat those as research signals rather than a prediction engine. Your own Pinterest Analytics remains the source for evaluating what your published Pins actually did.
 
