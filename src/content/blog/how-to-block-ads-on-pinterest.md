@@ -103,7 +103,7 @@ If labelled ads are still getting through after all that, Pinterest has probably
 
 ## What about AI Pins?
 
-A lot of people searching "Pinterest without ads" also want Pinterest without AI images. Pinterest added a setting for that. Go to **Settings → Refine your recommendations → AI content** and turn off **Show AI content**. Pinterest describes it as a way to *reduce* AI content, so you'll see fewer AI Pins, not none.
+A lot of people searching "Pinterest without ads" also want Pinterest without AI images. Pinterest added a setting for that. Look for the **Show AI content** option in your feed settings (Pinterest's [feed-tuning help](https://help.pinterest.com/en-gb/article/tune-your-home-feed) has the current steps; the path differs for business accounts) and turn it off. Pinterest describes it as a way to *reduce* AI content, so you'll see fewer AI Pins, not none.
 
 Pinello Pro adds a **Hide AI pins** switch that hides every Pin carrying Pinterest's AI label. It's a Pro feature, so to be clear: if AI Pins are your only problem, try Pinterest's free setting first.
 
@@ -136,7 +136,7 @@ Hiding content in your own browser is a personal display choice. You're not chan
 ## The short version
 
 - On the app: hide ads one by one, block the worst advertisers and limit ad personalisation. That's all you've got.
-- On desktop Chrome: turn on a Pinterest ad blocker and the promoted Pins are gone.
+- On desktop Chrome: turn on a Pinterest ad blocker to hide Pins Pinterest labels as promoted or sponsored.
 
 If you also make Pins, it's nice when that blocker is in the same place as your Pin checks.
 

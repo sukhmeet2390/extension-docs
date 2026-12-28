@@ -84,7 +84,7 @@ Exactly what the name says: a small, free extension (48 KB, version 1.0, June 20
 
 **The catch:** it has a single job and no extras.
 
-**Best for:** people who want the lightest tool possible.
+**Best for:** people who want a small, single-purpose tool.
 
 ## How these extensions work (and why maintenance matters)
 
@@ -111,8 +111,8 @@ No. Paying a monthly fee just to hide promoted Pins doesn't make much sense when
 Pay only for something *beyond* ads:
 
 - **Hiding AI Pins:** Pinello Pro or Feed Cleaner Pro. Pinterest's own *Show AI content* setting also reduces them for free.
-- **Extra filters** (videos, shopping, keywords): Pinterest Ads & Promo Remover or Feed Cleaner Pro.
-- **Pin checks for creators:** Pinello Pro's unlimited Pin Doctor and AI actions.
+- **Extra filters** (videos, shopping, keywords): Pinterest Ads & Promo Remover. Feed Cleaner offers video and shopping filters free; keyword filtering needs Pro.
+- **Pin checks for creators:** Pinello Pro's unlimited Pin Doctor checks and 200 AI actions a month.
 
 ## My pick
 
@@ -120,6 +120,6 @@ Pay only for something *beyond* ads:
 
 Pick something else only if you specifically want video, shopping or keyword filters (Ads & Promo Remover) or a filter-only tool with lots of visual options (Feed Cleaner).
 
-[Hide Pinterest ads free with Pinello](https://amrita-labs.com/pinello/?utm_source=amrita-labs&utm_medium=owned-content&utm_campaign=pinello_ad-blocker_2026-11&utm_content=pinterest-ad-blocker-extensions-compared#hide-pinterest-ads). It takes a minute to install. Turn on Hide ads, and the promoted Pins are gone.
+[Hide Pinterest ads free with Pinello](https://amrita-labs.com/pinello/?utm_source=amrita-labs&utm_medium=owned-content&utm_campaign=pinello_ad-blocker_2026-11&utm_content=pinterest-ad-blocker-extensions-compared#hide-pinterest-ads). It takes a minute to install. Turn on Hide ads to hide the promoted and sponsored Pins it recognises.
 
 *Pinterest is a trademark of Pinterest, Inc. None of these extensions, including Pinello, are affiliated with Pinterest. Prices and trial terms can change; check each listing before you install. Last checked 28 December 2026.*
