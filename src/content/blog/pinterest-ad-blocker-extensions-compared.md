@@ -17,15 +17,15 @@ Why use an extension at all? Pinterest's help page says you can hide individual 
 
 Listed alphabetically. Data from each Chrome Web Store listing on 28 December 2026.
 
-| Extension | Price to hide ads | Hides | Store rating (28 Dec 2026) |
-|---|---|---|---|
-| Feed Cleaner for Pinterest | Free; Pro $2.99/mo, $19.99/yr or $39 lifetime (3-day Pro trial) | Ads, promoted, shopping and video Pins (free); AI Pins and keyword filters (Pro) | 3.6 (8 ratings) |
-| Pinello (ours) | Free, no trial, no account | Promoted and sponsored Pins (free); AI-labelled Pins (Pro) | 1.0 (1 rating) |
-| Pinterest Ad Blocker | Free | Promoted Pins | 2.9 (17 ratings) |
-| Pinterest Ads & Promo Remover | 3-day trial, then $1/month; sign-in required | Ads, promoted, video and shoppable Pins, suggestions, your keywords | 2.9 (194 ratings) |
-| Pinterest Without Ads | Free | Ads and promotional content | 3.8 (37 ratings) |
+| Extension | Price to hide ads | Hides |
+|---|---|---|
+| Feed Cleaner for Pinterest | Free; Pro $2.99/mo, $19.99/yr or $39 lifetime (3-day Pro trial) | Ads, promoted, shopping and video Pins (free); AI Pins and keyword filters (Pro) |
+| Pinello (ours) | Free, no trial, no account | Promoted and sponsored Pins (free); AI-labelled Pins (Pro) |
+| Pinterest Ad Blocker | Free | Promoted Pins |
+| Pinterest Ads & Promo Remover | 3-day trial, then $1/month; sign-in required | Ads, promoted, video and shoppable Pins, suggestions, your keywords |
+| Pinterest Without Ads | Free | Ads and promotional content |
 
-Ratings are small samples and change often; the number of ratings matters more than the score. Sources: the [Feed Cleaner](https://chromewebstore.google.com/detail/feed-cleaner-for-pinteres/hdjminbjmidmoeidhgokcgleidmcjfji), [Pinello](https://chromewebstore.google.com/detail/pinello-%E2%80%94-pinterest-pin-s/kmelegdnljikegoemigfgnpcbllmkije), [Pinterest Ad Blocker](https://chromewebstore.google.com/detail/pinterest-ad-blocker/pndmeejpnnhdgeafcbibalijmlhgabcf), [Ads & Promo Remover](https://chromewebstore.google.com/detail/pinterest-ads-promo-remov/hbfldjieomfelhamhaejfplgkikabanh) and [Pinterest Without Ads](https://chromewebstore.google.com/detail/pinterest-without-ads/gponaeheichdmgfjoihhceedlhngnggj) listings.
+Ratings are left out because the samples are small and change quickly; each listing shows the current rating. Prices were checked on 28 December 2026. Sources: the [Feed Cleaner](https://chromewebstore.google.com/detail/feed-cleaner-for-pinteres/hdjminbjmidmoeidhgokcgleidmcjfji), [Pinello](https://chromewebstore.google.com/detail/pinello-%E2%80%94-pinterest-pin-s/kmelegdnljikegoemigfgnpcbllmkije), [Pinterest Ad Blocker](https://chromewebstore.google.com/detail/pinterest-ad-blocker/pndmeejpnnhdgeafcbibalijmlhgabcf), [Ads & Promo Remover](https://chromewebstore.google.com/detail/pinterest-ads-promo-remov/hbfldjieomfelhamhaejfplgkikabanh) and [Pinterest Without Ads](https://chromewebstore.google.com/detail/pinterest-without-ads/gponaeheichdmgfjoihhceedlhngnggj) listings.
 
 There's also a long tail of smaller ad hiders that I haven't covered.
 
@@ -65,4 +65,4 @@ No. Several of these hide promoted Pins for free, Pinello included. Pay only for
 
 Want the step-by-step version? See [how to get rid of ads on Pinterest](/blog/how-to-block-ads-on-pinterest/).
 
-*Pinterest is a trademark of Pinterest, Inc. None of these extensions, including Pinello, are affiliated with Pinterest. Prices, trial terms and ratings can change; check each listing before you install. Last checked 28 December 2026.*
+*Pinterest is a trademark of Pinterest, Inc. None of these extensions, including Pinello, are affiliated with Pinterest. Prices and trial terms can change; check each listing before you install. Last checked 28 December 2026.*
