@@ -19,7 +19,7 @@ Pinello is a free Chrome extension that scores Pinterest pins across 5 dimension
 
 The feed is a quick context. Pinterest may expose a thumbnail, title, board, creator, and some engagement information without loading every field associated with the Pin. A browser-side tool has to work with what is visible and available at that moment.
 
-Pinello's Feed Score is designed for that context. It can appear on a Pin card or become more visible when you hover, depending on the page state. You can scan several cards, notice a Pin that deserves attention, and open the one that is most relevant to your question.
+Pinello's Feed Score is designed for that context. It can appear on a Pin card or become more visible when you hover, depending on the page state. You can scan several cards, notice a Pin that deserves attention, and open the one that is most relevant to your question. If sponsored results make that scan harder, the [Pinterest ad-blocking guide](/blog/how-to-block-ads-on-pinterest/) covers the available browser-based options.
 
 ![Pinello Feed Score badges visible on Pinterest cards while browsing.](https://amrita-labs.com/assets/blog/pinello/feed/feed-score.png)
 
@@ -121,7 +121,7 @@ Finally, open Create Pin and review your own draft with the same five dimensions
 
 An in-feed score should reduce friction, not create false certainty. Use it as a second set of eyes while you discover ideas. Open the detail view when context matters. Save examples you can learn from. Check your own draft before publishing. Measure your own results afterward with Pinterest Analytics.
 
-That sequence respects what each tool can know.
+That sequence respects what each tool can know. If you are deciding whether to add another browser tool first, review the [Pinterest ad blocker extension comparison](/blog/pinterest-ad-blocker-extensions-compared/) alongside your browsing workflow.
 
 If you want a browsing score that leads into a pre-publish review, [try Pinello](https://amrita-labs.com/pinello/?utm_source=blog&utm_medium=article&utm_campaign=pinterest-scoring-while-browsing). It helps you inspect the Pin in front of you without promising reach, ranking, or virality.
 

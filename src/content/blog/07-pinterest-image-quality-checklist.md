@@ -24,7 +24,7 @@ That’s why image quality belongs in the workflow before the title and descript
 
 This is not about chasing one perfect Pinterest image size. It’s about catching avoidable problems while the source file is still easy to change.
 
-Pinello is a free Chrome extension that scores Pinterest pins across 5 dimensions — image, board fit, title, description, and hashtags — in real time.
+Pinello is a free Chrome extension that scores Pinterest pins across 5 dimensions — image, board fit, title, description, and hashtags — in real time. For tools that support other parts of the creator workflow, compare these [free Pinterest Chrome extensions for creators](/blog/free-pinterest-chrome-extensions-creators/).
 
 The image dimension is a pre-publish quality review. It can flag practical issues, but it cannot promise impressions, saves, clicks, ranking, or future performance.
 

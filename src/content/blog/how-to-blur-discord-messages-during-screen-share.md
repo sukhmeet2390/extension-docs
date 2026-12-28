@@ -1,10 +1,19 @@
 ---
-title: "How to Blur Discord Messages and DMs While Screen Sharing"
+title: "How to Blur Messages on Discord While Sharing"
 description: "Discord's Streamer Mode hides account details, not your chats. Here is how to blur messages, usernames and DMs while screen sharing, streaming or recording."
 date: "2026-12-01"
 tags: ["discord", "screen sharing", "streaming", "privacy", "blur"]
 image: "https://amrita-labs.com/assets/blog/discord/discord-chat-blurred.png"
 relatedProducts: ['privacy-blur-discord']
+faq:
+  - question: "How do I blur messages on Discord?"
+    answer: "In the Discord web app in Chrome, enable the message and context zones in Privacy Blur for Discord, then confirm the rendered page is blurred before sharing the tab or window."
+  - question: "How do I hide Discord DMs during screen sharing?"
+    answer: "Blur the DM and channel list as well as message text and usernames, then share only the intended browser tab or window. Discord Streamer Mode alone does not hide DM conversations."
+  - question: "Does Discord Streamer Mode hide messages?"
+    answer: "No. Streamer Mode can hide personal account details and control notifications and sounds, but it does not blur channel messages, DM previews, usernames, or server names in the live interface."
+  - question: "Does it work in the Discord desktop app?"
+    answer: "No. Privacy Blur for Discord is a Chrome extension and works only on the Discord browser version. The free settings in the live version do not persist across page reloads."
 ---
 
 Sharing a Discord window on a call exposes more than the channel you are talking about. The server list shows which communities you belong to. The DM list shows names and the first line of recent conversations. New messages appear in the channel as they arrive, and usernames and avatars are visible throughout.
@@ -111,10 +120,28 @@ Being clear about limits makes the setup safer.
 6. Share a single window or tab.
 7. After the call, turn blur and the extra Streamer Mode options off.
 
-If you share WhatsApp or Slack as well, the same approach applies. See our guides to [blurring WhatsApp messages during a screen share](/blog/how-to-blur-whatsapp-messages-during-screen-share/) and [hiding Slack messages while screen sharing](/blog/hide-slack-messages-screen-sharing/).
+If you share WhatsApp or Slack as well, the same approach applies. See our guides to [blurring WhatsApp messages during a screen share](/blog/how-to-blur-whatsapp-messages-during-screen-share/) and [hiding Slack messages while screen sharing](/blog/hide-slack-messages-screen-sharing/). For an across-app checklist, compare the [Chrome extensions for screen-sharing privacy](/blog/best-chrome-extensions-screen-sharing-privacy/).
 
 ## Get set up before your next call
 
 Discord's Streamer Mode protects account details, and single-window sharing narrows what you expose. A blur layer covers the content inside the window itself. [Privacy Blur for Discord](https://amrita-labs.com/privacy-blur-discord/?utm_source=amrita-labs&utm_medium=owned-content&utm_campaign=privacy-blur-discord_blog&utm_content=how-to-blur-discord-messages-during-screen-share-cta) is free to install and runs only on the Discord web app.
 
 Open Discord, enable a few zones and view the page as your audience would. If messages, names and DMs are blurred before you start sharing, you are prepared.
+
+## Frequently asked questions
+
+### How do I blur messages on Discord?
+
+In the Discord web app in Chrome, enable the message and context zones in Privacy Blur for Discord, then confirm the rendered page is blurred before sharing the tab or window.
+
+### How do I hide Discord DMs during screen sharing?
+
+Blur the DM and channel list as well as message text and usernames, then share only the intended browser tab or window. Discord Streamer Mode alone does not hide DM conversations.
+
+### Does Discord Streamer Mode hide messages?
+
+No. Streamer Mode can hide personal account details and control notifications and sounds, but it does not blur channel messages, DM previews, usernames, or server names in the live interface.
+
+### Does it work in the Discord desktop app?
+
+No. Privacy Blur for Discord is a Chrome extension and works only on the Discord browser version. The free settings in the live version do not persist across page reloads.

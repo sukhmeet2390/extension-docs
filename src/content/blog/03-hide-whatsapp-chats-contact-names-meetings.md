@@ -127,7 +127,7 @@ The blur layer protects content inside WhatsApp Web. Chrome’s [screen-sharing 
 
 When your meeting tool offers the choice, prefer the WhatsApp Web tab. If that is not practical, use a browser window containing only the work you intend to show. Share the entire desktop only when you really need to.
 
-This choice and the blur setting solve different problems. Tab sharing reduces unrelated exposure. Visual blur hides selected WhatsApp content inside the tab. You want both habits working together.
+This choice and the blur setting solve different problems. Tab sharing reduces unrelated exposure. Visual blur hides selected WhatsApp content inside the tab. You want both habits working together. The same preparation applies when a meeting includes Discord; follow the [guide to hiding Discord messages and DMs](/blog/how-to-blur-discord-messages-during-screen-share/) for that browser app.
 
 ## What this protects—and what it does not
 

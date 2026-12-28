@@ -70,6 +70,6 @@ Most Pinterest underperformance happens before a pin ever goes live. The image i
 
 That is fixable.
 
-Before you publish your next pin, run this checklist once — or make it even faster by using a live scoring tool inside Pinterest itself.
+Before you publish your next pin, run this checklist once — or make it even faster by using a live scoring tool inside Pinterest itself. If sponsored cards distract from the review, compare the [Pinterest ad blocker extensions](/blog/pinterest-ad-blocker-extensions-compared/) by the controls and privacy model you need.
 
 **Install [Pinello](https://amrita-labs.com/pinello/?utm_source=amrita-labs&utm_medium=owned-content&utm_campaign=pinello_blog&utm_content=pinterest-pin-seo-checklist-before-publishing)** and check every pin for image quality, board fit, title SEO, description optimization, and keyword density before you hit publish.

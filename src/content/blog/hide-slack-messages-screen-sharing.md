@@ -1,5 +1,5 @@
 ---
-title: "How to Hide Slack Messages While Screen Sharing (6 Ways)"
+title: "Hide Slack Messages While Screen Sharing"
 description: "Hide Slack messages, channel names, DMs, and previews during screen sharing with six practical options for Zoom, Meet, and Teams."
 date: "2026-07-20"
 updated: "2026-12-08"
@@ -22,7 +22,7 @@ You've probably had this moment: you're sharing your screen, talking through a p
 
 If you need a fix fast, **[Privacy Blur for Slack](https://amrita-labs.com/privacy-blur-slack/?utm_source=amrita-labs&utm_medium=owned-content&utm_campaign=privacy-blur-slack_blog&utm_content=hide-slack-messages-screen-sharing)** is the most practical option because it lets you keep Slack open while hiding the parts you don't want coworkers or clients to see. But it's not the only way to reduce the risk.
 
-This guide walks through six ways to hide Slack messages during screen sharing, ranked by how much flexibility they offer once the meeting starts. Some methods are best if Slack needs to stay visible; others reduce risk by keeping Slack off the shared surface entirely. For other apps, compare the broader [screen-sharing privacy options](/blog/best-chrome-extensions-screen-sharing-privacy/).
+This guide walks through six ways to hide Slack messages during screen sharing, ranked by how much flexibility they offer once the meeting starts. Some methods are best if Slack needs to stay visible; others reduce risk by keeping Slack off the shared surface entirely. For other apps, compare the broader [screen-sharing privacy options](/blog/best-chrome-extensions-screen-sharing-privacy/). Discord users can follow the separate workflow for [blurring Discord messages and DMs during screen sharing](/blog/how-to-blur-discord-messages-during-screen-share/).
 
 ## Why Slack doesn't have a built-in solution
 

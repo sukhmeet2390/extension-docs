@@ -177,7 +177,7 @@ Save this short routine for your next meeting:
 8. Keep the blur enabled while new messages and conversations load.
 9. Stop sharing before changing privacy settings or opening another private page.
 
-The routine takes less time after you have used it a few times. More importantly, it moves privacy preparation before the moment when other people are already watching. For a narrower setup, see how to [hide WhatsApp chat names and profiles](/blog/03-hide-whatsapp-chats-contact-names-meetings/) or [blur WhatsApp media and profile photos](/blog/05-blur-whatsapp-media-profile-photos/).
+The routine takes less time after you have used it a few times. More importantly, it moves privacy preparation before the moment when other people are already watching. For a narrower setup, see how to [hide WhatsApp chat names and profiles](/blog/03-hide-whatsapp-chats-contact-names-meetings/) or [blur WhatsApp media and profile photos](/blog/05-blur-whatsapp-media-profile-photos/). If the same call also includes Discord, use the workflow for [blurring Discord messages while screen sharing](/blog/how-to-blur-discord-messages-during-screen-share/).
 
 ## Frequently asked questions
 
