@@ -8,9 +8,9 @@ const cwsLink = 'https://chromewebstore.google.com/detail/pinello-%E2%80%94-pint
 const heroImage = '/assets/screenshots/pinello/hero.png';
 const iconPath = '/assets/icons/pinello.png';
 
-const heroTitle = 'Prepare stronger Pinterest Pins before you publish.';
+const heroTitle = 'Hide Pinterest ads for free. Check Pins before you publish.';
 const heroSubtitle =
-  'Pinello shows what to fix first, helps you improve the copy, and checks whether your Pin matches the board you chose — without leaving Pinterest.';
+  'Pinello hides Pins that Pinterest marks as promoted or sponsored, free. It also shows a score on Pin cards as you browse, with saves and other stats when you open a Pin, and checks your own Pins before you publish.';
 
 const surfaces = [
   {
@@ -161,7 +161,7 @@ const faqs = [
   },
   {
     question: 'Do you store my Pin content?',
-    answer: 'Locally, yes — recent scores are cached so the side panel and CSV export work; the score history is cleared on browser restart. Server-side, we cache AI-generated alternatives for 24 hours and Board Match similarity for 30 days so repeated requests do not double-charge you.',
+    answer: 'Locally, yes — recent scores are cached so the side panel and CSV export work; score history stays on your device until you clear Pinello data or uninstall the extension; closing or restarting the browser does not remove it. Server-side, we cache AI-generated alternatives for 24 hours and Board Match similarity for 30 days so repeated requests do not double-charge you.',
   },
   {
     question: 'Do you offer refunds?',
@@ -230,7 +230,7 @@ const schema = {
 
 <Base
   title="Pinello — Pin Doctor for Pinterest creators | Chrome extension"
-  description="Prepare stronger Pinterest Pins before you publish. Pinello shows what to fix first, helps you improve the copy, and checks board match — inside Pinterest."
+  description="Hide Pins that Pinterest marks as promoted or sponsored, free. Pinello also shows a score on Pin cards, saves and stats when you open a Pin, and checks your Pins before you publish."
   canonical="https://amrita-labs.com/pinello/"
   schema={schema}
   ogImage={heroImage}
