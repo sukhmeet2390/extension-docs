@@ -2,9 +2,27 @@
 import Base from '../../layouts/Base.astro';
 import WhatIsBlock from '../../components/WhatIsBlock.astro';
 import RelatedContentBlock from '../../components/RelatedContentBlock.astro';
+import AtGlance from '../../components/AtGlance.astro';
+import FaqItem from '../../components/FaqItem.astro';
+import ResponsiveInstallCta from '../../components/ResponsiveInstallCta.astro';
 
 const cwsLink = 'https://chromewebstore.google.com/detail/privacy-blur-for-whatsapp/ljenfgnidmhmjimiihhfobncapegfbal';
 const heroImage = '/assets/screenshots/privacy-blur-whatsapp/hero.png';
+const facts = [
+  { label: 'What it hides', value: 'Messages, contact names, chat-list names, chat previews, profile photos, the compose box, images and videos, and About/Status in WhatsApp Web.' },
+  { label: 'What it does not hide', value: 'Desktop or mobile apps, system notifications, or content revealed while hovered. It is not encryption or protection from someone who can access the account.' },
+  { label: 'Where it works', value: 'The browser version at web.whatsapp.com in Chrome. It does not run in the WhatsApp desktop or mobile apps.' },
+  { label: 'Price', value: 'Free to install. Optional Pro is $5 one time for lifetime access after a 7-day trial.' },
+  { label: 'Free vs Pro', value: 'Free includes 8 blur zones, hover reveal, and saved core settings after reload. Pro adds keyboard shortcuts, keyword rules, and sender rules.' },
+  { label: 'Last checked', value: '28 December 2026' },
+];
+const faqs = [
+  { question: 'Does Privacy Blur for WhatsApp work in the phone or desktop app?', answer: 'No. It works only in WhatsApp Web at web.whatsapp.com in Chrome. It cannot change the WhatsApp desktop or mobile apps, and it does not control system notifications.' },
+  { question: 'Can viewers see a message when I hover to reveal it?', answer: 'Yes. Hovering reveals the real content in the page. Anyone watching your shared window, stream, or recording can also see it while it is revealed.' },
+  { question: 'Do free settings survive a page reload?', answer: 'Yes, in the current 1.0.14 release. Free global, hover, and core blur-zone settings persist after a reload; existing choices from the older format are saved after you toggle them once.' },
+  { question: 'What is free, and what costs $5?', answer: 'The 8 core blur zones, global toggle, hover reveal, and saved core settings are free. The optional $5 lifetime Pro upgrade adds keyboard shortcuts, keyword rules, and sender rules after a 7-day trial.' },
+  { question: 'Does the blur protect content from someone with account access?', answer: 'No. The extension adds visual blur in Chrome; it does not encrypt chats, change account permissions, or stop someone who can access the WhatsApp account or turn off the extension.' },
+];
 
 const schema = {
   "@context": "https://schema.org",
@@ -25,20 +43,18 @@ const schema = {
     },
     {
       "@type": "FAQPage",
-      "mainEntity": [
-        { "@type": "Question", "name": "Is Privacy Blur for WhatsApp free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Core blur zones and hover-to-reveal are free forever. In version 1.0.13, saving core blur selections requires Pro. In version 1.0.14 and later, free users can save them across page reloads. Pro adds keyboard shortcuts, keyword rules, and sender rules for $5 one-time (lifetime)." }},
-        { "@type": "Question", "name": "Does it send my chats to a server?", "acceptedAnswer": { "@type": "Answer", "text": "No WhatsApp chat content, contact names, or media are sent to Amrita Labs. Blur logic runs locally in your browser. Anonymous product analytics and billing events are covered in the privacy policy." }},
-        { "@type": "Question", "name": "Does it work in group chats and DMs?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It works on WhatsApp Web across direct messages, group chats, the chat sidebar, previews, and shared media." }},
-        { "@type": "Question", "name": "Can I blur the chat list before I start sharing?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. You can independently blur chat list names, preview text, profile photos, the active conversation, compose box, media, and status text." }},
-        { "@type": "Question", "name": "Does it work in the WhatsApp desktop app?", "acceptedAnswer": { "@type": "Answer", "text": "Privacy Blur works on WhatsApp Web at web.whatsapp.com in Chrome. The desktop app does not support Chrome extensions." }}
-      ]
+      "mainEntity": faqs.map(({ question, answer }) => ({
+        "@type": "Question",
+        "name": question,
+        "acceptedAnswer": { "@type": "Answer", "text": answer },
+      }))
     }
   ]
 };
 ---
 
 <Base
-  title="Privacy Blur for WhatsApp — Hide Chats During Screen Sharing"
+  title="Blur WhatsApp Messages During Screen Sharing"
   description="Chrome extension that blurs private WhatsApp messages, contact names, previews, and media during screen sharing or recordings. Hover to reveal temporarily."
   canonical="https://amrita-labs.com/privacy-blur-whatsapp/"
   schema={schema}
@@ -60,11 +76,13 @@ const schema = {
         <p class="text-lg text-gray-400 mt-6 leading-relaxed">
           Privacy Blur for WhatsApp hides sensitive chats, names, previews, and media on WhatsApp Web during screen sharing, recordings, and live demos. Hover to reveal content temporarily.
         </p>
-        <div class="flex flex-wrap gap-3 mt-8">
-          <a href={cwsLink} class="inline-flex items-center gap-2 bg-[#25D366] text-[#08120d] px-6 py-3 rounded-full font-semibold text-sm hover:bg-[#48db7d] transition-colors shadow-lg shadow-[#25D366]/25">
-            View on Chrome Web Store
-          </a>
-        </div>
+        <ResponsiveInstallCta
+          href={cwsLink}
+          shareUrl="https://amrita-labs.com/privacy-blur-whatsapp/"
+          label="View on Chrome Web Store"
+          desktopClass="inline-flex items-center gap-2 bg-[#25D366] text-[#08120d] px-6 py-3 rounded-full font-semibold text-sm hover:bg-[#48db7d] transition-colors shadow-lg shadow-[#25D366]/25"
+          wrapperClass="mt-8"
+        />
         <p class="text-xs text-gray-400 mt-3">Free forever · Pro from $5 lifetime · 7-day trial</p>
       </div>
     </div>
@@ -75,6 +93,8 @@ const schema = {
       <img src={heroImage} alt="Privacy Blur for WhatsApp hiding chats during screen sharing" class="w-full h-auto" loading="lazy" />
     </div>
   </section>
+
+  <AtGlance rows={facts} />
 
   <section class="max-w-6xl mx-auto px-6 pb-20">
     <h2 class="text-xs font-semibold text-gray-400 uppercase tracking-widest mb-8">How it works</h2>
@@ -138,11 +158,7 @@ const schema = {
     <div class="max-w-6xl mx-auto px-6 py-20">
       <h2 class="text-xs font-semibold text-gray-400 uppercase tracking-widest mb-8">Frequently asked questions</h2>
       <div class="max-w-2xl">
-        <details class="group border-b border-white/5 last:border-0"><summary class="flex items-center justify-between py-4 cursor-pointer text-white font-medium hover:text-[#25D366] transition-colors"><span>Is Privacy Blur for WhatsApp free?</span><svg class="w-5 h-5 text-gray-500 group-open:rotate-180 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg></summary><div class="pb-4 text-gray-400 leading-relaxed text-sm">Yes. Core blur zones and hover-to-reveal are free forever. In version 1.0.13, saving core blur selections requires Pro. In version 1.0.14 and later, free users can save them across page reloads. Pro adds keyboard shortcuts, keyword rules, and sender rules for $5 one-time (lifetime).</div></details>
-        <details class="group border-b border-white/5 last:border-0"><summary class="flex items-center justify-between py-4 cursor-pointer text-white font-medium hover:text-[#25D366] transition-colors"><span>Does it send my chats to a server?</span><svg class="w-5 h-5 text-gray-500 group-open:rotate-180 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg></summary><div class="pb-4 text-gray-400 leading-relaxed text-sm">No WhatsApp chat content, contact names, or media are sent to Amrita Labs. Blur logic runs locally in your browser. Anonymous product analytics and billing events are covered in the privacy policy.</div></details>
-        <details class="group border-b border-white/5 last:border-0"><summary class="flex items-center justify-between py-4 cursor-pointer text-white font-medium hover:text-[#25D366] transition-colors"><span>Does it work in group chats and DMs?</span><svg class="w-5 h-5 text-gray-500 group-open:rotate-180 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg></summary><div class="pb-4 text-gray-400 leading-relaxed text-sm">Yes. It works on WhatsApp Web across direct messages, group chats, the chat sidebar, previews, and shared media.</div></details>
-        <details class="group border-b border-white/5 last:border-0"><summary class="flex items-center justify-between py-4 cursor-pointer text-white font-medium hover:text-[#25D366] transition-colors"><span>Can I blur the chat list before I start sharing?</span><svg class="w-5 h-5 text-gray-500 group-open:rotate-180 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg></summary><div class="pb-4 text-gray-400 leading-relaxed text-sm">Yes. You can independently blur chat list names, preview text, profile photos, the active conversation, compose box, media, and status text.</div></details>
-        <details class="group border-b border-white/5 last:border-0"><summary class="flex items-center justify-between py-4 cursor-pointer text-white font-medium hover:text-[#25D366] transition-colors"><span>Does it work in the WhatsApp desktop app?</span><svg class="w-5 h-5 text-gray-500 group-open:rotate-180 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg></summary><div class="pb-4 text-gray-400 leading-relaxed text-sm">Privacy Blur works on WhatsApp Web at web.whatsapp.com in Chrome. The desktop app does not support Chrome extensions.</div></details>
+        {faqs.map(({ question, answer }) => <FaqItem question={question} answer={answer} />)}
       </div>
     </div>
   </section>
@@ -151,9 +167,13 @@ const schema = {
     <div class="max-w-6xl mx-auto px-6 py-16 text-center">
       <h2 class="text-2xl sm:text-3xl font-bold text-white">Screen share without second-guessing.</h2>
       <p class="text-gray-400 mt-3 text-lg">Blur fast. Share calmly. Keep private chats private.</p>
-      <a href={cwsLink} class="inline-flex items-center gap-2 bg-[#25D366] text-[#08120d] px-8 py-3 rounded-full font-semibold text-sm mt-8 hover:bg-[#48db7d] transition-colors shadow-lg shadow-[#25D366]/25">
-        View on Chrome Web Store
-      </a>
+      <ResponsiveInstallCta
+        href={cwsLink}
+        shareUrl="https://amrita-labs.com/privacy-blur-whatsapp/"
+        label="View on Chrome Web Store"
+        desktopClass="inline-flex items-center gap-2 bg-[#25D366] text-[#08120d] px-8 py-3 rounded-full font-semibold text-sm hover:bg-[#48db7d] transition-colors shadow-lg shadow-[#25D366]/25"
+        wrapperClass="mt-8"
+      />
     </div>
   </section>
 

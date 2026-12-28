@@ -2,10 +2,28 @@
 import Base from '../../layouts/Base.astro';
 import WhatIsBlock from '../../components/WhatIsBlock.astro';
 import RelatedContentBlock from '../../components/RelatedContentBlock.astro';
+import AtGlance from '../../components/AtGlance.astro';
+import FaqItem from '../../components/FaqItem.astro';
+import ResponsiveInstallCta from '../../components/ResponsiveInstallCta.astro';
 
 const cwsLink = 'https://chromewebstore.google.com/detail/privacy-blur-for-discord/jjgfgplekjnhopfgmhgdogodmbkkcgnb';
 const heroImage = '/assets/screenshots/privacy-blur-discord/hero.png';
 const iconPath = '/assets/icons/privacy-blur-discord.png';
+const facts = [
+  { label: 'What it hides', value: 'Messages, usernames, channel and DM lists, activity status, avatars, the compose box, images and videos, and the member list in Discord Web.' },
+  { label: 'What it does not hide', value: 'Desktop or mobile apps, system notifications, or content revealed while hovered. It is not encryption or protection from someone who can access the account.' },
+  { label: 'Where it works', value: 'Discord in the browser at discord.com in Chrome. It does not run in the Discord desktop or mobile apps.' },
+  { label: 'Price', value: 'Free to install. Optional Pro is $5 one time for lifetime access after a 7-day trial.' },
+  { label: 'Free vs Pro', value: 'Free includes the 8 core blur zones and hover reveal. Pro adds reload persistence, keyboard shortcuts, keyword rules, and sender rules.' },
+  { label: 'Last checked', value: '28 December 2026' },
+];
+const faqs = [
+  { question: 'Does Privacy Blur for Discord work in the phone or desktop app?', answer: 'No. It works only on Discord in Chrome at discord.com. It cannot change the Discord desktop or mobile apps, and it does not control system notifications.' },
+  { question: 'Can viewers see content when I hover to reveal it?', answer: 'Yes. Hovering reveals the real content in Discord. Anyone watching your shared window, stream, or recording can also see it while it is revealed.' },
+  { question: 'Do free blur settings persist after a reload?', answer: 'No, in the current 1.0.13 live version. Free settings remain in memory for the page session and reset when Discord reloads. Reload persistence is part of Pro.' },
+  { question: 'What is free, and what is included in the $5 Pro upgrade?', answer: 'The 8 core blur zones and hover reveal are free. Pro is a $5 one-time lifetime upgrade after a 7-day trial and adds reload persistence, keyboard shortcuts, keyword rules, and sender rules.' },
+  { question: 'Does blur protect a Discord account from someone with access?', answer: 'No. The extension adds visual blur in Chrome; it does not encrypt messages, change account permissions, or stop someone who can access the account or turn off the extension.' },
+];
 
 const schema = {
   "@context": "https://schema.org",
@@ -28,13 +46,11 @@ const schema = {
     },
     {
       "@type": "FAQPage",
-      "mainEntity": [
-        { "@type": "Question", "name": "How much does Privacy Blur for Discord cost?", "acceptedAnswer": { "@type": "Answer", "text": "You can install it free and use the core blur zones right away. Pro costs $5 one-time for lifetime access — no subscription." }},
-        { "@type": "Question", "name": "Does it send Discord messages to a server?", "acceptedAnswer": { "@type": "Answer", "text": "No Discord message content, usernames, media, or member names are sent to Amrita Labs. Blur logic runs locally in your browser. Anonymous product analytics and billing events are covered in the privacy policy." }},
-        { "@type": "Question", "name": "Who is Privacy Blur for Discord built for?", "acceptedAnswer": { "@type": "Answer", "text": "It is built for gamers, streamers, content creators, and team collaborators who share Discord during calls, live demos, coaching, or recordings." }},
-        { "@type": "Question", "name": "Can I blur the channel list and member list before I go live?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. You can independently blur messages, usernames, the channel and DM list, activity status, avatars, compose box, images and videos, and the member list before you start sharing." }},
-        { "@type": "Question", "name": "Does it work in the Discord desktop app?", "acceptedAnswer": { "@type": "Answer", "text": "Privacy Blur works on Discord in Chrome at discord.com. The desktop app does not support Chrome extensions." }}
-      ]
+      "mainEntity": faqs.map(({ question, answer }) => ({
+        "@type": "Question",
+        "name": question,
+        "acceptedAnswer": { "@type": "Answer", "text": answer },
+      }))
     }
   ]
 };
@@ -66,11 +82,13 @@ const schema = {
         <p class="text-lg text-gray-400 mt-6 leading-relaxed">
           Privacy Blur for Discord helps gamers, streamers, content creators, and team collaborators hide DMs, usernames, channels, and media before they share a screen, record a tutorial, or jump into a live call.
         </p>
-        <div class="flex flex-wrap gap-3 mt-8">
-          <a href={cwsLink} class="inline-flex items-center gap-2 bg-[#5865F2] text-white px-6 py-3 rounded-full font-semibold text-sm hover:bg-[#6d78f5] transition-colors shadow-lg shadow-[#5865F2]/25">
-            View on Chrome Web Store
-          </a>
-        </div>
+        <ResponsiveInstallCta
+          href={cwsLink}
+          shareUrl="https://amrita-labs.com/privacy-blur-discord/"
+          label="View on Chrome Web Store"
+          desktopClass="inline-flex items-center gap-2 bg-[#5865F2] text-white px-6 py-3 rounded-full font-semibold text-sm hover:bg-[#6d78f5] transition-colors shadow-lg shadow-[#5865F2]/25"
+          wrapperClass="mt-8"
+        />
         <p class="text-xs text-gray-400 mt-3">Free install · Pro is $5 lifetime · One-time payment, no subscription</p>
       </div>
     </div>
@@ -81,6 +99,8 @@ const schema = {
       <img src={heroImage} alt="Privacy Blur for Discord hiding messages and usernames during screen sharing" class="w-full h-auto" loading="lazy" />
     </div>
   </section>
+
+  <AtGlance rows={facts} />
 
   <section class="max-w-6xl mx-auto px-6 pb-20">
     <h2 class="text-xs font-semibold text-gray-400 uppercase tracking-widest mb-8">How it works</h2>
@@ -144,11 +164,7 @@ const schema = {
     <div class="max-w-6xl mx-auto px-6 py-20">
       <h2 class="text-xs font-semibold text-gray-400 uppercase tracking-widest mb-8">Frequently asked questions</h2>
       <div class="max-w-2xl">
-        <details class="group border-b border-white/5 last:border-0"><summary class="flex items-center justify-between py-4 cursor-pointer text-white font-medium hover:text-[#8ea1ff] transition-colors"><span>How much does Privacy Blur for Discord cost?</span><svg class="w-5 h-5 text-gray-500 group-open:rotate-180 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg></summary><div class="pb-4 text-gray-400 leading-relaxed text-sm">You can install it free and start blurring right away. Pro is a $5 one-time purchase for lifetime access — no subscription, no recurring surprise.</div></details>
-        <details class="group border-b border-white/5 last:border-0"><summary class="flex items-center justify-between py-4 cursor-pointer text-white font-medium hover:text-[#8ea1ff] transition-colors"><span>Does it send Discord messages to a server?</span><svg class="w-5 h-5 text-gray-500 group-open:rotate-180 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg></summary><div class="pb-4 text-gray-400 leading-relaxed text-sm">No Discord message content, usernames, media, or member names are sent to Amrita Labs. Blur logic runs locally in your browser. Anonymous product analytics and billing events are covered in the privacy policy.</div></details>
-        <details class="group border-b border-white/5 last:border-0"><summary class="flex items-center justify-between py-4 cursor-pointer text-white font-medium hover:text-[#8ea1ff] transition-colors"><span>Who is this built for?</span><svg class="w-5 h-5 text-gray-500 group-open:rotate-180 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg></summary><div class="pb-4 text-gray-400 leading-relaxed text-sm">Gamers, streamers, content creators, moderators, coaches, and team collaborators use it to keep DMs, private servers, and internal channels hidden during live sharing.</div></details>
-        <details class="group border-b border-white/5 last:border-0"><summary class="flex items-center justify-between py-4 cursor-pointer text-white font-medium hover:text-[#8ea1ff] transition-colors"><span>Can I blur the channel list and member list before I start sharing?</span><svg class="w-5 h-5 text-gray-500 group-open:rotate-180 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg></summary><div class="pb-4 text-gray-400 leading-relaxed text-sm">Yes. You can independently blur messages, usernames, the channel and DM list, activity status, avatars, compose box, images and videos, and the member list before you go live.</div></details>
-        <details class="group border-b border-white/5 last:border-0"><summary class="flex items-center justify-between py-4 cursor-pointer text-white font-medium hover:text-[#8ea1ff] transition-colors"><span>Does it work in the Discord desktop app?</span><svg class="w-5 h-5 text-gray-500 group-open:rotate-180 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg></summary><div class="pb-4 text-gray-400 leading-relaxed text-sm">Privacy Blur works on Discord in Chrome at <code>discord.com</code>. The desktop app does not support Chrome extensions.</div></details>
+        {faqs.map(({ question, answer }) => <FaqItem question={question} answer={answer} />)}
       </div>
     </div>
   </section>
@@ -157,9 +173,13 @@ const schema = {
     <div class="max-w-6xl mx-auto px-6 py-16 text-center">
       <h2 class="text-2xl sm:text-3xl font-bold text-white">Share Discord with confidence.</h2>
       <p class="text-gray-400 mt-3 text-lg">Blur fast. Stream calmly. Keep private servers and DMs private.</p>
-      <a href={cwsLink} class="inline-flex items-center gap-2 bg-[#5865F2] text-white px-8 py-3 rounded-full font-semibold text-sm mt-8 hover:bg-[#6d78f5] transition-colors shadow-lg shadow-[#5865F2]/25">
-        View on Chrome Web Store
-      </a>
+      <ResponsiveInstallCta
+        href={cwsLink}
+        shareUrl="https://amrita-labs.com/privacy-blur-discord/"
+        label="View on Chrome Web Store"
+        desktopClass="inline-flex items-center gap-2 bg-[#5865F2] text-white px-8 py-3 rounded-full font-semibold text-sm hover:bg-[#6d78f5] transition-colors shadow-lg shadow-[#5865F2]/25"
+        wrapperClass="mt-8"
+      />
     </div>
   </section>
 

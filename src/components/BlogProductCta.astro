@@ -1,5 +1,6 @@
 ---
 import { findProduct } from '../data/products';
+import ResponsiveInstallCta from './ResponsiveInstallCta.astro';
 
 interface Props {
   productSlugs?: string[];
@@ -12,6 +13,7 @@ const product = productSlugs.length > 0 ? findProduct(productSlugs[0]) : undefin
 const ctaUrl = product
   ? `/${product.slug}/?utm_source=amrita-labs&utm_medium=owned-content&utm_campaign=${product.slug}_blog&utm_content=${postSlug ? `${postSlug}-cta` : 'blog-cta'}`
   : undefined;
+const shareUrl = ctaUrl ? `https://amrita-labs.com${ctaUrl}` : undefined;
 ---
 
 {product && ctaUrl && (
@@ -21,11 +23,21 @@ const ctaUrl = product
       <h2 class="mt-2 text-2xl font-bold tracking-tight">{product.name}</h2>
       <p class="mt-2 text-sm leading-relaxed text-gray-300">{product.tagline}.</p>
     </div>
-    <a
-      href={ctaUrl}
-      class="mt-5 inline-flex shrink-0 items-center justify-center rounded-lg bg-brand-500 px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-brand-400 sm:mt-0"
-    >
-      {product.category === 'chrome' ? 'Try free on Chrome' : 'Explore the app'}
-    </a>
+    {product.category === 'chrome' && shareUrl ? (
+      <ResponsiveInstallCta
+        href={ctaUrl}
+        shareUrl={shareUrl}
+        label="Try free on Chrome"
+        desktopClass="mt-5 shrink-0 items-center justify-center rounded-lg bg-brand-500 px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-brand-400 sm:mt-0"
+        wrapperClass="mt-5 sm:mt-0"
+      />
+    ) : (
+      <a
+        href={ctaUrl}
+        class="mt-5 inline-flex shrink-0 items-center justify-center rounded-lg bg-brand-500 px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-brand-400 sm:mt-0"
+      >
+        Explore the app
+      </a>
+    )}
   </aside>
 )}
