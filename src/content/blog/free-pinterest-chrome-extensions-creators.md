@@ -9,7 +9,7 @@ relatedProducts: ['pinello']
 relatedPosts: ['10-pinterest-pin-scoring-vs-analytics', '05-choose-right-pinterest-board', '07-pinterest-image-quality-checklist']
 faq:
   - question: "What is the best Pinterest Chrome extension for creators?"
-    answer: "It depends on the job. Pinello fits pre-publish Pin review, Save to Pinterest fits collecting ideas, Tailwind fits scheduling, PinRadar fits researching visible Pin data, and Keywords Everywhere fits keyword research."
+    answer: "It depends on the job. Pinello fits hiding ads and Pin stats, Save to Pinterest fits collecting ideas, Tailwind fits scheduling, PinRadar fits researching visible Pin data, and Keywords Everywhere fits keyword research."
   - question: "Are all five Pinterest Chrome extensions completely free?"
     answer: "No. Some have free access or free account features, while others require paid plans or paid data access. Check each product's current terms before you install; this roundup compares the job each tool solves rather than promising identical free access."
   - question: "Can I use more than one Pinterest extension?"
@@ -18,13 +18,13 @@ faq:
     answer: "No. They can reduce repetitive work and help you review content before publishing, but they cannot guarantee impressions, saves, clicks, ranking, or revenue."
 ---
 
-**Choose a Pinterest Chrome extension by the next action you need to take.** Use **Pinello** before publishing a draft, **Save to Pinterest** to collect ideas from other websites, **Tailwind** to create or schedule Pins, **PinRadar** to inspect visible Pin data, and **Keywords Everywhere** to research keyword context.
+**Choose a Pinterest Chrome extension by the next action you need to take.** Use **Pinello** to hide ads on Pinterest for free and check Pin stats, **Save to Pinterest** to collect ideas from other websites, **Tailwind** to create or schedule Pins, **PinRadar** to inspect visible Pin data, and **Keywords Everywhere** to research keyword context.
 
 *Full disclosure: this roundup is published by Amrita Labs, the team behind Pinello. Each tool is evaluated by the job it solves; check current plans, permissions, and privacy terms before installing.*
 
 The useful question is not which extension has the longest feature list. It is where your workflow slows down or leaves you guessing:
 
-- **Preparing a Pin to publish?** Start with Pinello.
+- **Tired of ads in your Pinterest feed, or want to see Pin stats?** Start with Pinello. It's free and needs no account.
 - **Collecting images and ideas?** Start with Save to Pinterest.
 - **Planning and scheduling a batch?** Start with Tailwind.
 - **Researching what a visible Pin contains?** Start with PinRadar.
@@ -34,7 +34,7 @@ The useful question is not which extension has the longest feature list. It is w
 
 | Extension | Best for | Current access | Main limitation |
 |---|---|---|---|
-| **Pinello** | Reviewing a draft before publishing | Free tier; Pro adds feed controls, more AI actions, and export | A pre-publish review aid, not a performance forecast |
+| **Pinello** | Hiding ads on Pinterest, plus Pin stats and an optional Pin score | Free, no account needed; Pro adds Hide AI pins, more AI actions, and export | Desktop Chrome only; hides the promoted and sponsored Pins it detects; scores are not a performance forecast |
 | **Tailwind** | Creating and scheduling Pins from other websites | One-time free trial with 10 scheduled Pins and limited SmartPin, Ghostwriter, keyword, and Turbo actions; paid plans continue | Scheduling is its main job, not Pin quality review |
 | **Save to Pinterest** | Saving and organizing ideas from the web | Official free browser extension with a Pinterest account | Captures content; it does not review a draft |
 | **PinRadar** | Inspecting visible Pin stats and, with Pro, exporting research | Free stats overlay and local vault; the Store listing and plan page conflict on the vault cap, so check current terms; Pro unlocks CSV export | Visible research data is not your own Pinterest Analytics |
@@ -42,17 +42,18 @@ The useful question is not which extension has the longest feature list. It is w
 
 ![Five Pinterest Chrome extensions compared for Pin review, saving, scheduling, analytics, and keyword research](/assets/blog/pinterest-chrome-extensions-hero.png)
 
-## 1. Pinello — Pre-publish Pin review
+## 1. Pinello — Free ad hiding, Pin stats and optional scoring
 
-Pinello is the most direct option when the problem is a draft that still needs a check. It shows a Feed Score while you browse, a fuller Pin Detail Score when you open a Pin, and Pin Doctor alongside Pinterest's Create Pin form. The pre-publish checks cover image, title, description, topics, and board match.
+Pinello is a free Chrome extension that hides ads on Pinterest. No account is needed. It hides the promoted and sponsored Pins it detects, in desktop Chrome, on Pinterest only. Pinterest has no setting to turn ads off, so this is the extension to try if ads are what bother you.
 
-The current free tier includes Feed Score, Pin Detail Score and stats, 20 Pin Doctor checks per month, 5 AI actions per month, and the Hide Ads control. Structural checks run locally. Copy suggestions and Board Match run only when you request them; Pinello does not type into Pinterest for you.
+Next comes Pin stats: open a Pin and Pinello shows the saves, engagement per day and other numbers Pinterest exposes. Scoring is optional and off until you turn it on. When it's on, Feed Score badges appear on Pin cards while you browse, and Pin Doctor sits beside Pinterest's Create Pin form to review image, title, description, topics and board match before you publish.
 
-**Best for:** bloggers, Etsy sellers, and visual-content creators who want one last review of the image and copy before publishing.
+The free tier includes Hide ads, Pin stats, Feed Score, 20 Pin Doctor checks per month and 5 AI actions per month. Structural checks run locally. Copy suggestions and Board Match run only when you request them; Pinello does not type into Pinterest for you.
+**Best for:** anyone who wants ads hidden for free, and bloggers, Etsy sellers and visual-content creators who also want to review a draft before publishing.
 
-**Keep in mind:** Pinello reviews the draft information available to it. It does not guarantee future saves, clicks, reach, or ranking.
+**Keep in mind:** Pinello doesn't hide every ad, and it doesn't work in the Pinterest app. It reviews the draft information available to it. It does not guarantee future saves, clicks, reach, or ranking.
 
-[Review your next Pin with Pinello](https://amrita-labs.com/pinello/?utm_source=amrita-labs&utm_medium=owned-content&utm_campaign=pinello_blog&utm_content=free-pinterest-chrome-extensions-creators)
+[Hide Pinterest ads for free with Pinello](https://amrita-labs.com/pinello/?utm_source=amrita-labs&utm_medium=owned-content&utm_campaign=pinello_blog&utm_content=free-pinterest-chrome-extensions-creators)
 
 ## 2. Tailwind — Scheduled Pinterest publishing
 
@@ -104,7 +105,7 @@ Use those signals to understand the language people use, then write naturally fo
 
 ## Which combination should you choose?
 
-- **Reviewing a draft:** Start with Pinello.
+- **Hiding ads, or reviewing a draft:** Start with Pinello.
 - **Saving references:** Use Save to Pinterest.
 - **Creating and scheduling a batch:** Use Tailwind.
 - **Studying visible Pin data:** Use PinRadar, then verify your own performance in Pinterest Analytics.
@@ -116,7 +117,7 @@ Tools solve different steps. Installing all five at once is not automatically be
 
 ### What is the best Pinterest Chrome extension for creators?
 
-It depends on the job. Pinello fits pre-publish Pin review, Save to Pinterest fits collecting ideas, Tailwind fits creating and scheduling, PinRadar fits researching visible Pin data, and Keywords Everywhere fits keyword research.
+It depends on the job. Pinello fits hiding ads and Pin stats, Save to Pinterest fits collecting ideas, Tailwind fits creating and scheduling, PinRadar fits researching visible Pin data, and Keywords Everywhere fits keyword research.
 
 ### Are all five Pinterest Chrome extensions completely free?
 
@@ -132,6 +133,6 @@ No. They can reduce repetitive work and help you review content before publishin
 
 ## Start with the part of the workflow you can control
 
-Before looking for another extension, identify whether your problem is image quality, copy, board fit, scheduling, saving, or research. Pinello is a useful starting point when the goal is to review a Pinterest draft before it leaves the editor.
+Before looking for another extension, identify whether your problem is image quality, copy, board fit, scheduling, saving, or research. Pinello is a useful starting point when ads are the problem, or when you want to review a Pinterest draft before it leaves the editor.
 
 [Get Pinello on Chrome](https://amrita-labs.com/pinello/?utm_source=amrita-labs&utm_medium=owned-content&utm_campaign=pinello_blog&utm_content=free-pinterest-chrome-extensions-creators)
