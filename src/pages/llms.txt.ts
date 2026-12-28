@@ -18,9 +18,9 @@ const CHROME_EXTENSIONS = [
     slug: 'pinello',
     name: 'Pinello',
     description:
-      'Chrome extension that helps Pinterest creators prepare stronger Pins before publishing. Feed Score on Pin cards, Pin Detail Score inside the closeup, and a Pin Doctor pre-publish check with Board Match and copy-only AI suggestions inside Create Pin.',
+      'Free Chrome extension that hides ads on Pinterest (the promoted and sponsored Pins it detects), no account needed. Optional extras: Pin scores on Pin cards, Pin stats, and a Pin Doctor pre-publish check inside Create Pin.',
     cwsUrl: 'https://chromewebstore.google.com/detail/pinello-%E2%80%94-pinterest-pin-s/kmelegdnljikegoemigfgnpcbllmkije',
-    cwsBlurb: 'Prepare stronger Pinterest Pins before you publish.',
+    cwsBlurb: 'Hide ads on Pinterest for free. No account needed.',
     hasPrivacy: true,
     hasTerms: true,
   },
