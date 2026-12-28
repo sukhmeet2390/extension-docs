@@ -4132,196 +4132,178 @@ Most cold email mistakes are preventable. You do not need a giant deliverability
 
 ---
 
-*This article is by the team at Amrita Labs. We build tools for people who send important emails.*</content:encoded></item><item><title>Best Screen Privacy Chrome Extension — 5 Options for Screen Sharing (2026)</title><link>https://amrita-labs.com/blog/best-chrome-extensions-screen-sharing-privacy/</link><guid isPermaLink="true">https://amrita-labs.com/blog/best-chrome-extensions-screen-sharing-privacy/</guid><description>Best Chrome extensions for screen privacy and screen sharing — hide Slack, Discord, Teams, WhatsApp Web, or any tab before you present. Free options included.</description><pubDate>Mon, 20 Jul 2026 00:00:00 GMT</pubDate><content:encoded>**The best screen privacy Chrome extension depends on where your risk actually is.** If you screen share Slack, Discord, Microsoft Teams, or WhatsApp Web often, a platform-specific blur extension is faster and more precise than a generic one. For everything else — CRMs, dashboards, admin panels — a general-purpose page blur extension is the right pick. This guide compares 5 options head to head.
+*This article is by the team at Amrita Labs. We build tools for people who send important emails.*</content:encoded></item><item><title>Best Screen Privacy Chrome Extension — 7 Options for Screen Sharing (2026)</title><link>https://amrita-labs.com/blog/best-chrome-extensions-screen-sharing-privacy/</link><guid isPermaLink="true">https://amrita-labs.com/blog/best-chrome-extensions-screen-sharing-privacy/</guid><description>Best Chrome extensions for screen privacy and screen sharing — hide Slack, Discord, Teams, WhatsApp Web, or any tab before you present. Free options included. Prices checked 28 Dec 2026.</description><pubDate>Mon, 20 Jul 2026 00:00:00 GMT</pubDate><content:encoded>**The best screen privacy Chrome extension depends on where your risk actually is.** If you screen share one chat app often, such as Slack, Discord, Microsoft Teams or WhatsApp Web, an extension built for that app is faster and more precise than a generic one. For everything else, such as CRMs, dashboards and admin panels, a general page blur extension fits better. This guide compares 7 options, with prices and store details checked on 28 December 2026.
 
-A **screen privacy Chrome extension** is a browser add-on that hides sensitive content on a web page before or during a screen share, screen recording, or live session. Options range from Slack-specific tools like [Privacy Blur for Slack](https://amrita-labs.com/privacy-blur-slack/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-slack_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy) to generic blur extensions that work on any website.
+A **screen privacy Chrome extension** is a browser add-on that hides sensitive content on a web page before or during a screen share, screen recording, or live session. Options range from tools built for one app to generic blur extensions that work on any website.
 
-Accidentally sharing the wrong thing on a call is one of those mistakes that feels small for one second and huge the next. Maybe it is a Slack DM, a private channel name, a salary note, a customer account balance, or an internal tab you forgot was still open. The more remote work becomes normal, the more this happens to managers, sales teams, recruiters, customer success reps, founders, and anyone else who lives in browser tabs all day.
+## Which one do you need?
 
-That is why screen-sharing privacy extensions are so useful. They let you hide sensitive information before the meeting starts instead of relying on last-second tab juggling. Some are built for a specific app. Others work on almost any website. The best one for you depends on where your privacy risk actually shows up.
+- **You share one app, such as Discord, WhatsApp Web, Slack or Teams.** Use an extension built for that app. Ours are [Privacy Blur for Slack](https://amrita-labs.com/privacy-blur-slack/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-slack_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy), [Discord](https://amrita-labs.com/privacy-blur-discord/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-discord_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy), [Microsoft Teams](https://amrita-labs.com/privacy-blur-teams/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-teams_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy) and [WhatsApp Web](https://amrita-labs.com/privacy-blur-whatsapp/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-whatsapp_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy). Disclosure: we make these. They only work on each app&apos;s web version in Chrome.
+- **You need to hide things on any webpage.** Use a general blur tool: [Page Blur](https://chromewebstore.google.com/detail/page-blur-hide-sensitive/mekiecmbbmjhakpahnijnhgbpkiifnop), [Safe Screen Share](https://safescreenshare.com/), [BlurWeb](https://www.blurweb.app/) or [Obscuro](https://github.com/intezer/obscuro). Details below.
+- **You step away from your desk.** Use a tool that hides the whole screen when you&apos;re idle: [Privacy Screen](https://chromewebstore.google.com/detail/privacy-screen-automatic/bdcmimoaamiebegembfipeegejikilha) or [Privacy Display](https://chromewebstore.google.com/detail/privacy-display/aefemcbamgkllcaghegpdnckfiklpmda).
 
-In this guide, I compared the best Chrome extensions for screen sharing privacy for everyday work use, not technical edge cases. If you mostly share Slack, one tool clearly stands out. If you jump between lots of sites, a generic blur tool may fit better.
+Three limits apply to every tool here:
 
-Related Amrita Labs privacy extensions: [Slack](https://amrita-labs.com/privacy-blur-slack/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-slack_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy) · [Discord](https://amrita-labs.com/privacy-blur-discord/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-discord_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy) · [Microsoft Teams](https://amrita-labs.com/privacy-blur-teams/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-teams_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy) · [WhatsApp Web](https://amrita-labs.com/privacy-blur-whatsapp/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-whatsapp_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy).
+- **Blur works only inside the browser.** It doesn&apos;t hide desktop apps, other windows, system notifications or anything outside the Chrome page. If you share your entire screen, those still show. Share a single tab or window where you can.
+- **Hover to reveal is visible to viewers.** Whatever you reveal while your screen is shared or recorded can be seen by the audience and the recording.
+- **None of them stops screenshots or recordings** of what is on your screen, or protects against someone with access to your computer.
+
+Accidentally sharing the wrong thing on a call is one of those mistakes that feels small for one second and huge the next. Maybe it is a DM, a private channel name, a salary note, a customer account balance, or an internal tab you forgot was still open. Hiding sensitive information before the meeting starts beats last-second tab juggling.
 
 ## What is a screen privacy Chrome extension?
 
-A screen privacy extension is a browser tool that blurs, hides, or masks parts of a webpage so private information does not appear during a screen share, meeting, or recording. Modern options work per-app (Slack, Discord, Teams, WhatsApp Web) or across any website. The best ones combine hover-to-reveal, keyboard shortcuts, and persistent rules so you can present with confidence without disabling access to your own tools.
+A screen privacy extension is a browser tool that blurs, hides, or masks parts of a webpage so private information does not appear during a screen share, meeting, or recording. Some work per-app (Slack, Discord, Teams, WhatsApp Web), some across any website, and some cover the whole page when you walk away. Look for hover-to-reveal, a quick toggle, and saved rules so you can present with confidence without disabling access to your own tools.
 
 ## How to add a privacy screen for Chrome (quick setup)
 
-1. **Choose the extension that matches your risk** — Slack-heavy workflow: pick a Slack-specific blur tool. Mixed workflow: pick a generic page blur. Multi-platform team chat: install one privacy blur per platform (Slack, Discord, Teams, WhatsApp Web).
+1. **Choose the extension that matches your risk.** One app you share often: pick a blur tool built for it. Mixed sites: pick a generic page blur. Stepping away: pick an idle-screen tool.
 2. **Install from the Chrome Web Store** and pin the extension icon to your toolbar.
-3. **Configure blur zones before the call** — messages, channel names, DMs, avatars, media previews.
-4. **Test with a scratch meeting** — start a Google Meet with only yourself to see exactly what viewers would see.
-5. **Use a keyboard shortcut** (like `Alt+Shift+B`) to toggle blur on/off quickly during live meetings.
-
-## Which Chrome extension hides my screen during sharing?
-
-Pick by workflow:
-
-- **Slack only** — [Privacy Blur for Slack](https://amrita-labs.com/privacy-blur-slack/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-slack_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy) (9 blur zones, hover reveal, free forever)
-- **Discord DMs and servers** — [Privacy Blur for Discord](https://amrita-labs.com/privacy-blur-discord/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-discord_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy)
-- **Microsoft Teams meetings and chats** — [Privacy Blur for Teams](https://amrita-labs.com/privacy-blur-teams/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-teams_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy)
-- **WhatsApp Web** — [Privacy Blur for WhatsApp](https://amrita-labs.com/privacy-blur-whatsapp/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-whatsapp_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy)
-- **Any site (CRMs, dashboards, spreadsheets, email)** — a generic page blur extension covered later in this guide
+3. **Configure what to hide before the call.** Messages, channel names, DMs, avatars, media previews, or the elements you select.
+4. **Test with a scratch meeting.** Start a Google Meet with only yourself and share the tab, to see exactly what viewers would see.
+5. **Learn the toggle.** Most tools have a shortcut or a widget button to switch blur on or off quickly during a live meeting.
 
 ## What to look for in a screen-sharing privacy extension
 
-Before you install the first blur tool you see, focus on five practical criteria:
-
-- **App-specific vs. generic** — A Slack-specific tool can feel much faster inside Slack, while a generic tool is better if you present from many different sites.
-- **Ease of use** — In a real meeting, you want one click or one shortcut, not a complicated setup flow.
-- **Hover-to-reveal** — Hover to reveal content temporarily. Anyone viewing your shared screen can see it while it is revealed.
-- **Persistence** — If you share the same tools repeatedly, saved blur rules can save a lot of time.
-- **Price** — Free is great, but paid can still be worth it if you screen share constantly and need repeatable protection.
-
-A good rule of thumb: choose the most specific tool that matches your daily workflow. If most of your screen-sharing mistakes happen in Slack, a generic extension can feel slower than something built exactly for Slack. But if you move between dashboards, spreadsheets, admin panels, and web apps all week, flexibility matters more.
-
----
-
-## 1. Privacy Blur for Slack — Best for Slack-heavy workflows
-
-**[Get Privacy Blur for Slack](https://amrita-labs.com/privacy-blur-slack/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-slack_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy)** — Free forever, Pro $3/month
-
-![Privacy Blur for Slack — messages blurred during screen sharing](/assets/blog/privacy-blur-slack-panel.png)
-
-Privacy Blur for Slack is the strongest pick if your privacy risk is concentrated in Slack. It gives you **9 independent blur zones** — messages, channel names, DMs, avatars, media previews, activity indicators, member list, compose box, and images — so you can hide exactly what would leak without making Slack unusable.
-
-**How it stands out:**
-
-- **Hover-to-reveal** — briefly inspect a blurred message without turning protection off for the room.
-- **Keyboard shortcut** — `Alt+Shift+B` toggles blur instantly before a call.
-- **Client-side only** — no telemetry, no data collection, no message content ever leaves your browser.
-- **Pro features** — persistence across reloads, keyword rules (&quot;salary&quot;, &quot;confidential&quot;), and sender rules for $3/month.
-
-**Best verdict:** If Slack is where sensitive info usually leaks, this is the fastest, cleanest solution. The platform-specific focus means fewer clicks and no accidental over-blur.
-
-**Trade-off:** Works on Slack Web (`app.slack.com`) in Chrome only. Slack desktop app is not supported because Chrome extensions cannot run there.
-
-**Best for:** Managers, recruiters, founders, customer success, and support teams who keep Slack open during live calls.
-
-**Price:** Free forever. Pro $3/month.
-
-Similar sibling extensions are available for [Discord](https://amrita-labs.com/privacy-blur-discord/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-discord_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy), [Microsoft Teams](https://amrita-labs.com/privacy-blur-teams/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-teams_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy), and [WhatsApp Web](https://amrita-labs.com/privacy-blur-whatsapp/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-whatsapp_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy) — same design, different platform.
-
----
-
-## 2. Page Blur — Best free generic option
-
-**[Chrome Web Store](https://chromewebstore.google.com/detail/page-blur-hide-sensitive/mekiecmbbmjhakpahnijnhgbpkiifnop)** — Free
-
-![Page Blur Chrome extension for hiding sensitive info during screen sharing](/assets/blog/page-blur-cws.png)
-
-Page Blur is the best generic option on this list because it covers the core privacy jobs most people need without overcomplicating the experience. You can blur any element on a page, hide tab names, keep blur states persistent, adjust blur intensity, and use keyboard shortcuts. Because it works on any website, it fits people who jump between CRMs, email tools, internal dashboards, and browser tabs all day.
-
-Its flexibility is the main reason to choose it over an app-specific product. If you need to hide a customer name on one page, a balance figure on another, and the tab title itself while sharing your whole screen, Page Blur can handle that.
-
-The trade-off is that it stays manual. It is not optimized around one app, so it does not automatically know what is sensitive. You usually need to select the elements yourself every time, which is fine for planned presentations but adds friction when a meeting starts unexpectedly.
-
-**Best for:** Remote workers who need one free privacy extension across many websites.
-
-**Price:** Free.
-
----
-
-## 3. Safe Screen Share — Best for one-click &quot;hide everything&quot;
-
-**[safescreenshare.com](https://safescreenshare.com/)** — Free
-
-![Safe Screen Share Chrome extension for hiding sensitive info during screen sharing](/assets/blog/safe-screen-share-cws.png)
-
-Safe Screen Share takes a different approach: instead of picking individual elements, it hides everything on the page with one click and lets you reveal individual sections when you need them. It is great for people who want the safest possible default state before every call.
-
-The one-click &quot;hide everything&quot; model is appealing because it removes a decision. You never have to remember what to blur. On the other hand, it requires an extra step to reveal what you want to show, which can feel slow during a fast-moving demo.
-
-**Best for:** Anyone who prefers a maximally safe default.
-
-**Price:** Free.
-
----
-
-## 4. BlurWeb — Best for tutorials and recordings
-
-**[blurweb.app](https://www.blurweb.app/)** — Paid premium after trial/refund window
-
-![BlurWeb Chrome extension for blurring website content](/assets/blog/blur-app.png)
-
-BlurWeb is a strong choice for people who create tutorials, onboarding videos, demos, or livestreams on a repeat basis. It lets you blur any element, draw blur over custom areas, persist blur between sessions, and adjust intensity. That combination makes it useful when you need to clean up the same product walkthrough more than once.
-
-The standout feature is repeatability. If you regularly record the same pages or demo flows, persistent blur saves time because you do not have to rebuild your privacy setup every session. The draw-blur option also helps when what you want to hide is awkwardly placed and does not map neatly to one clickable element.
-
-The main drawback is price and setup complexity. BlurWeb is not the best fit for someone who only occasionally presents in meetings — the manual element selection and configuration take time upfront. It makes more sense when polished recordings or repeat demos are part of your job. Like Page Blur, it is also a general tool, so you still decide manually what to hide before every session.
-
-**Best for:** Trainers, tutorial creators, sales demo teams, and livestreamers.
-
-**Price:** Paid premium after the trial/refund window.
-
----
-
-## 5. Obscuro — Best for developers and security teams
-
-**[GitHub](https://github.com/intezer/obscuro)** — Free, open source
-
-![Obscuro screen privacy tool for developers](/assets/blog/obscuro.png)
-
-Obscuro is a Chrome extension built by Intezer&apos;s security team. It is open source, minimal, and focused on hiding text content quickly during ad-hoc screen shares. Because the source is public on GitHub, security-conscious teams can audit exactly what the extension does before installing it on work machines.
-
-Obscuro&apos;s main strength is transparency. For teams that require every browser extension to pass a source-code review, open source is often the only path forward. The trade-off is that Obscuro is intentionally simple. You will not find persistence, hover-reveal, keyword rules, or platform-specific optimizations here. It is a focused text-blur tool, not a full privacy suite.
-
-**Best for:** Developers, security engineers, and teams that require open-source audits before rolling out extensions internally.
-
-**Price:** Free, open source.
-
----
+- **App-specific or generic.** An app-specific tool is quick inside that app. A generic tool is better if you present from many sites.
+- **Ease of use.** In a real meeting you want one click or one shortcut.
+- **Hover to reveal.** It lets you peek at hidden content, but anyone viewing your shared screen sees it while it is revealed.
+- **Persistence.** If you share the same pages repeatedly, saved blur rules save time. Check whether the free version keeps them after a reload; many don&apos;t.
+- **Price.** Free is great, but paid can be worth it if you share constantly.
 
 ## Comparison table
 
-| Extension | Best for | Price | App-specific? | Hover-reveal? |
+Prices, ratings and versions come from each tool&apos;s Chrome Web Store listing or website, checked 28 December 2026. Ratings are small samples and change often.
+
+| Tool | Best for | Price | Store rating | Hover to reveal |
 |---|---|---|---|---|
-| **[Privacy Blur for Slack](https://amrita-labs.com/privacy-blur-slack/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-slack_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy)** | Slack users who screen share often | Free forever, Pro $3/mo | Yes — Slack Web only | Yes |
-| **[Page Blur](https://chromewebstore.google.com/detail/page-blur-hide-sensitive/mekiecmbbmjhakpahnijnhgbpkiifnop)** | Free privacy across many websites | Free | No | No |
-| **[Safe Screen Share](https://safescreenshare.com/)** | Users who want &quot;hide everything&quot; default | Free | No | Optional reveal |
-| **[BlurWeb](https://www.blurweb.app/)** | Tutorials, recordings, livestreams | Paid premium | No | No |
-| **[Obscuro](https://github.com/intezer/obscuro)** | Developers and security teams | Free, open source | No | No |
+| [Page Blur](https://chromewebstore.google.com/detail/page-blur-hide-sensitive/mekiecmbbmjhakpahnijnhgbpkiifnop) | Manual blur on any site | Free on its listing | 5.0 (2 ratings) | Not listed |
+| [Safe Screen Share](https://safescreenshare.com/) | Auto-hiding emails, cards and keys | Free for manual hiding; $59 once for the full version (7-day free trial) | 4.0 (8 ratings) | Not listed |
+| [BlurWeb](https://www.blurweb.app/) | Tutorials and recordings | Free to install; lifetime licences $67 (Professional) or $127 (Startup) | 4.0 (119 ratings) | Not listed |
+| [Obscuro](https://github.com/intezer/obscuro) | Open-source text blur | Free, open source (MIT) | Not on a store rating | Not listed |
+| [Privacy Screen](https://chromewebstore.google.com/detail/privacy-screen-automatic/bdcmimoaamiebegembfipeegejikilha) | Hiding the page when you step away | Free; Premium $14.99/year, not auto-renewing | 4.1 (15 ratings) | Timed reveal (Premium) |
+| [Privacy Display](https://chromewebstore.google.com/detail/privacy-display/aefemcbamgkllcaghegpdnckfiklpmda) | Blur, dim or spotlight the whole screen | Free | No ratings shown | Not listed |
+| Privacy Blur for [Slack](https://amrita-labs.com/privacy-blur-slack/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-slack_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy), [Discord](https://amrita-labs.com/privacy-blur-discord/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-discord_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy), [Teams](https://amrita-labs.com/privacy-blur-teams/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-teams_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy), [WhatsApp](https://amrita-labs.com/privacy-blur-whatsapp/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-whatsapp_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy) (ours) | One chat app in the browser | Free core blur. Pro: Slack $3/mo, Teams $3/mo or $29/yr, Discord and WhatsApp $5 once | Discord 5.0 (1 rating); others none yet | Yes (visible to viewers) |
+
+I haven&apos;t tested these tools side by side. Descriptions come from each tool&apos;s listing or website, so I make no claim about how well any of them works for you.
+
+---
+
+## 1. Page Blur — free generic option
+
+**[Chrome Web Store](https://chromewebstore.google.com/detail/page-blur-hide-sensitive/mekiecmbbmjhakpahnijnhgbpkiifnop)** — Free on its listing. Version 1.0.0, last updated December 2025. About 466 users.
+
+![Page Blur Chrome extension for hiding sensitive info during screen sharing](/assets/blog/page-blur-cws.png)
+
+Page Blur covers the core jobs on its listing: blur any element, draw a blur area, hide the tab name, adjust blur strength, and keep blurs when you revisit the page. Because it works on any website, it fits people who jump between CRMs, email tools and dashboards.
+
+The trade-off is that it&apos;s manual. It doesn&apos;t know what is sensitive, so you select the elements yourself, which suits planned presentations but adds friction when a meeting starts unexpectedly.
+
+**Best for:** one free privacy extension across many websites.
+
+---
+
+## 2. Safe Screen Share — auto-hide for emails, cards and keys
+
+**[safescreenshare.com](https://safescreenshare.com/)** — Free for manual hiding; $59 once for the full version, with a 7-day free trial and a 14-day money-back guarantee. Chrome Web Store: 4.0 (8 ratings), about 562 users.
+
+![Safe Screen Share Chrome extension for hiding sensitive info during screen sharing](/assets/blog/safe-screen-share-cws.png)
+
+According to its site, the free version lets you hide things by hand: pick an element, select text or cover an area. Hides in the free version clear when you reload the page. The paid version adds auto-hide for emails, card numbers and keys, hides that stay after a reload, and a mode that turns on by itself when you share. It runs in Chrome, Edge and Firefox.
+
+**Best for:** people who want sensitive items found automatically and are happy to pay once.
+
+---
+
+## 3. BlurWeb — tutorials and recordings
+
+**[blurweb.app](https://www.blurweb.app/)** — Free to install with in-app purchases. Its site lists lifetime licences of $67 (Professional) and $127 (Startup) with a 5-day refund policy. Chrome Web Store: 4.0 (119 ratings), about 9K users.
+
+![BlurWeb Chrome extension for blurring website content](/assets/blog/blur-app.png)
+
+BlurWeb lets you blur text, images, inputs or paragraphs with a click, and its listing mentions a &quot;Keep Blur&quot; option that holds your blur after a reload. That suits people who record the same pages or demo flows repeatedly. Like Page Blur, it&apos;s a general tool, so you still choose what to hide.
+
+**Best for:** trainers, tutorial creators and demo teams.
+
+---
+
+## 4. Obscuro — open source
+
+**[GitHub](https://github.com/intezer/obscuro)** — Free, open source (MIT licence). Last code update on the repository: March 2026.
+
+![Obscuro screen privacy tool for developers](/assets/blog/obscuro.png)
+
+Obscuro is an open-source Chrome extension from Intezer&apos;s security team. Because the source is public, teams that review extensions before rolling them out can audit exactly what it does. It&apos;s intentionally simple: a focused text-blur tool without persistence, hover-reveal or app-specific features.
+
+**Best for:** developers and security teams that require open-source review.
+
+---
+
+## 5. Privacy Screen — hide the page when you step away
+
+**[Chrome Web Store](https://chromewebstore.google.com/detail/privacy-screen-automatic/bdcmimoaamiebegembfipeegejikilha)** — Free edition; Premium $14.99 per year, not auto-renewing. 4.1 (15 ratings), about 3K users. Version 1.1.9, updated August 2026.
+
+Privacy Screen, whose full listing name is &quot;Privacy Screen - Automatic Webpage Blur &amp; Screen Shield&quot;, blurs or covers the page when you step away or stop interacting, with blur, white-screen or black-screen styles. The free edition has manual protect and reveal, inactivity protection and pointer-leave protection. Premium adds computer-lock and tab-switch triggers, persistent element masks, privacy zones, per-site rules, a Presentation Mode and timed reveal. Its listing says it can&apos;t prevent OS screenshots, screen recordings or anyone with access to your computer from turning it off.
+
+**Best for:** covering a page automatically when you leave your desk.
+
+---
+
+## 6. Privacy Display — blur, dim or spotlight
+
+**[Chrome Web Store](https://chromewebstore.google.com/detail/privacy-display/aefemcbamgkllcaghegpdnckfiklpmda)** — Free. About 262 users and no ratings shown. Version 1.5.1, updated June 2026.
+
+Privacy Display offers blur, dim and spotlight modes, an idle timer and site rules. Its Meeting Mode blurs your non-meeting tabs. Its listing says it collects no data. With so few users and no ratings, read the listing yourself before relying on it.
+
+**Best for:** shoulder-surfing in cafes and open offices, and tab clean-up during meetings.
+
+---
+
+## 7. Privacy Blur for Slack, Discord, Teams and WhatsApp Web — one app at a time (ours)
+
+![Privacy Blur for Slack — messages blurred during screen sharing](/assets/blog/privacy-blur-slack-panel.png)
+
+We make a family of Chrome extensions built for one chat app each: [Slack](https://amrita-labs.com/privacy-blur-slack/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-slack_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy), [Discord](https://amrita-labs.com/privacy-blur-discord/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-discord_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy), [Microsoft Teams](https://amrita-labs.com/privacy-blur-teams/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-teams_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy) and [WhatsApp Web](https://amrita-labs.com/privacy-blur-whatsapp/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-whatsapp_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy). Each has a floating widget with a global blur toggle and separate zones such as messages, names, DMs or chat lists, avatars, media and the compose box. The Slack one has 9 zones.
+
+- **Hover to reveal.** You can peek at a blurred item, but anyone watching your shared screen sees it while it&apos;s revealed. Turn hover off, or move the pointer away, when the audience is looking.
+- **Browser only.** They work in the web version of each app in Chrome. They can&apos;t run in the Slack, Discord or Teams desktop apps, and they don&apos;t hide anything outside the page.
+- **Free and Pro.** Core blur is free. Pro adds keyword rules, sender rules and shortcuts. Saving your settings across page reloads is a Pro feature on Slack, Teams and Discord at the time of this check; the WhatsApp extension&apos;s free version keeps its core selections after a reload from version 1.0.14.
+- **Price.** Slack Pro is $3/month. Teams Pro is $3/month or $29/year. Discord and WhatsApp Pro are a $5 one-time payment, with a 7-day trial on both.
+
+**Best for:** people who share one of these apps in the browser regularly.
+
+---
 
 ## FAQ
 
-### What is the best screen privacy Chrome extension for Slack?
+### What is the best screen privacy Chrome extension?
 
-For Slack specifically, [Privacy Blur for Slack](https://amrita-labs.com/privacy-blur-slack/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-slack_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy) is the strongest choice. It has 9 independent blur zones, hover-to-reveal, and an `Alt+Shift+B` toggle. It works on Slack Web (`app.slack.com`) in Chrome and runs 100% client-side with no data collection.
+It depends on what you&apos;re hiding. For one chat app in the browser, an extension built for that app is the fastest. For any webpage, use a general blur tool such as Page Blur, Safe Screen Share or BlurWeb. For leaving your desk, use Privacy Screen or Privacy Display. See the table above for prices.
 
 ### Do any of these extensions work on the Slack desktop app?
 
-No. Chrome extensions cannot run inside standalone desktop apps. For Slack Desktop, Discord Desktop, or Teams Desktop, either switch to the web version before your call, or close the app entirely and rely on window-sharing to control what your audience sees.
+No. Chrome extensions cannot run inside standalone desktop apps. For Slack, Discord or Teams, switch to the web version before your call, or share only the window you want people to see.
 
 ### Which extension is best for Discord, Microsoft Teams, or WhatsApp Web?
 
-Each has its own platform-specific extension in the Amrita Labs family: [Privacy Blur for Discord](https://amrita-labs.com/privacy-blur-discord/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-discord_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy), [Privacy Blur for Microsoft Teams](https://amrita-labs.com/privacy-blur-teams/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-teams_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy), and [Privacy Blur for WhatsApp](https://amrita-labs.com/privacy-blur-whatsapp/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-whatsapp_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy). Same design principles, different platform.
+Each has its own extension in our family: [Privacy Blur for Discord](https://amrita-labs.com/privacy-blur-discord/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-discord_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy), [Privacy Blur for Microsoft Teams](https://amrita-labs.com/privacy-blur-teams/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-teams_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy) and [Privacy Blur for WhatsApp](https://amrita-labs.com/privacy-blur-whatsapp/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-whatsapp_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy). Same design, different platform.
 
 ### Can I use one extension to hide everything across all my apps?
 
-Page Blur or BlurWeb work across any website. The trade-off is that you have to configure them manually every time — they do not know Slack from Salesforce. If your risk is spread across many apps, a generic tool is the pragmatic pick. If your risk is concentrated in one app, an app-specific extension is faster and cleaner.
+Page Blur, Safe Screen Share and BlurWeb work across websites, but you generally choose what to hide yourself (Safe Screen Share&apos;s paid version can find some items automatically). If your risk is concentrated in one app, an app-specific extension has fewer steps.
 
 ### Does hiding content in Chrome hide it in Zoom, Google Meet, and Microsoft Teams too?
 
-Yes. All these extensions apply the blur inside the Chrome page. When you share your screen or a specific Chrome tab in any meeting tool, viewers see whatever Chrome is rendering — including the blur.
+Only what Chrome renders in the page you share. If you share a Chrome tab or window, viewers see the blur. If you share your entire screen, they also see other windows, desktop apps and notifications, which these extensions don&apos;t cover. Anything you reveal with hover is visible to them too.
 
-### Is any of these safe for enterprise use?
+### Are any of these safe for enterprise use?
 
-Privacy Blur for Slack and Obscuro are the two options with the strongest privacy posture: both run entirely client-side and never transmit content. Obscuro is open source. For enterprise rollouts, review each extension&apos;s manifest permissions and privacy policy before installing on managed devices.
+Review each extension&apos;s permissions and privacy policy before installing on managed devices. Obscuro is open source, so its code can be audited. These are the developers&apos; own statements; I haven&apos;t audited any of them.
 
 ---
 
 ## Final take
 
-If Slack is where your private messages, channel names, and internal chatter usually leak into meetings, **[Privacy Blur for Slack](https://amrita-labs.com/privacy-blur-slack/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-slack_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy)** is the strongest fit because it solves that exact problem without making Slack hard to use.
-
-If your screen-sharing risk is spread across lots of sites, **Page Blur** is the best free all-purpose choice.
-
-If you screen share Discord, Microsoft Teams, or WhatsApp Web often, install the matching sibling extension — [Discord](https://amrita-labs.com/privacy-blur-discord/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-discord_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy), [Teams](https://amrita-labs.com/privacy-blur-teams/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-teams_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy), or [WhatsApp](https://amrita-labs.com/privacy-blur-whatsapp/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-whatsapp_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy) — for the same platform-specific precision.
-
-Ready to make Slack safer before your next call? **[Get Privacy Blur for Slack](https://amrita-labs.com/privacy-blur-slack/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-slack_blog&amp;utm_content=best-chrome-extensions-screen-sharing-privacy)** and keep sensitive Slack content hidden while you share.</content:encoded></item><item><title>7 Best Gmail Chrome Extensions for Productivity in 2026</title><link>https://amrita-labs.com/blog/best-gmail-chrome-extensions-productivity/</link><guid isPermaLink="true">https://amrita-labs.com/blog/best-gmail-chrome-extensions-productivity/</guid><description>Compare seven Gmail Chrome extensions for subject lines, scheduling, tracking, writing, templates, CRM, and inbox focus.</description><pubDate>Mon, 20 Jul 2026 00:00:00 GMT</pubDate><content:encoded>**The best Gmail Chrome extension is the one that removes your biggest repeated task.** For subject-line feedback, start with **EmailSubjectScore Pro**; for scheduling and follow-ups, use **Boomerang**; for CRM context, use **HubSpot**. The full list below also covers tracking, writing, templates, and inbox cleanup.
+Choose by where your risk is. For one chat app in the browser, use an extension built for that app. For many different sites, a general tool such as Page Blur, Safe Screen Share or BlurWeb. For leaving your desk, Privacy Screen or Privacy Display. Whatever you choose, share a single tab or window, test it in a scratch meeting first, and remember that revealed content is visible to your audience.</content:encoded></item><item><title>7 Best Gmail Chrome Extensions for Productivity in 2026</title><link>https://amrita-labs.com/blog/best-gmail-chrome-extensions-productivity/</link><guid isPermaLink="true">https://amrita-labs.com/blog/best-gmail-chrome-extensions-productivity/</guid><description>Compare seven Gmail Chrome extensions for subject lines, scheduling, tracking, writing, templates, CRM, and inbox focus.</description><pubDate>Mon, 20 Jul 2026 00:00:00 GMT</pubDate><content:encoded>**The best Gmail Chrome extension is the one that removes your biggest repeated task.** For subject-line feedback, start with **EmailSubjectScore Pro**; for scheduling and follow-ups, use **Boomerang**; for CRM context, use **HubSpot**. The full list below also covers tracking, writing, templates, and inbox cleanup.
 
 Gmail&apos;s core workflow is intentionally simple. Extensions become useful when the same friction appears every day: deciding whether a subject line is clear, remembering a follow-up, pasting the same answer, or checking a CRM before replying.
 
