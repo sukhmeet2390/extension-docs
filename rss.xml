@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Amrita Labs Blog</title><description>Chrome extensions, Shopify apps, and indie maker insights from Amrita Labs.</description><link>https://amrita-labs.com/</link><language>en-us</language><item><title>How to Blur Discord Messages and DMs While Screen Sharing</title><link>https://amrita-labs.com/blog/how-to-blur-discord-messages-during-screen-share/</link><guid isPermaLink="true">https://amrita-labs.com/blog/how-to-blur-discord-messages-during-screen-share/</guid><description>Discord&apos;s Streamer Mode hides account details, not your chats. Here is how to blur messages, usernames and DMs while screen sharing, streaming or recording.</description><pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate><content:encoded>Sharing a Discord window on a call exposes more than the channel you are talking about. The server list shows which communities you belong to. The DM list shows names and the first line of recent conversations. New messages appear in the channel as they arrive, and usernames and avatars are visible throughout.
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Amrita Labs Blog</title><description>Chrome extensions, Shopify apps, and indie maker insights from Amrita Labs.</description><link>https://amrita-labs.com/</link><language>en-us</language><item><title>How to Blur Messages on Discord While Sharing</title><link>https://amrita-labs.com/blog/how-to-blur-discord-messages-during-screen-share/</link><guid isPermaLink="true">https://amrita-labs.com/blog/how-to-blur-discord-messages-during-screen-share/</guid><description>Discord&apos;s Streamer Mode hides account details, not your chats. Here is how to blur messages, usernames and DMs while screen sharing, streaming or recording.</description><pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate><content:encoded>Sharing a Discord window on a call exposes more than the channel you are talking about. The server list shows which communities you belong to. The DM list shows names and the first line of recent conversations. New messages appear in the channel as they arrive, and usernames and avatars are visible throughout.
 
 Discord has a built-in feature for part of this problem. It does not cover all of it. This guide explains what Streamer Mode does, where it stops, and how to blur the rest before you share, stream or record.
 
@@ -102,13 +102,31 @@ Being clear about limits makes the setup safer.
 6. Share a single window or tab.
 7. After the call, turn blur and the extra Streamer Mode options off.
 
-If you share WhatsApp or Slack as well, the same approach applies. See our guides to [blurring WhatsApp messages during a screen share](/blog/how-to-blur-whatsapp-messages-during-screen-share/) and [hiding Slack messages while screen sharing](/blog/hide-slack-messages-screen-sharing/).
+If you share WhatsApp or Slack as well, the same approach applies. See our guides to [blurring WhatsApp messages during a screen share](/blog/how-to-blur-whatsapp-messages-during-screen-share/) and [hiding Slack messages while screen sharing](/blog/hide-slack-messages-screen-sharing/). For an across-app checklist, compare the [Chrome extensions for screen-sharing privacy](/blog/best-chrome-extensions-screen-sharing-privacy/).
 
 ## Get set up before your next call
 
 Discord&apos;s Streamer Mode protects account details, and single-window sharing narrows what you expose. A blur layer covers the content inside the window itself. [Privacy Blur for Discord](https://amrita-labs.com/privacy-blur-discord/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-discord_blog&amp;utm_content=how-to-blur-discord-messages-during-screen-share-cta) is free to install and runs only on the Discord web app.
 
-Open Discord, enable a few zones and view the page as your audience would. If messages, names and DMs are blurred before you start sharing, you are prepared.</content:encoded></item><item><title>How to Hide AI Pins on Pinterest (Setting vs Extensions)</title><link>https://amrita-labs.com/blog/hide-ai-pins-on-pinterest/</link><guid isPermaLink="true">https://amrita-labs.com/blog/hide-ai-pins-on-pinterest/</guid><description>Pinterest&apos;s AI content setting shows you fewer AI Pins, not none. Here&apos;s how to use it, what it misses, and which Chrome extensions hide labelled AI Pins.</description><pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate><content:encoded>Search Pinterest for &quot;cozy reading nook&quot; or &quot;short wolf cut&quot; and you&apos;ll find a growing share of Pins that never existed as real rooms or real haircuts. Some are lovely. Plenty are a problem if you were looking for something you can actually build, cook or book.
+Open Discord, enable a few zones and view the page as your audience would. If messages, names and DMs are blurred before you start sharing, you are prepared.
+
+## Frequently asked questions
+
+### How do I blur messages on Discord?
+
+In the Discord web app in Chrome, enable the message and context zones in Privacy Blur for Discord, then confirm the rendered page is blurred before sharing the tab or window.
+
+### How do I hide Discord DMs during screen sharing?
+
+Blur the DM and channel list as well as message text and usernames, then share only the intended browser tab or window. Discord Streamer Mode alone does not hide DM conversations.
+
+### Does Discord Streamer Mode hide messages?
+
+No. Streamer Mode can hide personal account details and control notifications and sounds, but it does not blur channel messages, DM previews, usernames, or server names in the live interface.
+
+### Does it work in the Discord desktop app?
+
+No. Privacy Blur for Discord is a Chrome extension and works only on the Discord browser version. The free settings in the live version do not persist across page reloads.</content:encoded></item><item><title>How to Hide AI Pins on Pinterest (Setting vs Extensions)</title><link>https://amrita-labs.com/blog/hide-ai-pins-on-pinterest/</link><guid isPermaLink="true">https://amrita-labs.com/blog/hide-ai-pins-on-pinterest/</guid><description>Pinterest&apos;s AI content setting shows you fewer AI Pins, not none. Here&apos;s how to use it, what it misses, and which Chrome extensions hide labelled AI Pins.</description><pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate><content:encoded>Search Pinterest for &quot;cozy reading nook&quot; or &quot;short wolf cut&quot; and you&apos;ll find a growing share of Pins that never existed as real rooms or real haircuts. Some are lovely. Plenty are a problem if you were looking for something you can actually build, cook or book.
 
 The good news: Pinterest finally gives you a setting for it. The less-good news: that setting *reduces* AI content. It doesn&apos;t remove it. If you want those Pins gone, you&apos;ll need a browser extension, and there are now about a dozen of them on the Chrome Web Store.
 
@@ -1082,7 +1100,7 @@ The blur layer protects content inside WhatsApp Web. Chrome’s [screen-sharing 
 
 When your meeting tool offers the choice, prefer the WhatsApp Web tab. If that is not practical, use a browser window containing only the work you intend to show. Share the entire desktop only when you really need to.
 
-This choice and the blur setting solve different problems. Tab sharing reduces unrelated exposure. Visual blur hides selected WhatsApp content inside the tab. You want both habits working together.
+This choice and the blur setting solve different problems. Tab sharing reduces unrelated exposure. Visual blur hides selected WhatsApp content inside the tab. You want both habits working together. The same preparation applies when a meeting includes Discord; follow the [guide to hiding Discord messages and DMs](/blog/how-to-blur-discord-messages-during-screen-share/) for that browser app.
 
 ## What this protects—and what it does not
 
@@ -1576,7 +1594,7 @@ That’s why image quality belongs in the workflow before the title and descript
 
 This is not about chasing one perfect Pinterest image size. It’s about catching avoidable problems while the source file is still easy to change.
 
-Pinello is a free Chrome extension that scores Pinterest pins across 5 dimensions — image, board fit, title, description, and hashtags — in real time.
+Pinello is a free Chrome extension that scores Pinterest pins across 5 dimensions — image, board fit, title, description, and hashtags — in real time. For tools that support other parts of the creator workflow, compare these [free Pinterest Chrome extensions for creators](/blog/free-pinterest-chrome-extensions-creators/).
 
 The image dimension is a pre-publish quality review. It can flag practical issues, but it cannot promise impressions, saves, clicks, ranking, or future performance.
 
@@ -1748,7 +1766,7 @@ Saving a Pin to Pinterest does not download the image to your computer. It keeps
 
 ## 2. Give every save a reason
 
-The fastest way to make a board noisy is to save everything that looks vaguely relevant.
+The fastest way to make a board noisy is to save everything that looks vaguely relevant. If sponsored cards are crowding the feed you are reviewing, first check [how to block ads on Pinterest](/blog/how-to-block-ads-on-pinterest/) so the references you keep reflect the content you actually need.
 
 Before saving, finish this sentence:
 
@@ -1789,7 +1807,7 @@ Sort by score when you need to review the strongest matches to Pinello&apos;s ch
 
 Do not treat the score as a creative verdict. A low-scoring Pin may contain a useful composition or product idea. A high-scoring Pin may be irrelevant to your audience. Use the score to choose what to inspect next, then read the Pin yourself.
 
-Pinello Favorites are local to the browser profile. They are not a Pinterest backup service, and they are not a shared team database. If you clear local extension data or uninstall the extension, local records may no longer be available. Export your own data when you need a separate copy.
+Pinello Favorites are local to the browser profile. They are not a Pinterest backup service, and they are not a shared team database. If you clear local extension data or uninstall the extension, local records may no longer be available. Export your own data when you need a separate copy. For other lightweight browser options, compare the [free Pinterest extensions for creators](/blog/free-pinterest-chrome-extensions-creators/).
 
 ## 5. Know the difference between save, download, and export
 
@@ -1857,7 +1875,7 @@ The purpose is not to recreate another creator&apos;s Pin. It is to make your ow
 
 Use Pinterest boards for durable platform organization. Use Pinello Favorites for a local working shortlist. Use a CSV export when you need your own records in a spreadsheet. Use Pinterest Analytics after publishing when you need observed account or Pin results.
 
-That division keeps each tool honest. A saved Pin is a reference. A downloaded image is a local file whose rights and context still matter. A CSV is your research record. Analytics is measurement. None of these is a guarantee of reach or ranking.
+That division keeps each tool honest. A saved Pin is a reference. A downloaded image is a local file whose rights and context still matter. A CSV is your research record. Analytics is measurement. None of these is a guarantee of reach or ranking. If ads are crowding the references you want to save, compare [Pinterest ad blocker extensions](/blog/pinterest-ad-blocker-extensions-compared/) before changing your browsing setup.
 
 For a browser-side shortlist that stays close to your Pin workflow, [try Pinello](https://amrita-labs.com/pinello/?utm_source=blog&amp;utm_medium=article&amp;utm_campaign=save-sort-export-pins). Save references, narrow them with local sorting and filtering, and review your next draft before publishing.
 
@@ -1878,7 +1896,7 @@ Pinello is a free Chrome extension that scores Pinterest pins across 5 dimension
 
 The feed is a quick context. Pinterest may expose a thumbnail, title, board, creator, and some engagement information without loading every field associated with the Pin. A browser-side tool has to work with what is visible and available at that moment.
 
-Pinello&apos;s Feed Score is designed for that context. It can appear on a Pin card or become more visible when you hover, depending on the page state. You can scan several cards, notice a Pin that deserves attention, and open the one that is most relevant to your question.
+Pinello&apos;s Feed Score is designed for that context. It can appear on a Pin card or become more visible when you hover, depending on the page state. You can scan several cards, notice a Pin that deserves attention, and open the one that is most relevant to your question. If sponsored results make that scan harder, the [Pinterest ad-blocking guide](/blog/how-to-block-ads-on-pinterest/) covers the available browser-based options.
 
 ![Pinello Feed Score badges visible on Pinterest cards while browsing.](https://amrita-labs.com/assets/blog/pinello/feed/feed-score.png)
 
@@ -1980,7 +1998,7 @@ Finally, open Create Pin and review your own draft with the same five dimensions
 
 An in-feed score should reduce friction, not create false certainty. Use it as a second set of eyes while you discover ideas. Open the detail view when context matters. Save examples you can learn from. Check your own draft before publishing. Measure your own results afterward with Pinterest Analytics.
 
-That sequence respects what each tool can know.
+That sequence respects what each tool can know. If you are deciding whether to add another browser tool first, review the [Pinterest ad blocker extension comparison](/blog/pinterest-ad-blocker-extensions-compared/) alongside your browsing workflow.
 
 If you want a browsing score that leads into a pre-publish review, [try Pinello](https://amrita-labs.com/pinello/?utm_source=blog&amp;utm_medium=article&amp;utm_campaign=pinterest-scoring-while-browsing). It helps you inspect the Pin in front of you without promising reach, ranking, or virality.
 
@@ -2219,6 +2237,8 @@ Choose by the stage of your workflow:
 
 Many creators will use more than one. That is not unnecessary duplication when the tools answer different questions. Pinello can help you review a draft. A scheduler can queue approved content. Pinterest Analytics can measure the result. Trends can inform the next topic.
 
+When browser speed is the concern, compare [free Pinterest Chrome extensions for common creator workflows](/blog/free-pinterest-chrome-extensions-creators/) before adding another subscription-based tool.
+
 ## Keep the claims honest
 
 No tool in this list can promise a ranking position, a specific number of saves, or viral distribution. A research trend is not a result. A scheduler is not an audience. A score is not analytics. Analytics is not a causal explanation.
@@ -2232,7 +2252,7 @@ The most reliable workflow is still human:
 5. Measure your own results after enough time has passed.
 6. Use what you learned to make the next draft clearer.
 
-If the gap in your workflow is the pre-publish review, [try Pinello](https://amrita-labs.com/pinello/?utm_source=blog&amp;utm_medium=article&amp;utm_campaign=best-pinterest-tools-creators). It is designed to help you improve the Pin you control, without pretending to predict what Pinterest will do afterward.
+If the gap in your workflow is the pre-publish review, [try Pinello](https://amrita-labs.com/pinello/?utm_source=blog&amp;utm_medium=article&amp;utm_campaign=best-pinterest-tools-creators). It is designed to help you improve the Pin you control, without pretending to predict what Pinterest will do afterward. If sponsored cards are the distraction instead, follow the guide to [blocking ads on Pinterest](/blog/how-to-block-ads-on-pinterest/).
 
 ## Sources
 
@@ -2556,7 +2576,7 @@ Save this short routine for your next meeting:
 8. Keep the blur enabled while new messages and conversations load.
 9. Stop sharing before changing privacy settings or opening another private page.
 
-The routine takes less time after you have used it a few times. More importantly, it moves privacy preparation before the moment when other people are already watching. For a narrower setup, see how to [hide WhatsApp chat names and profiles](/blog/03-hide-whatsapp-chats-contact-names-meetings/) or [blur WhatsApp media and profile photos](/blog/05-blur-whatsapp-media-profile-photos/).
+The routine takes less time after you have used it a few times. More importantly, it moves privacy preparation before the moment when other people are already watching. For a narrower setup, see how to [hide WhatsApp chat names and profiles](/blog/03-hide-whatsapp-chats-contact-names-meetings/) or [blur WhatsApp media and profile photos](/blog/05-blur-whatsapp-media-profile-photos/). If the same call also includes Discord, use the workflow for [blurring Discord messages while screen sharing](/blog/how-to-blur-discord-messages-during-screen-share/).
 
 ## Frequently asked questions
 
@@ -2703,7 +2723,7 @@ The extension reduces accidental exposure, but it does not replace careful scree
 
 For a simple blur-and-lock workflow, compare the lock-focused extensions first. For a configurable screen-sharing workflow, Privacy Blur for WhatsApp is the strongest fit when you want independent zones, hover reveal, and a fast global toggle on WhatsApp Web.
 
-The right choice is the one you can verify on the exact WhatsApp screens you share. Test the sidebar, active conversation, previews, media, profile photos, and compose box before your next meeting. A privacy extension earns its place when it makes that check quick and repeatable.</content:encoded></item><item><title>How to Write Better Pinterest Pin Titles and Descriptions</title><link>https://amrita-labs.com/blog/how-to-write-better-pinterest-pin-titles-descriptions/</link><guid isPermaLink="true">https://amrita-labs.com/blog/how-to-write-better-pinterest-pin-titles-descriptions/</guid><description>Write Pinterest Pin titles and descriptions that make the topic clear, add useful context, and stay aligned with the image, board, and destination.</description><pubDate>Sun, 15 Nov 2026 00:00:00 GMT</pubDate><content:encoded>A Pinterest Pin title has one job before it has any chance to be clever: make the topic clear.
+The right choice is the one you can verify on the exact WhatsApp screens you share. Test the sidebar, active conversation, previews, media, profile photos, and compose box before your next meeting. A privacy extension earns its place when it makes that check quick and repeatable. If you also present Discord, Slack, or Teams, use the [screen-sharing privacy extension comparison](/blog/best-chrome-extensions-screen-sharing-privacy/) to check the app-specific alternatives.</content:encoded></item><item><title>How to Write Better Pinterest Pin Titles and Descriptions</title><link>https://amrita-labs.com/blog/how-to-write-better-pinterest-pin-titles-descriptions/</link><guid isPermaLink="true">https://amrita-labs.com/blog/how-to-write-better-pinterest-pin-titles-descriptions/</guid><description>Write Pinterest Pin titles and descriptions that make the topic clear, add useful context, and stay aligned with the image, board, and destination.</description><pubDate>Sun, 15 Nov 2026 00:00:00 GMT</pubDate><content:encoded>A Pinterest Pin title has one job before it has any chance to be clever: make the topic clear.
 
 The description should then answer the next question. What will someone find after they click or save this Pin? Who is it for? What makes this version useful?
 
@@ -4637,13 +4657,13 @@ Start with a small set of clear variations for any meaningful outreach campaign.
 
 If your subject line is too long, too generic, too pushy, or too spammy, the rest of your email never gets a fair chance. A better subject line will not fix a weak offer, but it will help good emails earn more of the replies they deserve.
 
-If you want an easy way to check subject lines as you write them, install **[EmailSubjectScore Pro](https://amrita-labs.com/gmail-subject-score/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=gmail-subject-score_blog&amp;utm_content=email-subject-line-tips-reply-rate)**. It works directly inside Gmail, scores spam risk, clarity, and urgency in real time, includes AI rewrite suggestions, and gives you **50 free scores per month** before you ever need Pro.</content:encoded></item><item><title>How to Hide Slack Messages While Screen Sharing (6 Ways)</title><link>https://amrita-labs.com/blog/hide-slack-messages-screen-sharing/</link><guid isPermaLink="true">https://amrita-labs.com/blog/hide-slack-messages-screen-sharing/</guid><description>Hide Slack messages, channel names, DMs, and previews during screen sharing with six practical options for Zoom, Meet, and Teams.</description><pubDate>Mon, 20 Jul 2026 00:00:00 GMT</pubDate><content:encoded>**The fastest way to hide Slack messages during screen sharing is to install a screen-privacy Chrome extension that blurs message previews, channel names, and DMs before you share.** Slack does not have a built-in privacy mode, so you need either an extension, a window-sharing strategy, or a mix of both.
+If you want an easy way to check subject lines as you write them, install **[EmailSubjectScore Pro](https://amrita-labs.com/gmail-subject-score/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=gmail-subject-score_blog&amp;utm_content=email-subject-line-tips-reply-rate)**. It works directly inside Gmail, scores spam risk, clarity, and urgency in real time, includes AI rewrite suggestions, and gives you **50 free scores per month** before you ever need Pro.</content:encoded></item><item><title>Hide Slack Messages While Screen Sharing</title><link>https://amrita-labs.com/blog/hide-slack-messages-screen-sharing/</link><guid isPermaLink="true">https://amrita-labs.com/blog/hide-slack-messages-screen-sharing/</guid><description>Hide Slack messages, channel names, DMs, and previews during screen sharing with six practical options for Zoom, Meet, and Teams.</description><pubDate>Mon, 20 Jul 2026 00:00:00 GMT</pubDate><content:encoded>**The fastest way to hide Slack messages during screen sharing is to install a screen-privacy Chrome extension that blurs message previews, channel names, and DMs before you share.** Slack does not have a built-in privacy mode, so you need either an extension, a window-sharing strategy, or a mix of both.
 
 You&apos;ve probably had this moment: you&apos;re sharing your screen, talking through a project update, and then you notice Slack sitting there with a private message preview, a sensitive channel name, or a thread you definitely didn&apos;t mean to show the whole room.
 
 If you need a fix fast, **[Privacy Blur for Slack](https://amrita-labs.com/privacy-blur-slack/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=privacy-blur-slack_blog&amp;utm_content=hide-slack-messages-screen-sharing)** is the most practical option because it lets you keep Slack open while hiding the parts you don&apos;t want coworkers or clients to see. But it&apos;s not the only way to reduce the risk.
 
-This guide walks through six ways to hide Slack messages during screen sharing, ranked by how much flexibility they offer once the meeting starts. Some methods are best if Slack needs to stay visible; others reduce risk by keeping Slack off the shared surface entirely. For other apps, compare the broader [screen-sharing privacy options](/blog/best-chrome-extensions-screen-sharing-privacy/).
+This guide walks through six ways to hide Slack messages during screen sharing, ranked by how much flexibility they offer once the meeting starts. Some methods are best if Slack needs to stay visible; others reduce risk by keeping Slack off the shared surface entirely. For other apps, compare the broader [screen-sharing privacy options](/blog/best-chrome-extensions-screen-sharing-privacy/). Discord users can follow the separate workflow for [blurring Discord messages and DMs during screen sharing](/blog/how-to-blur-discord-messages-during-screen-share/).
 
 ## Why Slack doesn&apos;t have a built-in solution
 
@@ -4867,7 +4887,7 @@ Most Pinterest underperformance happens before a pin ever goes live. The image i
 
 That is fixable.
 
-Before you publish your next pin, run this checklist once — or make it even faster by using a live scoring tool inside Pinterest itself.
+Before you publish your next pin, run this checklist once — or make it even faster by using a live scoring tool inside Pinterest itself. If sponsored cards distract from the review, compare the [Pinterest ad blocker extensions](/blog/pinterest-ad-blocker-extensions-compared/) by the controls and privacy model you need.
 
 **Install [Pinello](https://amrita-labs.com/pinello/?utm_source=amrita-labs&amp;utm_medium=owned-content&amp;utm_campaign=pinello_blog&amp;utm_content=pinterest-pin-seo-checklist-before-publishing)** and check every pin for image quality, board fit, title SEO, description optimization, and keyword density before you hit publish.</content:encoded></item><item><title>5 Pinterest Chrome Extensions for Creators (2026)</title><link>https://amrita-labs.com/blog/free-pinterest-chrome-extensions-creators/</link><guid isPermaLink="true">https://amrita-labs.com/blog/free-pinterest-chrome-extensions-creators/</guid><description>Choose a Pinterest Chrome extension by job: review Pins before publishing, save ideas, schedule content, research Pin stats, or explore keywords.</description><pubDate>Fri, 17 Jul 2026 00:00:00 GMT</pubDate><content:encoded>**Choose a Pinterest Chrome extension by the next action you need to take.** Use **Pinello** before publishing a draft, **Save to Pinterest** to collect ideas from other websites, **Tailwind** to create or schedule Pins, **PinRadar** to inspect visible Pin data, and **Keywords Everywhere** to research keyword context.
 
