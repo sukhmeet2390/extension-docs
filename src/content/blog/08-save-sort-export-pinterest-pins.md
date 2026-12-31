@@ -29,7 +29,7 @@ Saving a Pin to Pinterest does not download the image to your computer. It keeps
 
 ## 2. Give every save a reason
 
-The fastest way to make a board noisy is to save everything that looks vaguely relevant.
+The fastest way to make a board noisy is to save everything that looks vaguely relevant. If sponsored cards are crowding the feed you are reviewing, first check [how to block ads on Pinterest](/blog/how-to-block-ads-on-pinterest/) so the references you keep reflect the content you actually need.
 
 Before saving, finish this sentence:
 
@@ -70,7 +70,7 @@ Sort by score when you need to review the strongest matches to Pinello's checks 
 
 Do not treat the score as a creative verdict. A low-scoring Pin may contain a useful composition or product idea. A high-scoring Pin may be irrelevant to your audience. Use the score to choose what to inspect next, then read the Pin yourself.
 
-Pinello Favorites are local to the browser profile. They are not a Pinterest backup service, and they are not a shared team database. If you clear local extension data or uninstall the extension, local records may no longer be available. Export your own data when you need a separate copy.
+Pinello Favorites are local to the browser profile. They are not a Pinterest backup service, and they are not a shared team database. If you clear local extension data or uninstall the extension, local records may no longer be available. Export your own data when you need a separate copy. For other lightweight browser options, compare the [free Pinterest extensions for creators](/blog/free-pinterest-chrome-extensions-creators/).
 
 ## 5. Know the difference between save, download, and export
 
@@ -138,7 +138,7 @@ The purpose is not to recreate another creator's Pin. It is to make your own dra
 
 Use Pinterest boards for durable platform organization. Use Pinello Favorites for a local working shortlist. Use a CSV export when you need your own records in a spreadsheet. Use Pinterest Analytics after publishing when you need observed account or Pin results.
 
-That division keeps each tool honest. A saved Pin is a reference. A downloaded image is a local file whose rights and context still matter. A CSV is your research record. Analytics is measurement. None of these is a guarantee of reach or ranking.
+That division keeps each tool honest. A saved Pin is a reference. A downloaded image is a local file whose rights and context still matter. A CSV is your research record. Analytics is measurement. None of these is a guarantee of reach or ranking. If ads are crowding the references you want to save, compare [Pinterest ad blocker extensions](/blog/pinterest-ad-blocker-extensions-compared/) before changing your browsing setup.
 
 For a browser-side shortlist that stays close to your Pin workflow, [try Pinello](https://amrita-labs.com/pinello/?utm_source=blog&utm_medium=article&utm_campaign=save-sort-export-pins). Save references, narrow them with local sorting and filtering, and review your next draft before publishing.
 

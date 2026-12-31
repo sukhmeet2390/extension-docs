@@ -132,6 +132,8 @@ Choose by the stage of your workflow:
 
 Many creators will use more than one. That is not unnecessary duplication when the tools answer different questions. Pinello can help you review a draft. A scheduler can queue approved content. Pinterest Analytics can measure the result. Trends can inform the next topic.
 
+When browser speed is the concern, compare [free Pinterest Chrome extensions for common creator workflows](/blog/free-pinterest-chrome-extensions-creators/) before adding another subscription-based tool.
+
 ## Keep the claims honest
 
 No tool in this list can promise a ranking position, a specific number of saves, or viral distribution. A research trend is not a result. A scheduler is not an audience. A score is not analytics. Analytics is not a causal explanation.
@@ -145,7 +147,7 @@ The most reliable workflow is still human:
 5. Measure your own results after enough time has passed.
 6. Use what you learned to make the next draft clearer.
 
-If the gap in your workflow is the pre-publish review, [try Pinello](https://amrita-labs.com/pinello/?utm_source=blog&utm_medium=article&utm_campaign=best-pinterest-tools-creators). It is designed to help you improve the Pin you control, without pretending to predict what Pinterest will do afterward.
+If the gap in your workflow is the pre-publish review, [try Pinello](https://amrita-labs.com/pinello/?utm_source=blog&utm_medium=article&utm_campaign=best-pinterest-tools-creators). It is designed to help you improve the Pin you control, without pretending to predict what Pinterest will do afterward. If sponsored cards are the distraction instead, follow the guide to [blocking ads on Pinterest](/blog/how-to-block-ads-on-pinterest/).
 
 ## Sources
 

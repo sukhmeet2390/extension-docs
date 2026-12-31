@@ -136,4 +136,4 @@ The extension reduces accidental exposure, but it does not replace careful scree
 
 For a simple blur-and-lock workflow, compare the lock-focused extensions first. For a configurable screen-sharing workflow, Privacy Blur for WhatsApp is the strongest fit when you want independent zones, hover reveal, and a fast global toggle on WhatsApp Web.
 
-The right choice is the one you can verify on the exact WhatsApp screens you share. Test the sidebar, active conversation, previews, media, profile photos, and compose box before your next meeting. A privacy extension earns its place when it makes that check quick and repeatable.
+The right choice is the one you can verify on the exact WhatsApp screens you share. Test the sidebar, active conversation, previews, media, profile photos, and compose box before your next meeting. A privacy extension earns its place when it makes that check quick and repeatable. If you also present Discord, Slack, or Teams, use the [screen-sharing privacy extension comparison](/blog/best-chrome-extensions-screen-sharing-privacy/) to check the app-specific alternatives.
