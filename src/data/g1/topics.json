@@ -1,0 +1,51 @@
+[
+  {
+    "id": "licensing-g1-conditions",
+    "section": "rules",
+    "title": "G1 licence conditions",
+    "order": 1,
+    "summary": "What a Level One driver may and may not do, and who may supervise."
+  },
+  {
+    "id": "intersections-right-of-way",
+    "section": "rules",
+    "title": "Intersections and right-of-way",
+    "order": 2,
+    "summary": "Who goes first at controlled and uncontrolled intersections."
+  },
+  {
+    "id": "speed-following-passing",
+    "section": "rules",
+    "title": "Speed, space and police",
+    "order": 3,
+    "summary": "Speed limits, following distance and what to do when stopped by police."
+  },
+  {
+    "id": "sharing-the-road",
+    "section": "rules",
+    "title": "Sharing the road",
+    "order": 4,
+    "summary": "Pedestrians, cyclists and large vehicles."
+  },
+  {
+    "id": "demerit-points-fines-suspensions",
+    "section": "rules",
+    "title": "Demerit points, fines & suspensions",
+    "order": 5,
+    "summary": "Point values, novice and full-licence thresholds, escalating sanctions and suspensions."
+  },
+  {
+    "id": "signs-regulatory",
+    "section": "signs",
+    "title": "Regulatory signs",
+    "order": 1,
+    "summary": "Signs that give a direction you must obey."
+  },
+  {
+    "id": "signs-warning",
+    "section": "signs",
+    "title": "Warning signs",
+    "order": 2,
+    "summary": "Signs that warn of hazards ahead."
+  }
+]

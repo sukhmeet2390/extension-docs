@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "jurisdiction": "on",
+  "sections": {
+    "rules": {
+      "questionCount": 20,
+      "passMark": 16,
+      "topics": [
+        {
+          "topicId": "licensing-g1-conditions",
+          "count": 4
+        },
+        {
+          "topicId": "intersections-right-of-way",
+          "count": 5
+        },
+        {
+          "topicId": "speed-following-passing",
+          "count": 4
+        },
+        {
+          "topicId": "sharing-the-road",
+          "count": 4
+        },
+        {
+          "topicId": "demerit-points-fines-suspensions",
+          "count": 3
+        }
+      ]
+    },
+    "signs": {
+      "questionCount": 20,
+      "passMark": 16,
+      "topics": [
+        {
+          "topicId": "signs-regulatory",
+          "count": 12
+        },
+        {
+          "topicId": "signs-warning",
+          "count": 8
+        }
+      ]
+    }
+  }
+}

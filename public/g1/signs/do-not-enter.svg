@@ -1,0 +1,15 @@
+<!-- OTM Rb-19 (Do Not Enter) | https://commons.wikimedia.org/wiki/File:CA-ON_road_sign_Rb-019.svg | Public domain | normalized by tool/signs/normalize_sign_svg.py -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+<g transform="translate(2.000 2.000) scale(0.09934)">
+<g transform="translate(0,-392)">
+    <rect width="602" height="602" x="1" y="393" rx="41" ry="41" fill="#1E2322" fill-rule="evenodd" />
+    <rect width="600" height="600" x="2" y="394" rx="40" ry="40" fill="#FFFFFF" fill-rule="evenodd" />
+    <rect width="575" height="575" x="14.5" y="406.5" rx="27.5" ry="27.5" fill="#1E2322" fill-rule="evenodd" />
+    <rect width="550" height="550" x="27" y="419" rx="15" ry="15" fill="#FFFFFF" fill-rule="evenodd" />
+    <circle cx="302" cy="694" r="250" fill="#C92A2A" fill-rule="evenodd" />
+    <circle cx="302" cy="694" r="220" fill="#FFFFFF" fill-rule="evenodd" />
+    <path d="M 71.27774,661.50017 A 233,233 0 0 1 302,461 233,233 0 0 1 532.72226,661.50018 Z" fill="#C92A2A" fill-rule="evenodd" />
+    <path d="M 532.72226,726.49982 A 233,233 0 0 1 302,927 233,233 0 0 1 71.277737,726.49981 Z" fill="#C92A2A" fill-rule="evenodd" />
+  </g>
+</g>
+</svg>

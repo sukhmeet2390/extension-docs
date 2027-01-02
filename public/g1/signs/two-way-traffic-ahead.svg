@@ -1,0 +1,15 @@
+<!-- OTM Wb-4 (Two-Way Traffic Ahead) | https://commons.wikimedia.org/wiki/File:Ontario_Wb-4.svg | Public domain | normalized by tool/signs/normalize_sign_svg.py -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+<g transform="translate(2.000 2.000) scale(0.05828)">
+<g transform="translate(0,732.59635)">
+    <rect width="750" height="750" x="143.02374" y="-164.98953" rx="40" ry="40" transform="rotate(-45)" fill="#F2B738" />
+    <rect ry="27.5" rx="27.5" y="-152.48953" x="155.52374" height="725" width="725" transform="rotate(-45)" fill="#1E2322" />
+    <rect ry="15" rx="15" y="-139.98953" x="168.02374" height="700" width="700" transform="rotate(-45)" fill="#F2B738" />
+    <path d="m 380.29824,-62.798371 -70.6634,-101.454259 c -5.4437,-7.81525 2.0839,-18.09564 11.1781,-15.26573 l 31.8854,9.91981 -3e-4,-183.1998 h 55.2004 l -4e-4,183.1998 31.8854,-9.91981 c 9.0942,-2.82991 16.6219,7.45048 11.1782,15.26573 z" fill="#1E2322" />
+    <rect width="28" height="129" x="500.798" y="-6.7983603" fill="#1E2322" />
+    <rect y="-557.79834" x="500.798" height="129" width="28" fill="#1E2322" />
+    <rect y="-282.29837" x="500.798" height="129" width="28" fill="#1E2322" />
+    <path d="m 649.29784,-372.79835 70.6634,101.45429 c 5.4437,7.81526 -2.0839,18.09565 -11.1781,15.26574 l -31.8854,-9.91981 3e-4,183.199759 h -55.2004 l 4e-4,-183.199759 -31.8854,9.91981 c -9.0942,2.82991 -16.6219,-7.45048 -11.1782,-15.26574 z" fill="#1E2322" />
+  </g>
+</g>
+</svg>
