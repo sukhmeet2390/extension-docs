@@ -1,0 +1,165 @@
+---
+import Base from '../../../layouts/Base.astro';
+
+// LAUNCH SWITCH: set to true (one-line change) when the Android app is public on Google Play.
+// While false, no Play link, install card or availability claim is rendered.
+const SHOW_ANDROID_INSTALL_CARD = false;
+// If a shared install helper is added later, swap this for it; keep the same campaign tags.
+const playCampaign = 'g1-rule-changes';
+const storeUrl = 'https://play.google.com/store/apps/details?id=com.amritalabs.g1&referrer=' +
+  encodeURIComponent(`utm_source=g1-web&utm_medium=website&utm_campaign=${playCampaign}`);
+
+const pageUrl = 'https://amrita-labs.com/g1/ontario-rule-changes-2027/';
+const title = 'Ontario G1 Rule Changes for 2027: What Learners Need to Know';
+const description = 'What changed in Ontario driving rules that matter for G1 learners in 2026 and 2027, including work-vehicle move-over and HOV lane changes, with official sources, effective dates and a last-checked date.';
+const lastChecked = '2027-01-02';
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": title,
+  "description": description,
+  "mainEntityOfPage": pageUrl,
+  "dateModified": lastChecked,
+  "inLanguage": "en-CA",
+  "author": { "@type": "Organization", "name": "Amrita Labs", "url": "https://amrita-labs.com" },
+  "publisher": { "@type": "Organization", "name": "Amrita Labs", "url": "https://amrita-labs.com" }
+};
+
+const breadcrumbs = [
+  { name: 'Amrita Labs', url: 'https://amrita-labs.com/' },
+  { name: 'G1 Practice', url: pageUrl },
+];
+---
+
+<Base title={title} description={description} canonical={pageUrl} schema={schema} breadcrumbs={breadcrumbs}>
+  <article class="max-w-3xl mx-auto px-6 py-24 prose prose-invert prose-sm sm:prose-base">
+    <h1 class="text-3xl font-bold text-white">Ontario G1 rule changes for 2027</h1>
+    <p class="text-sm text-gray-400">Last checked: January 2, 2027. By Amrita Labs.</p>
+
+    <h2 class="text-xl font-semibold text-white mt-10">What are the two main changes for 2027?</h2>
+    <p class="text-gray-300"><strong>Since January 1, 2027, drivers must slow down and move over for certain stopped work vehicles with flashing amber lights.</strong> <strong>Also since January 1, 2027, HOV lanes on provincial highways are only restricted at peak times, so a driver alone can use them off-peak.</strong></p>
+    <p class="text-gray-300">The first rule is the same one you already follow for stopped emergency vehicles and tow trucks. The second one does not change the G1 rules: G1 drivers still cannot drive on 400-series highways.</p>
+    <p class="text-gray-300">Sources: <a href="https://www.ontario.ca/page/driving-near-emergency-vehicles-tow-trucks-and-work-vehicles" class="text-brand-400 hover:underline">Driving near emergency vehicles, tow trucks and work vehicles</a> (ontario.ca, page updated November 16, 2026) and <a href="https://www.ontario.ca/page/high-occupancy-vehicle-hov-lanes" class="text-brand-400 hover:underline">High Occupancy Vehicle (HOV) lanes</a> (ontario.ca, page updated December 31, 2026).</p>
+
+    {SHOW_ANDROID_INSTALL_CARD && (
+      <div class="not-prose my-8 rounded-lg border border-white/10 bg-white/5 p-5">
+        <p class="text-white font-semibold">Practise for the G1 test on Android</p>
+        <p class="mt-1 text-sm text-gray-300">G1 Practice is an independent study app from Amrita Labs. Study material cannot guarantee a pass.</p>
+        <a href={storeUrl} class="mt-4 inline-block rounded-lg bg-brand-400 px-5 py-3 font-semibold text-gray-900 hover:opacity-90">Get G1 Practice on Google Play (Android)</a>
+      </div>
+    )}
+
+    <h2 class="text-xl font-semibold text-white mt-10">What do I do when I see a stopped work vehicle?</h2>
+    <p class="text-gray-300">When you come up to a stopped emergency vehicle, tow truck or work vehicle with flashing amber lights, ontario.ca says to:</p>
+    <ol class="text-gray-300">
+      <li>Slow down.</li>
+      <li>Pass with caution.</li>
+      <li>If the road has two or more lanes, leave a lane of space between you and the stopped vehicle, if you can do it safely.</li>
+    </ol>
+    <p class="text-gray-300">The page lists these work vehicles: highway maintenance vehicles, public utility vehicles (electricity, water, natural gas, telecommunications), waste collection vehicles, and roadside assistance vehicles.</p>
+    <p class="text-gray-300">The same page says that as of January 1, 2027, the penalties for emergency vehicles and tow trucks also apply to stopped work vehicles. For a first offence that means a fine of $400 to $2,000, 3 demerit points if convicted, and a possible licence suspension of up to 2 years.</p>
+
+    <p class="text-gray-300"><strong>There is one exception.</strong> The work-vehicle rule does not apply to a work vehicle stopped in a construction zone where a construction speed limit is in effect. This comes from the law that created the rule, section 159 of the Highway Traffic Act as replaced by the <em>Working for Workers Six Act, 2024</em> (<a href="https://www.ola.org/en/legislative-business/bills/parliament-43/session-1/bill-229" class="text-brand-400 hover:underline">Bill 229, Legislative Assembly of Ontario</a>, Schedule 2, subsection 159 (4)). The ontario.ca page above does not mention this exception.</p>
+
+    <h2 class="text-xl font-semibold text-white mt-10">Can a driver alone use HOV lanes now?</h2>
+    <p class="text-gray-300">Yes, at off-peak times. As of January 1, 2027, ontario.ca says HOV lane restrictions apply during peak hours only, and all drivers are allowed to use the lanes at any other time. The peak hours it lists are:</p>
+    <ul class="text-gray-300">
+      <li>Monday to Friday: 6 a.m. to 10 a.m., and 2 p.m. to 8 p.m.</li>
+      <li>Saturday and Sunday: 9 a.m. to 9 p.m.</li>
+    </ul>
+    <p class="text-gray-300">During peak hours you still need at least two people in the vehicle (including the driver), or a vehicle that is allowed in at all times, such as a bus, taxi, motorcycle or vehicle with an Ontario green licence plate. ontario.ca also says some HOV lanes on the QEW, Highway 410 and Highway 403 can be used by solo drivers who have a High Occupancy Toll (HOT) lane permit.</p>
+    <p class="text-gray-300"><strong>This does not let G1 drivers onto highways.</strong> Ontario's HOV lanes are on 400-series highways and the QEW. The official G1 page says a G1 driver must not drive on 400-series highways or high-speed expressways (for example the 401, the QEW and the Gardiner Expressway). The only exception it gives is driving with a driver instructor certified in Ontario, who lets you drive on any road. See <a href="https://www.ontario.ca/page/get-g-drivers-licence-new-drivers" class="text-brand-400 hover:underline">Get a G driver's licence: new drivers</a> (ontario.ca, page updated November 6, 2026).</p>
+
+    <h2 class="text-xl font-semibold text-white mt-10">What else changed that matters for G1 learners?</h2>
+    <p class="text-gray-300">Here is what we could confirm on official pages. "Not stated" means the official page does not tell us.</p>
+
+    <div class="overflow-x-auto not-prose my-6">
+      <table class="block sm:table w-full text-left text-sm text-gray-300 border border-white/10">
+        <caption class="sr-only">Rule changes, what the rule was before, what it is now, and when it took effect</caption>
+        <thead class="sr-only sm:not-sr-only sm:table-header-group bg-white/5 text-white">
+          <tr>
+            <th scope="col" class="p-3 align-top">Rule</th>
+            <th scope="col" class="p-3 align-top">Before</th>
+            <th scope="col" class="p-3 align-top">Now</th>
+            <th scope="col" class="p-3 align-top">Effective date</th>
+          </tr>
+        </thead>
+        <tbody class="block sm:table-row-group divide-y divide-white/10">
+          <tr>
+            <th scope="row" class="p-3 align-top font-semibold text-white">Slow down and move over for stopped work vehicles with flashing amber lights</th>
+            <td class="block sm:table-cell p-3 align-top"><span class="sm:hidden font-semibold text-white">Before: </span>Required for emergency vehicles and tow trucks.</td>
+            <td class="block sm:table-cell p-3 align-top"><span class="sm:hidden font-semibold text-white">Now: </span>Also required for certain stopped work vehicles.</td>
+            <td class="block sm:table-cell p-3 align-top"><span class="sm:hidden font-semibold text-white">Effective date: </span>January 1, 2027</td>
+          </tr>
+          <tr>
+            <th scope="row" class="p-3 align-top font-semibold text-white">Using provincial HOV lanes as a driver alone</th>
+            <td class="block sm:table-cell p-3 align-top"><span class="sm:hidden font-semibold text-white">Before: </span>HOV lanes were for vehicles with two or more people, plus some exempt vehicles such as buses and motorcycles.</td>
+            <td class="block sm:table-cell p-3 align-top"><span class="sm:hidden font-semibold text-white">Now: </span>The restriction applies at peak times only. All drivers can use the lanes off-peak. G1 highway restrictions still apply.</td>
+            <td class="block sm:table-cell p-3 align-top"><span class="sm:hidden font-semibold text-white">Effective date: </span>January 1, 2027</td>
+          </tr>
+          <tr>
+            <th scope="row" class="p-3 align-top font-semibold text-white">Immediate licence suspension for a warn-range reading (0.05 to 0.079), a failed sobriety test, or breaking the zero-alcohol-and-drugs rule for young and novice drivers (this includes G1)</th>
+            <td class="block sm:table-cell p-3 align-top"><span class="sm:hidden font-semibold text-white">Before: </span>First time: 3 days. Second time: 7 days.</td>
+            <td class="block sm:table-cell p-3 align-top"><span class="sm:hidden font-semibold text-white">Now: </span>First time: 7 days. Second time: 14 days. Third time: 30 days.</td>
+            <td class="block sm:table-cell p-3 align-top"><span class="sm:hidden font-semibold text-white">Effective date: </span>January 1, 2026, as reported by CBC News (a news source, not an official one). We could not find the date on an official page. The law that made the change is Bill 197 (2024).</td>
+          </tr>
+          <tr>
+            <th scope="row" class="p-3 align-top font-semibold text-white">Penalties after a criminal impaired-driving conviction</th>
+            <td class="block sm:table-cell p-3 align-top"><span class="sm:hidden font-semibold text-white">Before: </span>Not stated</td>
+            <td class="block sm:table-cell p-3 align-top"><span class="sm:hidden font-semibold text-white">Now: </span>Ontario says some of these penalties changed. See its list for first, second, third and fourth convictions.</td>
+            <td class="block sm:table-cell p-3 align-top"><span class="sm:hidden font-semibold text-white">Effective date: </span>July 1, 2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="text-gray-300">Sources for the table:</p>
+    <ul class="text-gray-300">
+      <li><a href="https://www.ontario.ca/page/driving-near-emergency-vehicles-tow-trucks-and-work-vehicles" class="text-brand-400 hover:underline">Driving near emergency vehicles, tow trucks and work vehicles</a> (ontario.ca, updated November 16, 2026).</li>
+      <li><a href="https://www.ontario.ca/page/high-occupancy-vehicle-hov-lanes" class="text-brand-400 hover:underline">High Occupancy Vehicle (HOV) lanes</a> (ontario.ca, updated December 31, 2026) and <a href="https://www.ontario.ca/page/get-g-drivers-licence-new-drivers" class="text-brand-400 hover:underline">Get a G driver's licence: new drivers</a> (ontario.ca, updated November 6, 2026).</li>
+      <li><a href="https://www.ontario.ca/page/impaired-driving" class="text-brand-400 hover:underline">Impaired driving</a> (ontario.ca, updated June 30, 2026). It gives the current suspensions and says "Some penalties for impaired driving have changed starting July 1st, 2026."</li>
+      <li><a href="https://www.ola.org/en/legislative-business/bills/parliament-43/session-1/bill-197" class="text-brand-400 hover:underline">Bill 197, Safer Roads and Communities Act, 2024</a> (Legislative Assembly of Ontario). Its explanatory note says the suspension periods go "from three days to seven days for a first suspension and from seven days to 14 days for a second suspension."</li>
+      <li>News source (not official): <a href="https://www.cbc.ca/lite/story/9.7033937" class="text-brand-400 hover:underline">"Impaired drivers in Ontario face automatic, harsher penalties under new rules now in effect"</a> (CBC News, posted January 5, 2026). It says the Highway Traffic Act changes took effect January 1 and that a first suspension is now seven days, up from three.</li>
+    </ul>
+
+    <h2 class="text-xl font-semibold text-white mt-10">Does the zero-alcohol rule apply to me as a G1 driver?</h2>
+    <p class="text-gray-300">Yes. Ontario says drivers who hold a G1, G2, M1 or M2 licence, and drivers aged 21 or under, cannot have any alcohol in their system when they drive. The same rule covers drugs, including cannabis. This is an existing rule, not a new one. See <a href="https://www.ontario.ca/page/impaired-driving" class="text-brand-400 hover:underline">Impaired driving</a> and <a href="https://www.ontario.ca/page/cannabis-and-driving" class="text-brand-400 hover:underline">Cannabis and driving</a> (ontario.ca, updated December 10, 2025).</p>
+
+    <h2 class="text-xl font-semibold text-white mt-10">Will the G1 test ask about these changes?</h2>
+    <p class="text-gray-300">We don't know. We found no official statement about when, or if, the real G1 knowledge test will include these changes.</p>
+    <p class="text-gray-300">The official handbook can lag behind the law, so check the date at the bottom of each page. On January 2, 2027, the handbook page that covers emergency vehicles, <a href="https://www.ontario.ca/document/official-mto-drivers-handbook/dealing-particular-situations" class="text-brand-400 hover:underline">Dealing with particular situations</a> (updated December 31, 2026), already included stopped tow trucks and work vehicles with flashing amber lights. We did not check every handbook page.</p>
+    <p class="text-gray-300">The <a href="https://www.ontario.ca/document/official-mto-drivers-handbook" class="text-brand-400 hover:underline">Official MTO Driver's Handbook</a> says it "is only a guide" and that the <a href="https://www.ontario.ca/laws/statute/90h08" class="text-brand-400 hover:underline">Highway Traffic Act</a> is what counts for official purposes. Check the date at the bottom of each handbook page when you study, and treat the law as the final word.</p>
+
+    <h2 class="text-xl font-semibold text-white mt-10">Try two practice questions</h2>
+    <p class="text-sm text-gray-400">These two questions were written by Amrita Labs for this page. They are not real test questions.</p>
+
+    <div class="not-prose space-y-4 my-6">
+      <details class="border border-white/10 rounded-lg p-4 text-gray-300">
+        <summary class="cursor-pointer font-semibold text-white">1. After January 1, 2027, you are on a road with two lanes going your way. This is not a construction zone. A garbage truck is stopped ahead with its amber lights flashing. What should you do?</summary>
+        <p class="mt-3"><strong>Answer:</strong> Slow down and pass with caution. Because the road has two or more lanes, leave a lane of space between you and the truck if you can do it safely. (The rule does not apply to a work vehicle stopped in a construction zone with a construction speed limit in effect.)</p>
+        <p class="mt-2 text-sm text-gray-400">Source: ontario.ca, Driving near emergency vehicles, tow trucks and work vehicles.</p>
+      </details>
+      <details class="border border-white/10 rounded-lg p-4 text-gray-300">
+        <summary class="cursor-pointer font-semibold text-white">2. You have a G1 licence and just had one small drink. Can you drive?</summary>
+        <p class="mt-3"><strong>Answer:</strong> No. G1 drivers cannot have any alcohol in their system when they drive.</p>
+        <p class="mt-2 text-sm text-gray-400">Source: ontario.ca, Impaired driving.</p>
+      </details>
+    </div>
+
+    <h2 class="text-xl font-semibold text-white mt-10">Found a mistake on this page?</h2>
+    <p class="text-gray-300">Email <a href="mailto:hello@amrita-labs.com" class="text-brand-400 hover:underline">hello@amrita-labs.com</a> with the page, what looks wrong and the official page that shows it. We aim to correct confirmed mistakes within 48 hours.</p>
+
+    {SHOW_ANDROID_INSTALL_CARD && (
+      <div class="not-prose my-8 rounded-lg border border-white/10 bg-white/5 p-5">
+        <p class="text-white font-semibold">Practise for the G1 test on Android</p>
+        <p class="mt-1 text-sm text-gray-300">G1 Practice is an independent study app from Amrita Labs. Study material cannot guarantee a pass.</p>
+        <a href={storeUrl} class="mt-4 inline-block rounded-lg bg-brand-400 px-5 py-3 font-semibold text-gray-900 hover:opacity-90">Get G1 Practice on Google Play (Android)</a>
+      </div>
+    )}
+
+    <hr class="border-white/10 my-10" />
+    <p class="text-sm text-gray-400">G1 Practice is made by Amrita Labs. It is independent and is not affiliated with the Government of Ontario or DriveTest. This page is general information, not legal advice. Always check the official sources linked above. Study material cannot guarantee a pass on the real test.</p>
+  </article>
+</Base>
+
