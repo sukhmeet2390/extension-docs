@@ -1,0 +1,14 @@
+<!-- OTM Wb-2 (Traffic Signals Ahead) | https://commons.wikimedia.org/wiki/File:Ontario_Wb-2.svg | Public domain | normalized by tool/signs/normalize_sign_svg.py -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+<g transform="translate(2.000 2.000) scale(0.05828)">
+<g transform="translate(0,732.59623)">
+    <rect width="750" height="750" x="143.02359" y="-164.98938" rx="40" ry="40" transform="rotate(-45)" fill="#F2B738" />
+    <rect ry="27.5" rx="27.5" y="-152.48938" x="155.52359" height="725" width="725" transform="rotate(-45)" fill="#1E2322" />
+    <rect ry="15" rx="15" y="-139.98938" x="168.02359" height="700" width="700" transform="rotate(-45)" fill="#F2B738" />
+    <rect width="222" height="560" x="403.798" y="-497.79813" fill="#1E2322" />
+    <circle cx="514.79797" cy="-217.79819" r="72" fill="#F2B738" />
+    <circle r="72" cy="-43.798134" cx="514.59796" fill="#006B44" />
+    <circle r="72" cy="-391.79813" cx="514.59796" fill="#C92A2A" />
+  </g>
+</g>
+</svg>

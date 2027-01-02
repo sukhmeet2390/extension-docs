@@ -1,0 +1,11 @@
+{
+  "playBase": "https://play.google.com/store/apps/details?id=com.amritalabs.g1",
+  "appName": "G1 Practice Test Ontario",
+  "platformLabel": "Android",
+  "reportEmail": "hello@amrita-labs.com",
+  "campaigns": {
+    "hub": { "source": "g1-web", "medium": "website", "campaign": "g1-hub" },
+    "quiz": { "source": "g1-web", "medium": "website", "campaign": "g1-free-quiz" },
+    "pdf": { "source": "g1-web", "medium": "pdf", "campaign": "g1-practice-sheet" }
+  }
+}

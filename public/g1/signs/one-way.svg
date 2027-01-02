@@ -1,0 +1,11 @@
+<!-- OTM Rb-21 (One Way) | https://commons.wikimedia.org/wiki/File:CA-ON_road_sign_Rb-021-R.svg | Public domain | normalized by tool/signs/normalize_sign_svg.py -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+<g transform="translate(2.000 21.868) scale(0.06623)">
+<g transform="translate(0,9)">
+    <rect width="904" height="304" x="1" y="-8" rx="32" ry="32" fill="#1E2322" />
+    <rect ry="30" rx="30" y="-6" x="3" height="300" width="900" fill="#FFFFFF" />
+    <rect width="880" height="280" x="13" y="4" rx="20" ry="20" fill="#1E2322" />
+    <path d="M 838.00002,143.99988 672.43131,260.03567 c -12.54244,8.78349 -29.07733,-3.36654 -24.4295,-17.95084 L 658.19964,209.99997 68,210 V 77.999727 l 590.19964,3e-5 -10.19783,-32.08486 c -4.64783,-14.5843 11.88706,-26.73433 24.4295,-17.95085 z" fill="#FFFFFF" />
+  </g>
+</g>
+</svg>

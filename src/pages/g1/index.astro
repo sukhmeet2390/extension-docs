@@ -1,0 +1,61 @@
+---
+import Base from '../../layouts/Base.astro';
+import { g1InstallUrl, G1_APP_NAME, G1_PLATFORM_LABEL } from '../../lib/g1-install';
+
+const installUrl = g1InstallUrl('hub');
+---
+
+<Base
+  title="Free Ontario G1 Practice Quiz and Printable PDF"
+  description="Free Ontario G1 practice: a full 20 Rules + 20 Signs mock test you can take on your phone, and a printable 40-question PDF with answers and handbook sources."
+  canonical="https://amrita-labs.com/g1/"
+  breadcrumbs={[
+    { name: 'Amrita Labs', url: 'https://amrita-labs.com/' },
+    { name: 'G1 Practice', url: 'https://amrita-labs.com/g1/' },
+  ]}
+>
+  <div class="max-w-3xl mx-auto px-6 pt-20 pb-8">
+    <p class="text-sm font-medium text-brand-400">G1 Practice · Ontario</p>
+    <h1 class="mt-3 text-4xl sm:text-5xl font-bold text-white leading-tight">Practise for your G1 test. Free, no sign-up.</h1>
+    <p class="mt-5 text-lg text-gray-300">Take a full mock on your phone, or print a 40-question sheet with answers and handbook sources. Nothing is saved or sent anywhere.</p>
+
+    <div class="mt-10 grid gap-4 sm:grid-cols-2">
+      <a href="/g1/quiz/" class="group block rounded-2xl bg-brand-400 p-6 text-surface-950 transition hover:bg-brand-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+        <span class="block text-xl font-bold">Take the web mock</span>
+        <span class="mt-2 block text-sm font-medium text-surface-900">20 Rules + 20 Signs, drawn fresh each time. Works on iPhone and Android.</span>
+        <span class="mt-5 inline-block text-sm font-bold underline underline-offset-4">Start the mock →</span>
+      </a>
+      <a href="/g1/g1-practice-sheet.pdf" download class="group block rounded-2xl border border-white/15 bg-surface-800 p-6 transition hover:border-brand-400/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-400">
+        <span class="block text-xl font-bold text-white">Download the printable PDF</span>
+        <span class="mt-2 block text-sm text-gray-300">40 questions with an answer key, explanations and the handbook section for each. Letter size, 18 pages.</span>
+        <span class="mt-5 inline-block text-sm font-bold text-brand-400 underline underline-offset-4">Download PDF →</span>
+      </a>
+    </div>
+
+    <div class="mt-4 flex flex-col gap-4 rounded-2xl border border-brand-400/50 bg-surface-800 p-6 sm:flex-row sm:items-center sm:justify-between">
+      <div>
+        <p class="text-xs font-semibold uppercase tracking-wide text-brand-400">{G1_PLATFORM_LABEL} app</p>
+        <p class="mt-1 text-xl font-bold text-white">Keep practising on your phone</p>
+        <p class="mt-1 text-sm text-gray-300">Get {G1_APP_NAME} on Google Play. Available for {G1_PLATFORM_LABEL} only.</p>
+      </div>
+      <a href={installUrl} rel="noopener" class="inline-flex min-h-[48px] shrink-0 items-center justify-center rounded-xl bg-brand-400 px-6 font-bold text-surface-950 transition hover:bg-brand-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">Get it on Google Play</a>
+    </div>
+  </div>
+
+  <div class="max-w-3xl mx-auto px-6 py-8">
+    <h2 class="text-2xl font-semibold text-white">How the mock works</h2>
+    <ul class="mt-4 space-y-3 text-gray-300">
+      <li><strong class="text-white">Built like the app's mock.</strong> 20 Rules questions and 20 Signs questions, with a 16 out of 20 pass mark per part in this practice.</li>
+      <li><strong class="text-white">Answers first, review after.</strong> You see nothing until you finish, then every missed question comes with why the right answer is right.</li>
+      <li><strong class="text-white">Short on time?</strong> A 10-question practice gives instant feedback after each answer.</li>
+    </ul>
+
+    <h2 class="mt-12 text-2xl font-semibold text-white">Where the questions come from</h2>
+    <p class="mt-4 text-gray-300">Every question is approved by Amrita Labs against the Official MTO Driver's Handbook, and each answer names the handbook section it was checked against. The wording is our own; we do not copy handbook text or images. Sign pictures are public-domain Ontario Traffic Manual artwork.</p>
+    <p class="mt-4 text-gray-300">Rules change. Check the current handbook on ontario.ca before your test.</p>
+
+    <p class="mt-8 text-gray-300">Want more? <a href={installUrl} rel="noopener" class="font-semibold text-brand-400 underline underline-offset-2 hover:text-brand-300">Get the {G1_PLATFORM_LABEL} app on Google Play</a>.</p>
+
+    <p class="mt-8 rounded-xl border border-white/10 bg-surface-800 p-4 text-sm text-gray-300">G1 Practice is an independent study aid by Amrita Labs. It is not affiliated with the Government of Ontario, the Ministry of Transportation, ServiceOntario, or DriveTest. <a href="/g1/privacy/" class="text-brand-400 underline underline-offset-2 hover:text-brand-300">Privacy policy</a></p>
+  </div>
+</Base>

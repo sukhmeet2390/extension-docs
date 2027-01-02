@@ -1,0 +1,22 @@
+<!-- OTM Rb-61 (Truck Route) | https://commons.wikimedia.org/wiki/File:CA-ON_road_sign_Rb-061.svg | Public domain | normalized by tool/signs/normalize_sign_svg.py -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+<g transform="translate(2.000 2.000) scale(0.09901)">
+<g transform="translate(0,309)">
+    <rect width="604" height="604" x="1" y="-308" rx="42" ry="42" fill="#1E2322" />
+    <rect ry="40" rx="40" y="-306" x="3" height="600" width="600" fill="#FFFFFF" />
+    <rect width="575" height="575" x="15.5" y="-293.5" rx="27.5" ry="27.5" fill="#1E2322" />
+    <rect ry="15" rx="15" y="-281" x="28" height="550" width="550" fill="#FFFFFF" />
+    <g transform="translate(0.407959,-4.6842651)" stroke-width="10.80691528">
+      <g stroke-width="39.61479187">
+        <circle cx="302.59204" cy="-1.3157349" r="250" fill="#006B44" />
+        <circle r="200" cy="-1.3157349" cx="302.59204" fill="#FFFFFF" />
+        <circle cx="206.49205" cy="44.18425" r="27.5" fill="#1E2322" />
+        <circle r="28" cy="43.68425" cx="380.59204" fill="#1E2322" />
+        <rect width="292" height="18.4" x="152.99202" y="67.284264" fill="#1E2322" />
+        <path d="m 446.59184,-96.315728 -196.3998,-2e-5 v 29.000002 h -45.8 l -16.57,46.2 -13.43,2.12 c -10.0044,1.84117 -11.3628,2.54954 -13.1,4.22 -2.2636,2.49418 -3.5014,4.72123 -3.5,8.86 l 1.6,38.6 h -12.8 v 15 h 104 v -14.2 h 196 z" fill="#1E2322" />
+        <path d="m 214.22104,-53.915746 h 28.9714 v 38 h -42.6004 z" fill="#FFFFFF" />
+      </g>
+    </g>
+  </g>
+</g>
+</svg>

@@ -1,0 +1,23 @@
+<!-- OTM Ra-2 (Yield) | https://commons.wikimedia.org/wiki/File:CA-ON_road_sign_Ra-002.svg | Public domain | normalized by tool/signs/normalize_sign_svg.py -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+<g transform="translate(2.000 5.202) scale(0.09107)">
+<g transform="translate(0,-211.48)">
+    <circle cx="67" cy="278.48004" r="66" fill="#1E2322" fill-rule="evenodd" />
+    <circle cx="591.83398" cy="278.48004" r="66" fill="#1E2322" fill-rule="evenodd" />
+    <circle cx="329.41699" cy="733" r="66" fill="#1E2322" fill-rule="evenodd" />
+    <path d="m 67.000155,212.48003 -57.1580653,99.00023 262.4172403,454.5196 114.31555,10e-6 262.41711,-454.51966 -57.15785,-99.00012 z" fill="#1E2322" fill-rule="evenodd" />
+    <circle cx="67" cy="278.48004" r="65" fill="#FFFFFF" fill-rule="evenodd" />
+    <circle cx="591.83398" cy="278.48004" r="65" fill="#FFFFFF" fill-rule="evenodd" />
+    <circle cx="329.41699" cy="733" r="65" fill="#FFFFFF" fill-rule="evenodd" />
+    <path d="m 273.12514,765.50008 112.58367,1.6e-4 262.41699,-454.51976 -56.29148,-97.50045 -524.834308,1.4e-4 -56.29201,97.50009 z" fill="#FFFFFF" fill-rule="evenodd" />
+    <circle cx="67" cy="278.48004" r="45" fill="#C92A2A" fill-rule="evenodd" />
+    <circle cx="591.83398" cy="278.48004" r="45" fill="#C92A2A" fill-rule="evenodd" />
+    <circle cx="329.41699" cy="733" r="45" fill="#C92A2A" fill-rule="evenodd" />
+    <path d="m 290.44568,755.50006 77.94254,2e-5 262.41703,-454.51964 -38.97119,-67.50015 -524.834076,-6e-5 -38.971276,67.50013 z" fill="#C92A2A" fill-rule="evenodd" />
+    <circle cx="212.492" cy="362.48004" r="29" fill="#FFFFFF" fill-rule="evenodd" />
+    <circle cx="446.34201" cy="362.48004" r="29" fill="#FFFFFF" fill-rule="evenodd" />
+    <circle cx="329.41699" cy="565" r="29" fill="#FFFFFF" fill-rule="evenodd" />
+    <path d="m 304.30217,579.50014 50.22949,-2e-5 116.925,-202.52006 -25.11463,-43.50003 -233.85014,2e-5 -25.11477,43.49989 z" fill="#FFFFFF" fill-rule="evenodd" />
+  </g>
+</g>
+</svg>

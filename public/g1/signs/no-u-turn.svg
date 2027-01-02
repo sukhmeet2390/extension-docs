@@ -1,0 +1,21 @@
+<!-- OTM Rb-16 (No U-Turn) | https://commons.wikimedia.org/wiki/File:CA-ON_road_sign_Rb-016.svg | Public domain | normalized by tool/signs/normalize_sign_svg.py -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+<g transform="translate(2.000 2.000) scale(0.09901)">
+<g transform="translate(0,309)">
+    <rect width="604" height="604" x="1" y="-308" rx="42" ry="42" fill="#1E2322" />
+    <rect ry="40" rx="40" y="-306" x="3" height="600" width="600" fill="#FFFFFF" />
+    <rect width="575" height="575" x="15.5" y="-293.5" rx="27.5" ry="27.5" fill="#1E2322" />
+    <rect ry="15" rx="15" y="-281" x="28" height="550" width="550" fill="#FFFFFF" />
+    <g transform="translate(-2.592041,-1.6842651)" stroke-width="10.80691528">
+      <g stroke-width="39.61479187">
+        <circle cx="305.59204" cy="-4.3157349" r="250" fill="#C92A2A" />
+        <circle r="200" cy="-4.3157349" cx="305.59204" fill="#FFFFFF" />
+        <path d="m 218.49203,144.68427 58.686,-86.982799 c 8.948,-13.218907 -4.2042,-30.186147 -19.2149,-24.788687 l -21.1714,7.57113 h -36.5999 l -21.1709,-7.57113 c -15.0106,-5.39743 -28.1628,11.56978 -19.2149,24.788687 z" fill="#1E2322" />
+        <path d="M 410.99203,145.68428 V -63.915656 c 0,-58.391594 -47.0082,-105.400274 -105.3998,-105.400274 -58.3916,0 -105.4002,47.00868 -105.4002,105.400274 V 70.684271 h 36.5998 V -63.915656 c 0,-38.115204 30.6852,-68.799934 68.8004,-68.799934 38.1153,0 68.8,30.68473 68.8,68.799934 V 145.68428 Z" fill="#1E2322" />
+        <rect transform="rotate(-45)" width="50" height="380" x="194.13789" y="23.034489" fill="#FFFFFF" />
+        <rect transform="rotate(-45)" y="-26.965513" x="199.13789" height="480" width="40" fill="#C92A2A" />
+      </g>
+    </g>
+  </g>
+</g>
+</svg>

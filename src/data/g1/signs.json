@@ -1,0 +1,1060 @@
+[
+  {
+    "id": "on-g1-sign-bicycle-route-marker",
+    "category": "information",
+    "svgPath": "assets/signs/bicycle-route-marker.svg",
+    "meaning": "Guide marker identifying a designated bicycle route.",
+    "description": "A green upright rectangle with a white border showing a white bicycle symbol above the white word ROUTE.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs > Information and direction signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-08"
+    },
+    "artwork": {
+      "otmCode": "M-511",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CA-ON_road_sign_M-511.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-08"
+    },
+    "verifiedAt": "2026-12-08",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-bicycle-route-permitted",
+    "category": "regulatory",
+    "svgPath": "assets/signs/bicycle-route-permitted.svg",
+    "meaning": "Official bicycle route. Bicycles are permitted; watch for cyclists and share the road.",
+    "description": "A white square with a black border showing a black bicycle inside a green circle.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs > Regulatory signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-08"
+    },
+    "artwork": {
+      "otmCode": "Rb-69",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CA-ON_road_sign_Rb-069.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-08"
+    },
+    "verifiedAt": "2026-12-08",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-bump-ahead",
+    "category": "warning",
+    "svgPath": "assets/signs/bump-ahead.svg",
+    "meaning": "Bump or uneven pavement on the road ahead. Slow down and keep control of your vehicle.",
+    "description": "A yellow diamond with a black border showing a black base profile with two rounded humps.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs > Warning signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-08"
+    },
+    "artwork": {
+      "otmCode": "Wa-22",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ontario_Wa-22.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-08"
+    },
+    "verifiedAt": "2026-12-08",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-crossroad-ahead",
+    "category": "warning",
+    "svgPath": "assets/signs/crossroad-ahead.svg",
+    "meaning": "Crossroad ahead. Intersection with a road crossing yours.",
+    "description": "A yellow diamond with a black plus sign.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-04"
+    },
+    "artwork": {
+      "otmCode": "MUTCDC WA-11",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CA-MUTCDC_WA-011.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-04"
+    },
+    "verifiedAt": "2026-12-04",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-deer-crossing",
+    "category": "warning",
+    "svgPath": "assets/signs/deer-crossing.svg",
+    "meaning": "Deer regularly cross this road. Be alert for animals, especially from dusk to dawn.",
+    "description": "A yellow diamond with a black border showing a leaping black deer silhouette.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs > Warning signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-08"
+    },
+    "artwork": {
+      "otmCode": "Wc-11",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ontario_Wc-11.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-08"
+    },
+    "verifiedAt": "2026-12-08",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-detour-ahead",
+    "category": "temporary",
+    "svgPath": "assets/signs/detour-ahead.svg",
+    "meaning": "Temporary detour from the normal traffic route ahead.",
+    "description": "An orange diamond with a black border and the black word DETOUR across the centre.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs > Temporary condition signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-08"
+    },
+    "artwork": {
+      "otmCode": "TC-5",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ontario_TC-5.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-08"
+    },
+    "verifiedAt": "2026-12-08",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-divided-highway-begins",
+    "category": "warning",
+    "svgPath": "assets/signs/divided-highway-begins.svg",
+    "meaning": "Divided highway begins. Traffic travels in both directions on separated roads ahead. Keep right.",
+    "description": "A yellow diamond with a black shield-shaped divider at the top centre, a down arrow on the left and an up arrow on the right.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-04"
+    },
+    "artwork": {
+      "otmCode": "MUTCDC WA-31",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CA-MUTCDC_WA-031.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-04"
+    },
+    "verifiedAt": "2026-12-04",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-divided-highway-ends",
+    "category": "warning",
+    "svgPath": "assets/signs/divided-highway-ends.svg",
+    "meaning": "Divided highway ends. Traffic travels in both directions on the same road ahead. Keep right.",
+    "description": "A yellow diamond with a black rounded divider at the bottom centre between a down arrow on the left and an up arrow on the right.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-04"
+    },
+    "artwork": {
+      "otmCode": "MUTCDC WA-32",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CA-MUTCDC_WA-032.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-04"
+    },
+    "verifiedAt": "2026-12-04",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-do-not-enter",
+    "category": "regulatory",
+    "svgPath": "assets/signs/do-not-enter.svg",
+    "meaning": "Do not enter. Do not drive onto this road.",
+    "description": "A red circle with a white horizontal bar across the middle, on a white square.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-04"
+    },
+    "artwork": {
+      "otmCode": "Rb-19",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CA-ON_road_sign_Rb-019.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-04"
+    },
+    "verifiedAt": "2026-12-04",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-keep-right",
+    "category": "regulatory",
+    "svgPath": "assets/signs/keep-right.svg",
+    "meaning": "Keep right of the traffic island or median.",
+    "description": "A white upright rectangle with a black shield-shaped divider on the left and a black arrow curving up past it on the right.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-04"
+    },
+    "artwork": {
+      "otmCode": "Rb-25",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CA-ON_road_sign_Rb-025-R.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-04"
+    },
+    "verifiedAt": "2026-12-04",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-max-speed-50",
+    "category": "regulatory",
+    "svgPath": "assets/signs/max-speed-50.svg",
+    "meaning": "Maximum speed 50 km/h.",
+    "description": "A white upright rectangle reading MAXIMUM and 50 in black.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2026-03-31",
+      "section": "Driving along > Obey speed limits",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/driving-along",
+      "retrievedAt": "2026-12-03"
+    },
+    "artwork": {
+      "otmCode": "Rb-1",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CA-ON_road_sign_Rb-001-050.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-04"
+    },
+    "verifiedAt": "2026-12-03",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-merge-ahead",
+    "category": "warning",
+    "svgPath": "assets/signs/merge-ahead.svg",
+    "meaning": "Merging traffic ahead. Another lane joins from the right.",
+    "description": "A yellow diamond with a black upward arrow and an unheaded line joining it from the lower right.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-04"
+    },
+    "artwork": {
+      "otmCode": "MUTCDC WA-16",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CA-MUTCDC_WA-016-R.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-04"
+    },
+    "verifiedAt": "2026-12-04",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-no-bicycles",
+    "category": "regulatory",
+    "svgPath": "assets/signs/no-bicycles.svg",
+    "meaning": "No bicycles allowed on this road.",
+    "description": "A black bicycle inside a red circle with a red diagonal line across it.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-04"
+    },
+    "artwork": {
+      "otmCode": "Rb-67",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CA-ON_road_sign_Rb-067.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-04"
+    },
+    "verifiedAt": "2026-12-04",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-no-left-turn",
+    "category": "regulatory",
+    "svgPath": "assets/signs/no-left-turn.svg",
+    "meaning": "Do not turn left at the intersection.",
+    "description": "A white square showing a black left-turn arrow inside a red circle with a red line through it.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs > Regulatory signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-03"
+    },
+    "artwork": {
+      "otmCode": "Rb-12",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CA-ON_road_sign_Rb-012.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-04"
+    },
+    "verifiedAt": "2026-12-03",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-no-parking",
+    "category": "regulatory",
+    "svgPath": "assets/signs/no-parking.svg",
+    "meaning": "Do not park in the area between the signs, except to load or unload passengers or merchandise.",
+    "description": "A white upright rectangle with a black border showing a black capital letter P inside a red circle with a red diagonal slash, above a black double-headed horizontal arrow.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs > Regulatory signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-08"
+    },
+    "artwork": {
+      "otmCode": "Rb-51",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CA-ON_road_sign_Rb-051-L-R.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-08"
+    },
+    "verifiedAt": "2026-12-08",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-no-passing",
+    "category": "regulatory",
+    "svgPath": "assets/signs/no-passing.svg",
+    "meaning": "No passing. Do not pass other vehicles on this road.",
+    "description": "Two black cars side by side inside a red circle with a red diagonal line across it.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-04"
+    },
+    "artwork": {
+      "otmCode": "Rb-31",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CA-ON_road_sign_Rb-031.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-04"
+    },
+    "verifiedAt": "2026-12-04",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-no-right-turn",
+    "category": "regulatory",
+    "svgPath": "assets/signs/no-right-turn.svg",
+    "meaning": "No right turn.",
+    "description": "A black right-turn arrow inside a red circle with a red diagonal line across it.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-04"
+    },
+    "artwork": {
+      "otmCode": "Rb-11",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CA-ON_road_sign_Rb-011.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-04"
+    },
+    "verifiedAt": "2026-12-04",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-no-standing",
+    "category": "regulatory",
+    "svgPath": "assets/signs/no-standing.svg",
+    "meaning": "Do not stand in the area between the signs; you may not stop except while actively loading or unloading passengers.",
+    "description": "A white upright rectangle with a black border reading NO STANDING in red letters above a black double-headed horizontal arrow.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs > Regulatory signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-08"
+    },
+    "artwork": {
+      "otmCode": "Rb-54",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CA-ON_road_sign_Rb-054-L-R_(E).svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-08"
+    },
+    "verifiedAt": "2026-12-08",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-no-stopping",
+    "category": "regulatory",
+    "svgPath": "assets/signs/no-stopping.svg",
+    "meaning": "Do not stop in the area between the signs, even for a moment.",
+    "description": "A white upright rectangle with a black border showing a black octagon inside a red circle with a red diagonal slash, above a black double-headed horizontal arrow.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs > Regulatory signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-08"
+    },
+    "artwork": {
+      "otmCode": "Rb-55",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CA-ON_road_sign_Rb-055-L-R.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-08"
+    },
+    "verifiedAt": "2026-12-08",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-no-u-turn",
+    "category": "regulatory",
+    "svgPath": "assets/signs/no-u-turn.svg",
+    "meaning": "No U-turn. Do not turn around to go the opposite way.",
+    "description": "A black U-turn arrow inside a red circle with a red diagonal line across it.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-04"
+    },
+    "artwork": {
+      "otmCode": "Rb-16",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CA-ON_road_sign_Rb-016.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-04"
+    },
+    "verifiedAt": "2026-12-04",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-one-way",
+    "category": "regulatory",
+    "svgPath": "assets/signs/one-way.svg",
+    "meaning": "One way. Traffic may travel in one direction only, the way the arrow points.",
+    "description": "A black horizontal rectangle with a white arrow pointing right.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-04"
+    },
+    "artwork": {
+      "otmCode": "Rb-21",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CA-ON_road_sign_Rb-021-R.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-04"
+    },
+    "verifiedAt": "2026-12-04",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-pavement-ends",
+    "category": "warning",
+    "svgPath": "assets/signs/pavement-ends.svg",
+    "meaning": "Paved surface ends ahead and transitions to gravel or unpaved road.",
+    "description": "A yellow diamond with a black border showing a road surface that changes from solid black with a dashed line at the bottom to speckled dots at the top.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs > Warning signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-08"
+    },
+    "artwork": {
+      "otmCode": "Wa-25",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ontario_Wa-25.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-08"
+    },
+    "verifiedAt": "2026-12-08",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-pedestrian-crossing",
+    "category": "regulatory",
+    "svgPath": "assets/signs/pedestrian-crossing.svg",
+    "meaning": "Pedestrian crossover. Be prepared to stop and yield the right-of-way to pedestrians.",
+    "description": "A white upright rectangle with the word PEDESTRIAN above a large black X.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-04"
+    },
+    "artwork": {
+      "otmCode": "Ra-4",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CA-ON_road_sign_Ra-004_(E).svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-04"
+    },
+    "verifiedAt": "2026-12-04",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-pedestrian-crossing-ahead",
+    "category": "warning",
+    "svgPath": "assets/signs/pedestrian-crossing-ahead.svg",
+    "meaning": "Pedestrian crossing ahead. Watch for pedestrians and be prepared to share the road.",
+    "description": "A yellow diamond with a black walking pedestrian above a short line.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-04"
+    },
+    "artwork": {
+      "otmCode": "Wc-7",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CA-ON_road_sign_Wc-007.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-04"
+    },
+    "verifiedAt": "2026-12-04",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-railway-crossing",
+    "category": "warning",
+    "svgPath": "assets/signs/railway-crossing.svg",
+    "meaning": "Railway crossing. Slow down, look both ways and be ready to stop.",
+    "description": "An X-shaped sign with a white face and a red outline.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs (stop, yield, school zone and railway crossing signs)",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-03"
+    },
+    "artwork": {
+      "otmCode": "MUTCDC RA-6",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CA-MUTCDC_RA-006.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-04"
+    },
+    "verifiedAt": "2026-12-03",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-railway-crossing-ahead",
+    "category": "warning",
+    "svgPath": "assets/signs/railway-crossing-ahead.svg",
+    "meaning": "Railway crossing ahead. Be alert for trains, check the track angle, and be ready to stop.",
+    "description": "A yellow diamond with a black border showing a vertical black road line crossed horizontally by black railway tracks.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs > Warning signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-08"
+    },
+    "artwork": {
+      "otmCode": "Wc-4",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ontario_Wc-4.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-08"
+    },
+    "verifiedAt": "2026-12-08",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-right-lane-closed",
+    "category": "temporary",
+    "svgPath": "assets/signs/right-lane-closed.svg",
+    "meaning": "Right lane closed ahead for road work. Obey the speed limit and merge safely into the open lane on the left.",
+    "description": "An orange diamond with a black border showing a straight vertical black line on the left and a right-hand black line that angles inward and ends.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs > Temporary condition signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-08"
+    },
+    "artwork": {
+      "otmCode": "TC-3R",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ontario_TC-3R.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-08"
+    },
+    "verifiedAt": "2026-12-08",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-road-narrows-ahead",
+    "category": "warning",
+    "svgPath": "assets/signs/road-narrows-ahead.svg",
+    "meaning": "Pavement narrows on both sides ahead.",
+    "description": "A yellow diamond with a black border showing two black road-edge lines that angle inward toward the top.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs > Warning signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-08"
+    },
+    "artwork": {
+      "otmCode": "Wa-28",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ontario_Wa-28.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-08"
+    },
+    "verifiedAt": "2026-12-08",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-road-work-ahead",
+    "category": "temporary",
+    "svgPath": "assets/signs/road-work-ahead.svg",
+    "meaning": "Road work ahead. Slow down, watch for workers and equipment, and be ready to adjust your speed.",
+    "description": "An orange diamond with a black border showing a black figure of a worker digging with a shovel beside a small mound.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs > Temporary condition signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-08"
+    },
+    "artwork": {
+      "otmCode": "TC-2A",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ontario_TC-2A.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-08"
+    },
+    "verifiedAt": "2026-12-08",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-roundabout-ahead",
+    "category": "warning",
+    "svgPath": "assets/signs/roundabout-ahead.svg",
+    "meaning": "Roundabout ahead. Reduce speed; counter-clockwise arrows show the direction of traffic.",
+    "description": "A yellow diamond with a black border showing three curved black arrows arranged in a counter-clockwise circle.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs > Warning signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-08"
+    },
+    "artwork": {
+      "otmCode": "Wa-39",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ontario_road_sign_Wa-39.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-08"
+    },
+    "verifiedAt": "2026-12-08",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-school-zone",
+    "category": "warning",
+    "svgPath": "assets/signs/school-zone.svg",
+    "meaning": "School zone ahead. Slow down and watch for children.",
+    "description": "A five-sided, house-shaped fluorescent yellow-green sign showing the black figures of two children walking.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs (stop, yield, school zone and railway crossing signs)",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-03"
+    },
+    "artwork": {
+      "otmCode": "Wc-1",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CA-ON_road_sign_Wc-001.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-04"
+    },
+    "verifiedAt": "2026-12-03",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-sharp-curve-right",
+    "category": "warning",
+    "svgPath": "assets/signs/sharp-curve-right.svg",
+    "meaning": "Sharp bend or turn to the right in the road ahead. Slow down before entering the turn.",
+    "description": "A yellow diamond with a black border showing a black arrow that goes straight up and makes a sharp right-angle turn to the right.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs > Warning signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-08"
+    },
+    "artwork": {
+      "otmCode": "Wa-2R",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ontario_Wa-2R.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-08"
+    },
+    "verifiedAt": "2026-12-08",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-slippery-when-wet",
+    "category": "warning",
+    "svgPath": "assets/signs/slippery-when-wet.svg",
+    "meaning": "Pavement is slippery when wet. Slow down and drive with caution.",
+    "description": "A yellow diamond with a black border showing a rear-view black car tilted above two curving skid tracks and small droplets.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs > Warning signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-08"
+    },
+    "artwork": {
+      "otmCode": "Wc-5",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ontario_Wc-5.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-08"
+    },
+    "verifiedAt": "2026-12-08",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-slow-moving-vehicle",
+    "category": "warning",
+    "svgPath": "assets/signs/slow-moving-vehicle.svg",
+    "meaning": "Slow-moving vehicle emblem mounted on vehicles travelling at 40 km/h or less. Slow down and pass with care.",
+    "description": "An upward-pointing triangle with clipped corners, an orange centre and a wide red border.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs > Other signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-08"
+    },
+    "artwork": {
+      "otmCode": "OTM Slow-Moving Vehicle",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Slow_moving_vehicle.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-08"
+    },
+    "verifiedAt": "2026-12-08",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-steep-hill-ahead",
+    "category": "warning",
+    "svgPath": "assets/signs/steep-hill-ahead.svg",
+    "meaning": "Steep hill ahead. Slow down and be ready to use a lower gear.",
+    "description": "A yellow diamond with a black border showing a black truck driving down a steep black wedge marked 18%.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs > Warning signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-08"
+    },
+    "artwork": {
+      "otmCode": "Wa-21",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ontario_Wa-21.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-08"
+    },
+    "verifiedAt": "2026-12-08",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-stop",
+    "category": "regulatory",
+    "svgPath": "assets/signs/stop.svg",
+    "meaning": "Stop. Come to a complete stop and wait until the way is clear.",
+    "description": "A red eight-sided sign with a white border and the white word STOP.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs (stop, yield, school zone and railway crossing signs)",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-03"
+    },
+    "artwork": {
+      "otmCode": "Ra-1",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CA-ON_road_sign_Ra-001.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-04"
+    },
+    "verifiedAt": "2026-12-03",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-stop-ahead",
+    "category": "warning",
+    "svgPath": "assets/signs/stop-ahead.svg",
+    "meaning": "Stop sign ahead. Slow down and be ready to stop.",
+    "description": "A yellow diamond with a black up arrow above a red eight-sided stop shape.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-04"
+    },
+    "artwork": {
+      "otmCode": "MUTCDC WB-1",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CA-MUTCDC_WB-001.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-04"
+    },
+    "verifiedAt": "2026-12-04",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-t-intersection-ahead",
+    "category": "warning",
+    "svgPath": "assets/signs/t-intersection-ahead.svg",
+    "meaning": "T-intersection ahead. The road you are on ends at another road.",
+    "description": "A yellow diamond with a black letter T shape.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-04"
+    },
+    "artwork": {
+      "otmCode": "MUTCDC WA-14",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CA-MUTCDC_WA-014.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-04"
+    },
+    "verifiedAt": "2026-12-04",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-traffic-control-person",
+    "category": "temporary",
+    "svgPath": "assets/signs/traffic-control-person.svg",
+    "meaning": "Traffic control person ahead. Drive slowly and follow their instructions.",
+    "description": "An orange diamond with a black border showing a black figure holding an octagonal sign on a pole in one hand and raising the other hand.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs > Temporary condition signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-08"
+    },
+    "artwork": {
+      "otmCode": "TC-21",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ontario_TC-21.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-08"
+    },
+    "verifiedAt": "2026-12-08",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-traffic-signals-ahead",
+    "category": "warning",
+    "svgPath": "assets/signs/traffic-signals-ahead.svg",
+    "meaning": "Traffic lights ahead. Slow down and be prepared to stop.",
+    "description": "A yellow diamond with a black border showing a vertical black traffic signal housing with red, yellow and green circles from top to bottom.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs > Warning signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-08"
+    },
+    "artwork": {
+      "otmCode": "Wb-2",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ontario_Wb-2.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-08"
+    },
+    "verifiedAt": "2026-12-08",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-truck-route",
+    "category": "regulatory",
+    "svgPath": "assets/signs/truck-route.svg",
+    "meaning": "Permissive truck route. Heavy trucks are permitted to use this road.",
+    "description": "A white square with a black border showing a black side-view truck silhouette inside a green circle.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs > Regulatory signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-08"
+    },
+    "artwork": {
+      "otmCode": "Rb-61",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CA-ON_road_sign_Rb-061.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-08"
+    },
+    "verifiedAt": "2026-12-08",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-two-way-traffic-ahead",
+    "category": "warning",
+    "svgPath": "assets/signs/two-way-traffic-ahead.svg",
+    "meaning": "Share the road with oncoming two-way traffic ahead.",
+    "description": "A yellow diamond with a black border showing a downward black arrow on the left and an upward black arrow on the right, separated by a dashed vertical black line.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs > Warning signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-08"
+    },
+    "artwork": {
+      "otmCode": "Wb-4",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ontario_Wb-4.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-08"
+    },
+    "verifiedAt": "2026-12-08",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-winding-road",
+    "category": "warning",
+    "svgPath": "assets/signs/winding-road.svg",
+    "meaning": "Winding road ahead.",
+    "description": "A yellow diamond with a black arrow that winds up through several curves.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-04"
+    },
+    "artwork": {
+      "otmCode": "MUTCDC WA-6",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CA-MUTCDC_WA-006-R.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-04"
+    },
+    "verifiedAt": "2026-12-04",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-wrong-way",
+    "category": "regulatory",
+    "svgPath": "assets/signs/wrong-way.svg",
+    "meaning": "Wrong way. Do not enter; you would be driving against traffic.",
+    "description": "A small do-not-enter sign above a red rectangle with the white words WRONG WAY.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-04"
+    },
+    "artwork": {
+      "otmCode": "Rb-20",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CA-ON_road_sign_Rb-020_(E).svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-04"
+    },
+    "verifiedAt": "2026-12-04",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-yield",
+    "category": "regulatory",
+    "svgPath": "assets/signs/yield.svg",
+    "meaning": "Yield. Slow down or stop if needed and let other traffic go first.",
+    "description": "A downward-pointing triangle with a white centre and a red border.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs (stop, yield, school zone and railway crossing signs)",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-03"
+    },
+    "artwork": {
+      "otmCode": "Ra-2",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CA-ON_road_sign_Ra-002.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-04"
+    },
+    "verifiedAt": "2026-12-03",
+    "revision": 1
+  },
+  {
+    "id": "on-g1-sign-yield-ahead",
+    "category": "warning",
+    "svgPath": "assets/signs/yield-ahead.svg",
+    "meaning": "Yield sign ahead. Slow down and be ready to yield.",
+    "description": "A yellow diamond with a black up arrow above a red-bordered white downward-pointing triangle.",
+    "source": {
+      "docId": "official-mto-drivers-handbook",
+      "edition": "2023-02-09",
+      "section": "Signs",
+      "url": "https://www.ontario.ca/document/official-mto-drivers-handbook/signs",
+      "retrievedAt": "2026-12-04"
+    },
+    "artwork": {
+      "otmCode": "MUTCDC WB-2",
+      "origin": "commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CA-MUTCDC_WB-002.svg",
+      "license": "Public domain",
+      "retrievedAt": "2026-12-04"
+    },
+    "verifiedAt": "2026-12-04",
+    "revision": 1
+  }
+]

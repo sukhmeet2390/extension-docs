@@ -1,0 +1,13 @@
+<!-- OTM Wc-7 (Pedestrian Crossing) | https://commons.wikimedia.org/wiki/File:CA-ON_road_sign_Wc-007.svg | Public domain | normalized by tool/signs/normalize_sign_svg.py -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+<g transform="translate(2.000 2.000) scale(0.05828)">
+<g transform="translate(0,732.5963)">
+    <rect width="750" height="750" x="143.02367" y="-164.98946" rx="40" ry="40" transform="rotate(-45)" fill="#F2B738" />
+    <rect ry="27.5" rx="27.5" y="-152.48946" x="155.52373" height="725" width="725" transform="rotate(-45)" fill="#1E2322" />
+    <rect ry="15" rx="15" y="-139.98946" x="168.02373" height="700" width="700" transform="rotate(-45)" fill="#F2B738" />
+    <path d="m 329.298,10.99973 h 371 l 12,-11.9999998 h -395 z" fill="#1E2322" />
+    <path d="m 605.1573,-259.89387 c -10.1277,-25.84744 -15.837,-51.69739 -25.5173,-81.07939 l -36.6236,-11.67327 117.0816,320.53836 -34.7765,12.52457 -93.5955,-190.40026 -50.0793,86.34832 -9.5994,107.63527 -40.9359,-2.05351 7.6344,-126.86101 54.399,-104.80834 -30.158,-73.5585 c -10.9328,8.07704 -21.4285,20.13102 -33.1339,28.32016 l -70.7717,37.975 -14.9832,-22.96654 73.9008,-52.98338 55.4499,-76.54468 27.8191,-11.5192 114.5896,57.00398 17.9873,104.07243 h -28.6874 z" fill="#1E2322" />
+    <circle cx="469.09802" cy="-451.50031" r="32.5" fill="#1E2322" />
+  </g>
+</g>
+</svg>

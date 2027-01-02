@@ -1,0 +1,12 @@
+<!-- OTM Wa-2R (Sharp Curve Right) | https://commons.wikimedia.org/wiki/File:Ontario_Wa-2R.svg | Public domain | normalized by tool/signs/normalize_sign_svg.py -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+<g transform="translate(2.000 2.000) scale(0.07340)">
+<g transform="translate(0,520.46402)">
+    <rect width="600" height="600" x="68.023514" y="-89.989304" rx="40" ry="40" transform="rotate(-45)" fill="#F2B738" />
+    <rect ry="27.5" rx="27.5" y="-77.489304" x="80.523514" height="575" width="575" transform="rotate(-45)" fill="#1E2322" />
+    <rect ry="15" rx="15" y="-64.989304" x="93.023514" height="550" width="550" transform="rotate(-45)" fill="#F2B738" />
+    <path d="m 266,77.99998 v -185.00019 c 0,-72.01998 59.76409,-129.99981 134.0001,-129.99981 H 531 v 71.99973 H 400.0001 c -34.348,0 -61.99984,25.86811 -61.99984,58.00008 V 77.99998 Z" fill="#1E2322" />
+    <path d="m 645,-201.00001 -129.1696,-97.37934 c -4.4765,-3.37561 -10.6127,-3.50149 -15.2238,-0.31213 -4.6112,3.18936 -6.6585,8.97552 -5.0793,14.35516 l 13.473,47.3363 v 72.00001 l -13.473,47.33629 c -1.5792,5.37964 0.4681,11.16581 5.0793,14.35516 4.6111,3.18936 10.7473,3.06348 15.2238,-0.31213 z" fill="#1E2322" />
+  </g>
+</g>
+</svg>
