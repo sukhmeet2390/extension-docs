@@ -11,7 +11,7 @@ Search Pinterest for "cozy reading nook" or "short wolf cut" and you'll find a g
 
 The good news: Pinterest finally gives you a setting for it. The less-good news: that setting *reduces* AI content. It doesn't remove it. If you want those Pins gone, you'll need a browser extension, and there are now about a dozen of them on the Chrome Web Store.
 
-Full disclosure: I make one of them. Pinello is a free Chrome extension that scores Pinterest pins across 5 dimensions — image, board fit, title, description, and hashtags — in real time. Hiding AI Pins is one of its Pro switches. I'll start with Pinterest's own setting because it's free and works everywhere, and I'll point you to free extensions too.
+Full disclosure: I make one of them. Pinello is a free Chrome extension that hides ads on Pinterest, no account needed, with Pin stats and optional scoring. Hiding AI Pins is one of its Pro switches. I'll start with Pinterest's own setting because it's free and works everywhere, and I'll point you to free extensions too.
 
 ## Step 1: Turn off "Show AI content" in Pinterest settings
 
@@ -70,7 +70,7 @@ I'd rather you pick the right tool than install mine for the wrong reason.
 
 ## How Pinello's Hide AI pins switch works
 
-Pinello is mainly a Pin checker for creators. It shows a Feed Score on Pin cards, a fuller score when you open a Pin, and a Pin Doctor beside the Create Pin form.
+Pinello hides ads for free and shows Pin stats when you open a Pin. Optional scoring adds a Feed Score on Pin cards, a fuller score when you open a Pin, and a Pin Doctor beside the Create Pin form.
 
 ![Pinterest feed in Chrome with Pinello Feed Score badges on each Pin card](https://amrita-labs.com/assets/blog/pinello/feed/feed-score.png)
 

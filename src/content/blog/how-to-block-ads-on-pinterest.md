@@ -1,17 +1,22 @@
 ---
-title: "How to Block Ads on Pinterest (Free, 2026)"
-description: "Pinterest won't let you turn ads off. Here's what its own settings can do, how to hide promoted Pins for free in Chrome, and what works on the mobile app."
+title: "How to Get Rid of Ads on Pinterest: Block Them with a Free Chrome Extension"
+description: "Pinterest has no off switch for ads. On a computer, a free Chrome extension can hide promoted and sponsored Pins. Steps for desktop, plus your options on iPhone and Android."
 date: "2026-11-25"
 tags: ["pinterest", "pinterest ads", "ad blocker", "chrome extensions", "pinello"]
 image: "https://amrita-labs.com/assets/blog/pinello/sidepanel/browse-controls.png"
 relatedProducts: ['pinello']
 ---
 
-You open Pinterest to find one recipe or one living-room idea, and every fourth or fifth Pin is something you didn't ask for. Promoted Pins, sponsored Pins, "shop this look" cards. If you're using Pinterest for research, that noise adds up fast.
+**Short answer:** you can't turn ads off in Pinterest's settings, and there's no paid ad-free plan. On a computer, the easiest fix is a Chrome extension that hides Pins Pinterest marks as promoted or sponsored. [Pinello](https://amrita-labs.com/pinello/?utm_source=amrita-labs&utm_medium=owned-content&utm_campaign=pinello_ad-blocker_2026-11&utm_content=how-to-block-ads-on-pinterest) is a free Chrome extension that does this with no account. On a phone, you can only use Pinterest's own controls or switch to a browser that supports extensions.
 
-So can you block ads on Pinterest? Short answer: not with a Pinterest setting. Pinterest's own help page says it plainly: you can hide individual ads and block advertisers, but ["you can't turn off ads completely"](https://help.pinterest.com/en/article/promoted-pins). On desktop Chrome, though, a browser extension can hide promoted Pins before you see them, and some do it for free.
+Pinterest's own help page says you can hide individual ads and block advertisers, but ["you can't turn off ads completely"](https://help.pinterest.com/en/article/promoted-pins).
 
-I build one of those extensions, so let me be upfront about it. Pinello is a free Chrome extension that scores Pinterest pins across 5 dimensions — image, board fit, title, description, and hashtags — in real time. It also has a free **Hide ads** switch, and that's the part this guide is about. I'll cover Pinterest's built-in controls first, because they're free, official and work on your phone too.
+What works depends on where you browse:
+
+- **Desktop Chrome:** install a Pinterest ad blocker extension such as Pinello (steps below).
+- **iPhone, Android and the Pinterest app:** Pinello and other Chrome extensions don't work there. See the phone section for what does.
+
+Disclosure: we make Pinello. It hides the promoted and sponsored Pins it detects, in desktop Chrome, on Pinterest only. It doesn't hide every ad, and it doesn't block ads on other sites. I cover Pinterest's built-in controls first, because they're free, official and work on your phone too.
 
 ## Can you turn off ads on Pinterest?
 
@@ -48,21 +53,21 @@ On desktop, go to **Settings → Privacy and data** and look at the ad personali
 
 Honest take: these controls are fine for the odd annoying brand. They don't make the feed feel cleaner.
 
-## Method 2: Hide promoted Pins with a Chrome extension (free)
+## Method 2: Block Pinterest ads with a Chrome extension (free, desktop)
 
-On a laptop or desktop, a Chrome extension can spot promoted Pins as the page loads and hide them. Here's how it works with Pinello. Other Pinterest ad blockers follow similar steps, and I compare them in a separate article.
+On a laptop or desktop, a Chrome extension can spot promoted Pins as the page loads and hide them. These steps use Pinello, which we make. Other Pinterest ad blockers work in a similar way, and [I compare them in a separate article](/blog/pinterest-ad-blocker-extensions-compared/).
 
-1. **Install Pinello** from the Chrome Web Store. No account or card is needed for the free plan.
-2. **Open Pinterest** in Chrome and browse as usual. You'll see small score badges on Pin cards (that's the main thing Pinello does).
+1. **Install Pinello** from the [Chrome Web Store](https://chromewebstore.google.com/detail/pinello-%E2%80%94-pinterest-pin-s/kmelegdnljikegoemigfgnpcbllmkije). It's free, with no account and no card.
+2. **Open Pinterest in Chrome, or reload the tab if it was already open.** The extension can only work on pages loaded after it's installed. Pinello can also show an optional quality score on Pin cards; that is separate from hiding ads and you can leave it off.
 
-![Pinterest home feed in Chrome with Pinello Feed Score badges on each Pin card](https://amrita-labs.com/assets/blog/pinello/feed/feed-score.png)
+![Pinterest home feed in Chrome with Pinello Feed Score badges on each Pin card, shown with scoring turned on](https://amrita-labs.com/assets/blog/pinello/feed/feed-score.png)
 
 3. **Open the side panel.** Click the Pinello icon in the Chrome toolbar. If you can't see it, pin it from the puzzle-piece menu.
-4. **Turn on Hide ads** under *Browse Controls*.
+4. **Check that Hide ads is on** under *Browse Controls*. If it's off, switch it on.
 
 ![Pinello side panel Browse Controls showing the free Hide ads switch, Sort by score, and the Pro Hide AI pins switch](https://amrita-labs.com/assets/blog/pinello/sidepanel/browse-controls.png)
 
-From then on, Pins that Pinterest marks as promoted or sponsored drop out of your feed as you scroll. It's a switch, so you can flip it off if you ever *want* to see what's being advertised. (Creators sometimes do, to see what competitors are paying to promote.)
+From then on, the Pins that Pinterest marks as promoted or sponsored, and that Pinello detects, drop out of your feed as you scroll. It's a switch, so you can flip it off if you ever *want* to see what's being advertised. (Creators sometimes do, to see what competitors are paying to promote.)
 
 A few things to know before you rely on it:
 
@@ -76,15 +81,16 @@ General ad blockers are built for banner ads and video ads around the web. Pinte
 
 If you already run a general blocker, check your feed first. If promoted Pins are still showing up, a Pinterest-specific extension is the simpler fix.
 
-## What about the Pinterest app on iPhone and Android?
+## How to block ads on the Pinterest app (iPhone and Android)
 
-This is where people get stuck. You'll see searches like "block ads on Pinterest app" and "Pinterest ad blocker iPhone" all the time, so here's the straight answer:
+Pinello doesn't work on phones. It's a desktop Chrome extension, and Chrome extensions don't run inside the Pinterest app. Here's what does work, based on Pinterest's help pages and the browsers' own documentation (checked 28 December 2026):
 
-- **Chrome extensions don't run inside the Pinterest app.** Not Pinello, not any of them.
-- On a phone, you're limited to Pinterest's own controls: hide ads, block advertisers, limit personalisation (Method 1).
-- Modified "no-ads" versions of the app float around. I wouldn't install them: you'd be signing in to your Pinterest account inside an app that isn't from Pinterest.
+- **Pinterest's own controls (app and mobile web).** Hide an ad from its three-dot menu, block an advertiser's profile (up to 1,000), and limit the information Pinterest uses to pick ads. These reduce and tune ads. They don't remove them.
+- **Use Pinterest in a browser that supports extensions, not the app.** Firefox for Android supports extensions from Mozilla's add-ons site, and uBlock Origin is listed as available for Android. That is a general ad blocker, not a Pinterest-specific one, so [it may miss promoted Pins](#method-3-a-general-ad-blocker). Chrome on Android doesn't support extensions.
+- **On iPhone,** there's no Pinello. Pinterest's own controls are the verified option; I haven't tested Safari content blockers on Pinterest, so I won't claim they hide promoted Pins.
+- **Skip modified "no-ads" versions of the app.** You'd be signing in to your Pinterest account inside an app that isn't from Pinterest.
 
-If ads on mobile drive you mad, the most practical answer is to do your heavy browsing and saving on a laptop, where you can hide them.
+If ads on mobile drive you mad, the most practical answer is to do your heavy browsing and saving on a laptop, where a Pinterest ad blocker can hide promoted Pins.
 
 ## Ads still showing? Quick troubleshooting
 
@@ -100,7 +106,7 @@ If labelled ads are still getting through after all that, Pinterest has probably
 
 ## What about AI Pins?
 
-A lot of people searching "Pinterest without ads" also want Pinterest without AI images. Pinterest added a setting for that. Go to **Settings → Refine your recommendations → AI content** and turn off **Show AI content**. Pinterest describes it as a way to *reduce* AI content, so you'll see fewer AI Pins, not none.
+A lot of people searching "Pinterest without ads" also want Pinterest without AI images. Pinterest added a setting for that. Look for the **Show AI content** option in your feed settings (Pinterest's [feed-tuning help](https://help.pinterest.com/en-gb/article/tune-your-home-feed) has the current steps; the path differs for business accounts) and turn it off. Pinterest describes it as a way to *reduce* AI content, so you'll see fewer AI Pins, not none.
 
 Pinello Pro adds a **Hide AI pins** switch that hides every Pin carrying Pinterest's AI label. It's a Pro feature, so to be clear: if AI Pins are your only problem, try Pinterest's free setting first.
 
@@ -133,7 +139,7 @@ Hiding content in your own browser is a personal display choice. You're not chan
 ## The short version
 
 - On the app: hide ads one by one, block the worst advertisers and limit ad personalisation. That's all you've got.
-- On desktop Chrome: turn on a Pinterest ad blocker and the promoted Pins are gone.
+- On desktop Chrome: turn on a Pinterest ad blocker to hide Pins Pinterest labels as promoted or sponsored.
 
 If you also make Pins, it's nice when that blocker is in the same place as your Pin checks.
 
